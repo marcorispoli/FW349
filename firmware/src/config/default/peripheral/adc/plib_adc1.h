@@ -113,8 +113,7 @@ void ADC1_InterruptsEnable(ADC_STATUS interruptMask);
 void ADC1_InterruptsDisable(ADC_STATUS interruptMask);
 
 
-void ADC1_CallbackRegister( ADC_CALLBACK callback, uintptr_t context );
-
+bool ADC1_ConversionStatusGet( void );
 
 
 // DOM-IGNORE-BEGIN

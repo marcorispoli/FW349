@@ -52,6 +52,10 @@
               <itemPath>../src/config/default/peripheral/tc/plib_tc2.h</itemPath>
               <itemPath>../src/config/default/peripheral/tc/plib_tc4.h</itemPath>
             </logicalFolder>
+            <logicalFolder name="tcc" displayName="tcc" projectFiles="true">
+              <itemPath>../src/config/default/peripheral/tcc/plib_tcc0.h</itemPath>
+              <itemPath>../src/config/default/peripheral/tcc/plib_tcc_common.h</itemPath>
+            </logicalFolder>
             <logicalFolder name="wdt" displayName="wdt" projectFiles="true">
               <itemPath>../src/config/default/peripheral/wdt/plib_wdt.h</itemPath>
             </logicalFolder>
@@ -260,6 +264,9 @@
               <itemPath>../src/config/default/peripheral/tc/plib_tc2.c</itemPath>
               <itemPath>../src/config/default/peripheral/tc/plib_tc4.c</itemPath>
             </logicalFolder>
+            <logicalFolder name="tcc" displayName="tcc" projectFiles="true">
+              <itemPath>../src/config/default/peripheral/tcc/plib_tcc0.c</itemPath>
+            </logicalFolder>
             <logicalFolder name="wdt" displayName="wdt" projectFiles="true">
               <itemPath>../src/config/default/peripheral/wdt/plib_wdt.c</itemPath>
             </logicalFolder>
@@ -279,6 +286,8 @@
         <itemPath>../src/exposure/exposure.c</itemPath>
         <itemPath>../src/exposure/exp2d.c</itemPath>
         <itemPath>../src/exposure/exp3d.c</itemPath>
+        <itemPath>../src/exposure/exp2d_aec.c</itemPath>
+        <itemPath>../src/exposure/exp3d_aec.c</itemPath>
       </logicalFolder>
       <logicalFolder name="f2" displayName="GENERATOR" projectFiles="true">
         <itemPath>../src/generator/generator.c</itemPath>

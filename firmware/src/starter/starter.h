@@ -368,6 +368,10 @@ ext void rtcStarter15msCallback(void);
 
 ext int StarterActivateHsRun(void);
 ext int StarterActivateLsRun(void);
+ext bool StarterIsBusy(void);
+ext bool StarterIsFault(void);
+ext unsigned short StarterGetExecutionTimoutMs(void);
+
 ext bool StarterStop(void);
 ext void StarterResetTimeout(void);
 ext bool StarterResetFault(void);

@@ -84,8 +84,121 @@
  * to directly activate the Starter device with Interface command (CAN Bus)
  * for test purpose.
  * 
+ * ## CAN Interface Commands
+ * The Firmware shall implement command and data register to 
+ * directly control the Starter device activation and its behavior.
  * 
-  
+ * # Exposure Sequences
+ * 
+ * ## Overview
+ * The firmware shall implement the main exposure sequences
+ * as follow listed:
+ * + The Standard Manual 2D exposure
+ * + The AEC guided 2D exposure
+ * + The Standard Tomo exposure
+ * + The AEC guided Tomo exposure
+ * 
+ * The firmware shall allow to interface with external device
+ * like grid, filament and detector device to synchronize the exposure window.
+ * The exposure shall perform timed or mAs oriented exposure sequences.
+ * 
+ * ## X-RAY activation button handling
+ * The Firmware shall handle the x-ray activation button signal 
+ * status to enable a valid exposure sequence.
+ * 
+ * @remark the x-ray activation button signal interacts directly with the electronic
+ * parts of the board: if the signal should be cleared, the hardware will 
+ * disable the emission. However, the firmware shall monitor its status 
+ * to prevent unpredictable error generations.
+ * 
+ * ## High Voltage Control
+ * The firmware shall interact with the hardware parts in order to provide the 
+ * correct voltage reference to the closed loop high voltage driver 
+ * in order to activate the correct level of the high voltage to the x-ray tube. 
+ * 
+ * ## External Synchronization with Detector devices
+ * The Firmware shall interact with the hardware lines coming from the detector interface
+ * in order to coordinate the x-ray emission with the Detector integration windows.
+ * 
+ * ## External Synchronization with Grid devices
+ * The Firmware shall handle the hardware lines from the grid interface 
+ * in order to synchronize the 2D sequences with the grid activation. 
+ * 
+ * ## External synchronization with Filament device
+ * The Firmware should interact with the Filament device coordinating 
+ * the filament current activation during the exposure preparation.
+ * 
+ * @remark Because the filament current cam be activated by the Master Software as well,
+ * this feature shall be considered as an optional.  
+ * 
+ * ## Internal mAsmeter activation
+ * The Firmware shall use the Internal Masmeter Integrator module
+ * in order to execute exposure regulated by the mAs integration.
+ * In this case, the exposure pulse shall terminate as soon as the Integrator 
+ * should complete the expected counting. 
+ * 
+ * ## Internal Starter device control
+ * The Firmware shall control the Starter Device status and, if necessary, 
+ * should activate it with the internal module callbacks (Starter Module).
+ * 
+ * ## Exposure Manual 2D
+ * 
+ * The firmware shall implement the exposure 2D sequence with the kV and mAs 
+ * requested by the Master Software.
+ * 
+ * The firmware shall control (optionally) the grid activation and the
+ * should momentary disable the high voltage emission during the grid inversions.
+ * 
+ * The firmware shall prepare the exposure and waits (optionally) 
+ * for the Detector exposure Integration window signals.
+ * Due to different Detectors models allowed, the firmware should handle different
+ * synchronization protocols.
+ * 
+ * ## Exposure AEC - 2D
+ * The Firmware shall handle the sequence with the pre pulse and the main pulse 
+ * generation.
+ * The Pre pulse will be used by the System to determine the kV and mAs should be 
+ * used in the pulse for the right exposure.
+ * 
+ * As in the case of Manual 2D, the firmware shall 
+ * synchronize the emission of both pulses with the detector and grid signals.
+ * 
+ * ## Exposure Tomo Manual Sequence
+ * 
+ * The firmware shall handle the Tomography exposure sequence: 
+ * a predefined number of pulses will be generated in synchro with the Detector
+ * device. The synchronization method can be Detector guided or internally guided 
+ * depending by the Detector model used.  
+ * 
+ * The Firmware shall Integrate the requested mAs for every pulse
+ * of the sequence.
+ * 
+ * In the case of the Tomography  sequence the grid device shall never be used.
+ *  
+ * ## Exposure AEC - Tomo
+ * 
+ * The Firmware shall implement a Tomography exposure with the pre pulse.
+ * The pre pulse shall be used by the System to determine the correct kV and mAs to 
+ * be used for the Tomography pulses.
+ * 
+ * As in the Manual Tomography, the grid device shall never be used.
+ * 
+ * ## Diagnostic
+ * 
+ * The Firmware shall monitor the hardware signals during the emission and the preparation
+ * to early terminate the emission in case of malfunctions:
+ * + The effective kV level;
+ * + The effective anodic current;
+ * + The effective value of the Generator Power Supply;
+ * + The exposure time length
+ * 
+ *
+ * ## CAN Bus Interface
+ * 
+ * The Exposure mode, options, parameters (inputs and ouputs), 
+ * shall be exchanged through command and registers of the 
+ * Can Bus protocol.  
+ * 
  * 
  */
 

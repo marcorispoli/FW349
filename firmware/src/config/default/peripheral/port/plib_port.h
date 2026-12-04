@@ -325,11 +325,6 @@
 #define uC_24V_ALR_PIN                  PORT_PIN_PA20
 
 /*** Macros for uC_HVENA_STATUS pin ***/
-#define uC_HVENA_STATUS_Set()               (PORT_REGS->GROUP[0].PORT_OUTSET = ((uint32_t)1U << 21U))
-#define uC_HVENA_STATUS_Clear()             (PORT_REGS->GROUP[0].PORT_OUTCLR = ((uint32_t)1U << 21U))
-#define uC_HVENA_STATUS_Toggle()            (PORT_REGS->GROUP[0].PORT_OUTTGL = ((uint32_t)1U << 21U))
-#define uC_HVENA_STATUS_OutputEnable()      (PORT_REGS->GROUP[0].PORT_DIRSET = ((uint32_t)1U << 21U))
-#define uC_HVENA_STATUS_InputEnable()       (PORT_REGS->GROUP[0].PORT_DIRCLR = ((uint32_t)1U << 21U))
 #define uC_HVENA_STATUS_Get()               (((PORT_REGS->GROUP[0].PORT_IN >> 21U)) & 0x01U)
 #define uC_HVENA_STATUS_PIN                  PORT_PIN_PA21
 

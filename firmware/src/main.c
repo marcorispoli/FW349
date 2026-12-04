@@ -99,14 +99,13 @@ int main ( void )
         if(trigger_time & _7820_us_TriggerTime){
             trigger_time &=~ _7820_us_TriggerTime;
             
-            
+           
         }
 
         if(trigger_time & _15_64_ms_TriggerTime){
             trigger_time &=~ _15_64_ms_TriggerTime;      
             
-            rtcStarter15msCallback();
-            rtcExposure15msCallback();
+            rtcStarter15msCallback();            
             rtcMas15msCallback();
             
           

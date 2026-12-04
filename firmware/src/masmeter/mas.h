@@ -36,9 +36,16 @@
  */
 
 /*!
- * \defgroup  mAsmeterInternalInterface mAsmeter - Internal Interface
+ * \defgroup  mAsmeterInternalInterface mAsmeter - Internal Interface Description
  * \ingroup mAsmeter
  */
+
+
+/*!
+ * \defgroup  mAsmeterInternalData mAsmeter - Internal Data Description
+ * \ingroup mAsmeter
+ */
+
 
 /**
  * \addtogroup mAsmeter
@@ -203,6 +210,12 @@
  * In case the activation should be made with internal modules (like the exposure module) 
  * the module will call callback passing the mAs, time and result as function parameter.
  * 
+ * ## Integrator anodic current monitor
+ * 
+ * During the Integrator activity the Anodic current is calculated 
+ * every 10ms. The result of the calculation is stored into the 
+ * Integrator data registers (\ref MAS_INTEGRATOR_STATUS_t) and copied into the Monitor Can Bus registers.
+ * 
  * # Calibration 
  * 
  * The mAsmeter needs to be calibrated due to the tollerances of the hardware components.
@@ -251,7 +264,7 @@
  */
 
 /**
- *  \ingroup mAsmeterInternalInterface
+ *  \ingroup mAsmeterInternalData
  *  This is the Callback prototype for the Integrator completion event.
  *  @param 
  *  + tmo: true if the timeout event happen;
@@ -263,7 +276,7 @@ typedef void (*MAS_COMPLETE_CALLBACK) (bool tmo, unsigned short dmas, unsigned s
 
 
 /**
- * \ingroup mAsmeterImplementation
+ * \ingroup mAsmeterInternalData
  * This is the mAsmeter Data Structure
  */
 typedef enum{
@@ -272,7 +285,7 @@ typedef enum{
 }_MAS_CALIB_MODE;
 
 /**
- * \ingroup mAsmeterImplementation
+ * \ingroup mAsmeterInternalData
  */
 typedef struct masmeter{
     
@@ -306,8 +319,12 @@ typedef struct masmeter{
         float request_mAs;   //!< This is the total mAs the integrator should integrate
         float integrated_mAs;   //!< This is the total integrated mAs
         unsigned short integrated_time_ms; //!< The integration time for the integrated mAs        
-        unsigned short timeout_ms;      //!< The Timeout for the counting        
-        MAS_COMPLETE_CALLBACK Callback;//!< CAllback called when the integrator ends 
+        unsigned short timeout_10ms_cicles;  //!< Numero di cicli da 10ms per avere il timeout
+        unsigned short timeout_ms;      //!< The Timeout for the counting   
+        unsigned short  anodic_current; //!< Estimated anodi current in the integration slot
+        unsigned long  pulse_count;     //!< Used to calculate the differential count value
+        MAS_COMPLETE_CALLBACK Callback;//!< CAllback called when the integrator ends
+        
     }integrator;
     
 }_MAS_Struct;
@@ -319,8 +336,9 @@ ext void MasInit (void);
 ext void rtcMas15msCallback(void);
 ext bool MasAutoCalibration(void);
 ext bool MasManualCalibration(unsigned char anodic_current);
+
 ext bool StartIntegrator(unsigned short dmAs, unsigned short timeout_ms, MAS_COMPLETE_CALLBACK callback);
-ext void StopIntegrator(bool timeout);
+ext void StopIntegrator(bool timeout, MAS_COMPLETE_CALLBACK callback);
 
 #endif 
     

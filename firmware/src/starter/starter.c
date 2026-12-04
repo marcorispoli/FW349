@@ -495,6 +495,62 @@ bool StarterResetFault(void){
 /**
  * \ingroup StarterInternalInterface
  * 
+ * This command returns true if there is not any command 
+ * in activation phase.
+ * 
+ * @remark the activation phase is only the starting command sequence,
+ * not the command itself. When the starter is running in its target status 
+ * the command no longer is busy.
+ *   
+ * 
+ * @return true if in busy condition
+ */
+bool StarterIsBusy(void){
+    
+    // Comando in esecuzione
+    if(Starter_Data.status == STARTER_COMMAND_EXECUTION_STATUS) return true;    
+    
+    // Comando a regime: no busy
+    return false;
+}
+
+/**
+ * \ingroup StarterInternalInterface
+ * 
+ * This command returns true if there is a fault condition.
+ *  
+ * @return true if the starter is in fault condition 
+ */
+bool StarterIsFault(void){
+    
+    // Lo starter si trova in Fault condition
+    if(Starter_Data.status == STARTER_FAULT_STATUS) return true;    
+    
+    // Comando a regime: no busy
+    return false;
+}
+
+/**
+ * This command returns the current executing expected activation time
+ * in milliseconds
+ * 
+ * This command should be used by internal modules to estimate the correct 
+ * waiting time for the command execution. The estimation time 
+ * is available only if a command is executing (or executed)
+ * 
+ * @remark the command is executing when in BUSY condition.
+ * 
+ * @return the expected activation time.
+ * 
+ */
+unsigned short StarterGetExecutionTimoutMs(void){
+    if(Starter_Data.command.cmd == STARTER_CMD_RUN_HS) return HS_COMMAND_TMO_ms;
+    else return LS_COMMAND_TMO_ms;
+}
+
+/**
+ * \ingroup StarterInternalInterface
+ * 
  * This command executes the Starter activation to High Speed.
  * 
  * @remark The command cannot be executed in Fault condition!
@@ -506,11 +562,11 @@ bool StarterResetFault(void){
  * @return
  * + 0: command successfully started;
  * + -1: command rejected because in fault condition;
- * + -2: command rejected because of B
+ * + -2: command rejected because of Busy
  */ 
 int StarterActivateHsRun(void){
     
-      // Non può essere eseguito se il device si trova in fault
+   // Non può essere eseguito se il device si trova in fault
    if(Starter_Data.status == STARTER_FAULT_STATUS) return -1;
    if(GetFaultInput()) return -1;
     
