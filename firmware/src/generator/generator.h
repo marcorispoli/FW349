@@ -15,72 +15,42 @@
     #define ext_static extern
 #endif
 
-/*!
- * \defgroup GENERATOR_MODULE Generator Handling Module
- * \ingroup applicationModule
- * 
- * TBD
- * 
- * ## Dependencies
- * 
- * TBD
- * 
- * 
- * ## Module Description
- * 
- * TBD
- *  
- */
+typedef struct gen_gpio{    
+    bool hv_enable_feedback; //!< Read Back the actual enable signal
+    bool hv_enable;          //!< Enable signal activation
+    bool main_sw1;           //!< Main Switch 1 status
+    bool main_sw2;           //!< Main Switch 2 status
+}_GEN_GPIO_t;
 
+typedef struct vref{
+    unsigned short n_vref; //!< DAC value of the voltage reference 
+    float vref_uc3841;   //!< Selected voltage reference (Vref at the TEST POINT to the UC3841)
+    float kvref;  //!< Equivalent kV reference (expected on the output)    
+}_VREF_Struct_t;
 
-/**
- * \addtogroup GENERATOR_MODULE
- * 
- * ## Application API
- * TBD
- * 
- */
-
-
-
-typedef struct generator{
-    unsigned short hvbus; //!< current detected VBUS 
+typedef struct sens{
+    float hvbus; //!< current detected HV Power Supply (560V nominal))   
+    unsigned short hvbus_dac;//!< last converted hv bus
     
-    unsigned short hvsens;//!< current detected VSENS
-    unsigned short kvsens;//!< current detected KV sens (100V unit)
-    
-    unsigned short hvref; //!< current hvref value
-    unsigned short kvref; //!< current kv ref value (equivalent)
-    
-    bool hvena_stat;     //!< HV ENA enable signal readback status
-    bool sw1_stat;       //!< Current stat of the SW1 switch
-    bool sw2_stat;       //!< Current stat of the SW2 switch
-    
-}_GENERATOR_Struct;
+    float kvsens;//!< current detected KV sens
+    unsigned short kvsens_dac;//!< last converted kv sens
+}_SENS_Struct_t;
 
-ext _GENERATOR_Struct _GENERATOR_Data;
+typedef struct generator_data{
+    _VREF_Struct_t refrence; //!< Reference data to generate the expected kV outputs 
+    _SENS_Struct_t sensing;  //!< Signal monitoring
+    _GEN_GPIO_t    gpio; //!< HArdware IO lines controlling the generator
+    
+}_GENERATOR_Struct_t;
 
-/**
- * Module Initialization
- */
+
+
 ext void GeneratorInit (void);
+ext bool GeneratorSetKvRef(float kv );
 
-#define HVREF_SHTD     0x00
-#define HVREF_RUN      0x10
-#define HVREF_GAINx1   0x20
-#define HVREF_GAINx2   0x00
-ext bool GeneratorHvrefSet(unsigned char ctrl, unsigned short value );
-
-/**
- * Sets the Voltage Reference based on the requested ouput HV Volage.
- * 
- * @param kv: Output voltage in Volt
- * @return 
- * + true: ok
- * + false: dac writing error or invalid voltage request
- */
-ext bool GeneratorHVSet(float kv );
-
+ext bool GetHVEnaFeedback(void);
+ext void GeneratorSetHVEna(bool stat);
+ext void GeneratorSetMainSwitches(bool sw1, bool sw2);
 
 // End Module Definition
 #endif 

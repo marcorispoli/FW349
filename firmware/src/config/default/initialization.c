@@ -133,9 +133,9 @@ void SYS_Initialize ( void* data )
 
     EVSYS_Initialize();
 
-    SERCOM4_SPI_Initialize();
-
     CAN0_Initialize();
+
+    SERCOM4_SPI_Initialize();
 
     EIC_Initialize();
 
@@ -148,6 +148,8 @@ void SYS_Initialize ( void* data )
     TC2_TimerInitialize();
 
     TC4_TimerInitialize();
+
+    TCC0_TimerInitialize();
 
     ADC0_Initialize();
     ADC1_Initialize();

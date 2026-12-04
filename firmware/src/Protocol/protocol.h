@@ -29,7 +29,7 @@ typedef struct {
 
 typedef enum{
     MET_CAN_APP_DEVICE_ID    =  0x19,     //!< Application DEVICE CAN Id address
-    MET_CAN_STATUS_REGISTERS =  3,        //!< Defines the total number of implemented STATUS registers 
+    MET_CAN_STATUS_REGISTERS =  7,        //!< Defines the total number of implemented STATUS registers 
     MET_CAN_DATA_REGISTERS   =  1,        //!< Defines the total number of implemented Application DATA registers 
     MET_CAN_PARAM_REGISTERS  =  2         //!< Defines the total number of implemented PARAMETER registers 
 }PROTOCOL_DEFINITION_DATA_t;
@@ -52,6 +52,10 @@ typedef enum{
     SYSTEM_STATUS_IDX = 0, //!< This is the System general data status register 
     MAS_MONITOR_STATUS_IDX = 1, //!< This is the mAs test related status register
     MAS_INTEGRATOR_STATUS_IDX = 2, //!< This register provides the last integration result
+    EXPOSURE_RESULT_INFO_IDX = 3, //!< This register provides the last exposure resulting iinformation
+    EXPOSURE_RESULT_PRE_IDX = 4, //!< This register provides the last exposed pre pulse (if present)  (time and mAs)
+    EXPOSURE_RESULT_PULSE_IDX = 5, //!< This register provides the last exposed pulse data (if present) (time and mAs)            
+    EXPOSURE_RESULT_TOMO_PULSE_IDX = 6, //!< This register provides the last exposed tomo pulse data (if present) (time and mAs)            
 }STATUS_INDEX_t;
 
     /**
@@ -75,7 +79,12 @@ typedef enum{
         unsigned char starter_speed_mode_output:1;           //!< This is the status of the starter hardware speed mode output
         unsigned char starter_run_mode_output:1;             //!< This is the status of the starter hardware run mode output
         
-        unsigned char d2; 
+        // Questa sezione DEVE essere associata al byte D2. Il dato viene restituito nella Executed del comando di esposizione
+        unsigned char exposure_activated:1;                  //!< The Exposure sequence is running
+        unsigned char request_aec:1;                         //!< Waiting for the AEC data
+        unsigned char exposure_completed:1;                  //!< The whole Exposure sequence is completed
+        unsigned char d2:5;                  
+        
         unsigned char d3; 
     }SYSTEM_STATUS_t;
     
@@ -117,15 +126,92 @@ typedef enum{
     }MAS_INTEGRATOR_STATUS_t;
     
     
+    /**
+     *  \ingroup ExposureCanInterface
+     * 
+     *   STATUS REGISTER ADDRESS: 3
+     * 
+     *   This Status register provides the result information of the last exposure sequence.
+     */
+    typedef struct {
+        const unsigned char idx; //!< ID Address = 3 
+
+        unsigned char executed_mode;       //!< This is the exposure mode
+        unsigned char executed_code;       //!< This is the resulting code
+        
+        unsigned char pre_pulse:1;         //!< The Pre pulse has been executed in this exposure
+        unsigned char main_pulse:1;        //!< The 2D Main pulse has been executed in this exposure
+        unsigned char tomo_pulse:1;        //!< The 3D Pulses have been executed in this exposure
+        unsigned char d2:5;
+        
+        unsigned char d3;
+        
+    }EXPOSURE_RESULT_INFO_t;
+    
+    /**
+     *  \ingroup ExposureCanInterface
+     * 
+     *   STATUS REGISTER ADDRESS: 4
+     * 
+     *   This Status register provides the resulting data of the Pre Pulse
+     */
+    typedef struct {
+        const unsigned char idx; //!< ID Address = 4
+
+        unsigned char dmas_integrated_L;    //!< This is the total integrated mAs in 0.1 mAs units (low byte)
+        unsigned char dmas_integrated_H;    //!< This is the total integrated mAs in 0.1 mAs units (high byte)
+        unsigned char mas_time_L;           //!< This is the time measured for the integration in ms (low byte)
+        unsigned char mas_time_H;           //!< This is the time measured for the integration in ms (HIGH byte)        
+    }EXPOSURE_RESULT_PRE_t;
+    
+    /**
+     *  \ingroup ExposureCanInterface
+     * 
+     *   STATUS REGISTER ADDRESS: 5
+     * 
+     *   This Status register provides the resulting data of the Main Pulse
+     */
+    typedef struct {
+        const unsigned char idx; //!< ID Address = 5
+
+        unsigned char dmas_integrated_L;    //!< This is the total integrated mAs in 0.1 mAs units (low byte)
+        unsigned char dmas_integrated_H;    //!< This is the total integrated mAs in 0.1 mAs units (high byte)
+        unsigned char mas_time_L;           //!< This is the time measured for the integration in ms (low byte)
+        unsigned char mas_time_H;           //!< This is the time measured for the integration in ms (HIGH byte)        
+    }EXPOSURE_RESULT_PULSE_t;
+            
+    /**
+     *  \ingroup ExposureCanInterface
+     * 
+     *   STATUS REGISTER ADDRESS: 6
+     * 
+     *   This Status register provides the resulting data of the Tomo  Pulse
+     */
+    typedef struct {
+        const unsigned char idx; //!< ID Address = 6
+
+        unsigned char dmas_integrated_L;    //!< This is the total integrated mAs in 0.1 mAs units (low byte)
+        unsigned char dmas_integrated_H;    //!< This is the total integrated mAs in 0.1 mAs units (high byte)
+        unsigned char mas_time_L;           //!< This is the time measured for the integration in ms (low byte)
+        unsigned char mas_time_H;           //!< This is the time measured for the integration in ms (HIGH byte)        
+    }EXPOSURE_RESULT_TOMO_PULSE_t;
+    
     #ifdef _PROTOCOL_C       
         SYSTEM_STATUS_t SystemStatusRegister = {.idx=SYSTEM_STATUS_IDX};
         MAS_MONITOR_STATUS_t MasMonitorStatusRegister = {.idx=MAS_MONITOR_STATUS_IDX};
         MAS_INTEGRATOR_STATUS_t MasIntegratorStatusRegister = {.idx=MAS_INTEGRATOR_STATUS_IDX};
-        
+        EXPOSURE_RESULT_INFO_t ExposureResultInfoRegister = {.idx=EXPOSURE_RESULT_INFO_IDX};
+        EXPOSURE_RESULT_PRE_t ExposureResultPreRegister = {.idx=EXPOSURE_RESULT_PRE_IDX};
+        EXPOSURE_RESULT_PULSE_t ExposureResultPulseRegister = {.idx=EXPOSURE_RESULT_PULSE_IDX};
+        EXPOSURE_RESULT_TOMO_PULSE_t ExposureResultTomoPulseRegister = {.idx=EXPOSURE_RESULT_TOMO_PULSE_IDX};
     #else
         extern SYSTEM_STATUS_t SystemStatusRegister;
         extern MAS_MONITOR_STATUS_t MasMonitorStatusRegister;
         extern MAS_INTEGRATOR_STATUS_t MasIntegratorStatusRegister;
+        extern EXPOSURE_RESULT_INFO_t ExposureResultInfoRegister;
+        extern EXPOSURE_RESULT_PRE_t ExposureResultPreRegister;
+        extern EXPOSURE_RESULT_PULSE_t ExposureResultPulseRegister;
+        extern EXPOSURE_RESULT_TOMO_PULSE_t ExposureResultTomoPulseRegister;
     #endif  
         
         
@@ -215,13 +301,17 @@ typedef struct {
 /**
  * \ingroup mAsmeterCanInterface
  * \ingroup StarterCanInterface
+ * \ingroup ExposureCanInterface
  */ 
 typedef enum{
    CMD_ABORT = 0,               //!< Abort Command
    CMD_MAS_AUTO_CALIBRATION=1,    //!< Auto Calibration Activation Command
    CMD_MAS_MANUAL_CALIBRATION=2,  //!< Manual Calibration Activation Command
    CMD_MAS_START_INTEGRATOR=3,    //!< Execute an Integration session
-   CMD_STARTER=4,                 //!< Starter Device activation commands
+   CMD_STARTER=4,                 //!< Starter Device activation commands           
+   CMD_EXPOSURE_GEN_DATA=5,       //!< UPLOAD THE GENERATOR DATA FOR THE EXPOSURE 
+   CMD_EXPOSURE_MAS_DATA=6,       //!< UPLOAD THE INTEGRATION DATA FOR THE EXPOSURE 
+   CMD_EXPOSURE_START=7,          //!< ACTIVATE THE EXPOSURE SEQUENCE WITH THE MODE AND OPTIONS
 }PROTOCOL_COMMANDS_t;
 
 /**

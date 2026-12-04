@@ -4,6 +4,7 @@
 #include "protocol.h"
 #include "../masmeter/mas.h"
 #include "../starter/starter.h"
+#include "../exposure/exposure.h"
 
 
 static void ApplicationProtocolCommandHandler(uint8_t cmd, uint8_t d0,uint8_t d1,uint8_t d2,uint8_t d3 ); //!< This is the Command protocol callback
@@ -156,7 +157,7 @@ void _CMD_MAS_START_INTEGRATOR(uint8_t d0,uint8_t d1,uint8_t d2,uint8_t d3){
 * + ERROR: MET_CAN_COMMAND_NOT_ENABLED in case of disabled condition (fault).
 * + ERROR: MET_CAN_COMMAND_BUSY in case of command pending.
 */
-void _CMD_STARTER(uint8_t d0,uint8_t d1,uint8_t d2,uint8_t d3){
+void _CMD_STARTER(uint8_t d0){
    int retcode = 0;
     
    switch(d0){
@@ -191,6 +192,235 @@ void _CMD_STARTER(uint8_t d0,uint8_t d1,uint8_t d2,uint8_t d3){
    return;
 }
 
+
+/**
+* \ingroup ExposureCanInterface
+* 
+* Command ID: CMD_EXPOSURE_GEN_DATA (see \ref PROTOCOL_COMMANDS_t)
+* 
+* This command uploads the Generator related data for a given exposure pulse in a sequence.
+* 
+* The Exposure sequence can be made with three different pulse types:
+* + A Pre exposure pulse (called pre): this is the first pulse used in an AEC sequence (2D o 3D);
+* + A Main Pulse (called Pulse): this is a Main pulse in a Manual or AEC 2D sequence.
+* + A Tomo Pulse (called Tomo Pulse): this is a Main pulse in a Manual or AEC 3D sequence.
+*  
+* The Parameter d0 defines the target pulse:
+* |D0|TARGET PULSE|
+* |:--:|:--:|
+* |0|PRE PULSE|   
+* |1|MAIN PULSE|
+* |2|TOMO PULSE|
+* 
+* The Parameter D1 and D2 defines the requested kV in 100V units, called dKv (200 dKv = 20.0kV) 
+* + Target dkV = (D1 + 256 * D2)
+* 
+* @remark The valid target kV is in the range of 20 to 49 kV ([d2:d1] in the range of 200:490 )
+* @warning the command is rejected in the case of an invalid kV parameter
+* 
+* The Parameter D3 defines the generator features:
+* D3.b0 = Main Switch 1 Status;
+* D3.b1 = Main Switch 2 Status;
+* 
+* 
+* @param d0: Target Pulse Code
+* @param d1: dkV low byte 
+* @param d2: dkV high byte
+* @param d3: Options
+* 
+* @return
+* 
+* + SUCCESS: MET_Can_Protocol_returnCommandExecuted(0,0);
+* + ERROR: MET_CAN_COMMAND_INVALID_DATA
+* 
+*/
+void _CMD_EXPOSURE_GEN_DATA(uint8_t d0,uint8_t d1,uint8_t d2,uint8_t d3){
+   
+   // Il caricamento dei dati è consentito solo se il segnale XRAY REQUEST 
+   // (pulsante raggi) è attivo.
+   if(!GetXrayRequest()){
+        MET_Can_Protocol_returnCommandError(MET_CAN_COMMAND_NOT_ENABLED);
+        return;
+   }
+   
+   // Controllo sull'entità dei kV
+   unsigned short dkv = ((unsigned short) d1 + 256 * (unsigned short) d2);
+   if( (dkv<200) || (dkv>490)) {
+       MET_Can_Protocol_returnCommandError(MET_CAN_COMMAND_INVALID_DATA);
+        return;
+   }
+   
+   _EXPOSURE_PULSE_TYPE_t pulse = (_EXPOSURE_PULSE_TYPE_t) d0;
+   if(pulse == EXPOSURE_PRE_PULSE){
+       // Dati pre impulso
+       EXPOSURE_Data.expdata.pre_pulse.generator.validated = true;       
+       EXPOSURE_Data.expdata.pre_pulse.generator.dkv = dkv;
+       EXPOSURE_Data.expdata.pre_pulse.generator.sw1 = d3 & 0x1;
+       EXPOSURE_Data.expdata.pre_pulse.generator.sw2 = d3 & 0x2;
+   }else if(pulse == EXPOSURE_MAIN_PULSE){
+       // Dati impulso 2D
+       EXPOSURE_Data.expdata.main_pulse.generator.validated = true;       
+       EXPOSURE_Data.expdata.main_pulse.generator.dkv = dkv;
+       EXPOSURE_Data.expdata.main_pulse.generator.sw1 = d3 & 0x1;
+       EXPOSURE_Data.expdata.main_pulse.generator.sw2 = d3 & 0x2;
+   }else if(pulse == EXPOSURE_TOMO_PULSE){
+       // Dati impulso Tomo
+       EXPOSURE_Data.expdata.tomo_pulse.generator.validated = true;       
+       EXPOSURE_Data.expdata.tomo_pulse.generator.dkv = dkv;
+       EXPOSURE_Data.expdata.tomo_pulse.generator.sw1 = d3 & 0x1;
+       EXPOSURE_Data.expdata.tomo_pulse.generator.sw2 = d3 & 0x2;
+   }
+   
+   
+   MET_Can_Protocol_returnCommandExecuted(0,0);
+   return;
+}
+
+/**
+* \ingroup ExposureCanInterface
+* 
+* Command ID: CMD_EXPOSURE_MAS_DATA (see \ref PROTOCOL_COMMANDS_t)
+* 
+* This command uploads the Integrator related data for a given exposure pulse in a sequence.
+* 
+* The Exposure sequence can be made with three different pulse types:
+* + A Pre exposure pulse (called pre): this is the first pulse used in an AEC sequence (2D o 3D);
+* + A Main Pulse (called Pulse): this is a Main pulse in a Manual or AEC 2D sequence.
+* + A Tomo Pulse (called Tomo Pulse): this is a Main pulse in a Manual or AEC 3D sequence.
+*  
+* The Parameter d0 defines the target pulse:
+* |D0|TARGET PULSE|
+* |:--:|:--:|
+* |0|PRE PULSE|   
+* |1|MAIN PULSE|
+* |2|TOMO PULSE|
+* 
+* The Parameter D1 and D2 defines the requested mAs in 0.1 mAs units (called dmAs: 200 dmAs = 20 mAs) 
+* + Target dmAs = (D1 + 256 * D2)
+* 
+* @remark The valid target mAs is in the range of 0.1 to 640 mAs ([d2:d1] in the range of 1:6400 )
+* @warning the command is rejected in the case of an invalid mAs parameter
+* 
+* The Parameter D3 defines the exposure Timeout expressed in 0.1 seconds/unit 
+* + The maximum timeout for a pulse hence is 25.5 seconds
+* 
+ * 
+ * @param d0: Target Pulse Code
+ * @param d1: dmAs low byte 
+ * @param d2: dmAs high byte
+ * @param d3: Timeout (100ms unit)
+ * 
+ * @return
+ * 
+ * + SUCCESS: MET_Can_Protocol_returnCommandExecuted(0,0);
+ * + ERROR: MET_CAN_COMMAND_INVALID_DATA
+ */
+void _CMD_EXPOSURE_MAS_DATA(uint8_t d0,uint8_t d1,uint8_t d2,uint8_t d3){
+   // Il caricamento dei dati è consentito solo se il segnale XRAY REQUEST 
+   // (pulsante raggi) è attivo.
+   if(!GetXrayRequest()){
+        MET_Can_Protocol_returnCommandError(MET_CAN_COMMAND_NOT_ENABLED);
+        return;
+   }
+   
+   // Controllo sull'entità dei mAs
+   unsigned short dmas = ((unsigned short) d1 + 256 * (unsigned short) d2);
+   if(dmas>6400) {
+       MET_Can_Protocol_returnCommandError(MET_CAN_COMMAND_INVALID_DATA);
+       return;
+   }
+   _EXPOSURE_PULSE_TYPE_t pulse = (_EXPOSURE_PULSE_TYPE_t) d0;
+   
+   if(pulse == EXPOSURE_PRE_PULSE){
+       // Dati pre impulso
+       EXPOSURE_Data.expdata.pre_pulse.integrator.validated = true;       
+       EXPOSURE_Data.expdata.pre_pulse.integrator.dmas = dmas;
+       EXPOSURE_Data.expdata.pre_pulse.integrator.tmo_ms = d3 * 100;
+   }else if(pulse == EXPOSURE_MAIN_PULSE){
+       // Dati impulso 2D
+       EXPOSURE_Data.expdata.main_pulse.integrator.validated = true;       
+       EXPOSURE_Data.expdata.main_pulse.integrator.dmas = dmas;
+       EXPOSURE_Data.expdata.main_pulse.integrator.tmo_ms = d3 * 100;
+   }else if(pulse == EXPOSURE_TOMO_PULSE){
+       // Dati impulso Tomo
+       EXPOSURE_Data.expdata.tomo_pulse.integrator.validated = true;       
+       EXPOSURE_Data.expdata.tomo_pulse.integrator.dmas = dmas;
+       EXPOSURE_Data.expdata.tomo_pulse.integrator.tmo_ms = d3 * 100;
+   }
+   
+   
+   MET_Can_Protocol_returnCommandExecuted(0,0);
+   return;
+}
+
+/**
+* \ingroup ExposureCanInterface
+* 
+* Command ID: CMD_EXPOSURE_START (see \ref PROTOCOL_COMMANDS_t)
+* 
+* This command starts an exposure sequence. 
+* 
+*  
+* The Parameter d0 defines the exposure sequence mode:
+* |D0|EXPOSURE MODE|
+* |:--:|:--:|
+* |0|MANUAL 2D EXPOSURE|   
+* |1|AEC 2D EXPOSURE|
+* |2|MANUAL TOMO EXPOSURE|
+* |3|TOMO WITH AEC EXPOSURE|
+* 
+* The Parameter D1 defines the Options of the exposure (see \ref _EXPOSURE_OPTIONS_t)
+* The Options are Bit Fields OR conditions where each bnit enable/disable/set a given option
+* as described by the following table: 
+* |D1-BIT|OPTION NAME|DESCRIPTION|
+* |:--:|:--:|:--:|
+* |B0|EXPOPT_USE_GRID|The Exposure requires the Grid device synch signals|   
+* |B1|EXPOPT_USE_DETECTOR|The Exposure requires the Detector device synch signals|   
+* |B2|EXPOPT_USE_HS_STARTER|The Exposure requires the High Speed rotation (*)|   
+* |B3|EXPOPT_USE_FILAMENT_SYNC|The Exposure requires the Filament Synch signals|
+* |B3|EXPOPT_TIMEOUT_ADMITTED|The Exposure admits the Integrator Timeout as a valid exposure termination|   
+* 
+* @note (*) If the High Speed option is cleared, the Low Speed is used instead.
+* @remark If the High Speed Rotation is already running, the Low Speed option is ignored.
+* 
+* @remark The Procedure can Start only if the Generator and Integrator data are present!
+*  
+* 
+* @param d0: Exposure Mode
+* @param d1: Exposure Options
+* 
+* @return
+* 
+* + SUCCESS: MET_Can_Protocol_returnCommandExecuting(0,0);
+* + ERROR: MET_CAN_COMMAND_INVALID_DATA
+*/
+void _CMD_EXPOSURE_START(uint8_t d0,uint8_t d1){
+   // Il caricamento dei dati è consentito solo se il segnale XRAY REQUEST 
+   // (pulsante raggi) è attivo.
+   if(!GetXrayRequest()){
+        MET_Can_Protocol_returnCommandError(MET_CAN_COMMAND_NOT_ENABLED);
+        return;
+   }
+  
+   // Definizione dei parametri
+  _EXPOSURE_MODE_t exposure_mode = (_EXPOSURE_MODE_t) d0;
+  if(exposure_mode >= EXPOSURE_INVALID){
+      MET_Can_Protocol_returnCommandError(MET_CAN_COMMAND_INVALID_DATA);
+      return;
+  }
+  
+  _EXPOSURE_OPTIONS_t exposure_options = (_EXPOSURE_OPTIONS_t) d1;
+   
+  EXPOSURE_Data.expdata.mode = exposure_mode;
+  EXPOSURE_Data.expdata.options = exposure_options;
+  
+  if(ExposureStart()) MET_Can_Protocol_returnCommandExecuting();
+  else MET_Can_Protocol_returnCommandError(MET_CAN_COMMAND_INVALID_DATA);
+  
+  return;
+}
+
+
 /**
  * This is the Command Handler implementation
  *  
@@ -201,12 +431,24 @@ void ApplicationProtocolCommandHandler(uint8_t cmd, uint8_t d0,uint8_t d1,uint8_
         case CMD_MAS_AUTO_CALIBRATION: _CMD_MAS_AUTO_CALIBRATION(); break;            
         case CMD_MAS_MANUAL_CALIBRATION:_CMD_MAS_MANUAL_CALIBRATION(d0); break;
         case CMD_MAS_START_INTEGRATOR: _CMD_MAS_START_INTEGRATOR(d0,d1,d2,d3); break;
-        case CMD_STARTER:_CMD_STARTER(d0,d1,d2,d3); break;
+        case CMD_STARTER:_CMD_STARTER(d0); break;
+        
+        case CMD_EXPOSURE_GEN_DATA: _CMD_EXPOSURE_GEN_DATA(d0,d1,d2,d3); break;
+        case CMD_EXPOSURE_MAS_DATA: _CMD_EXPOSURE_MAS_DATA(d0,d1,d2,d3); break;
+        case CMD_EXPOSURE_START: _CMD_EXPOSURE_START(d0,d1); break;
+        
         default:MET_Can_Protocol_returnCommandError(MET_CAN_COMMAND_NOT_AVAILABLE);
     }
     return;
 }
-        
+
+/*
+ 
+ CMD_EXPOSURE_GEN_DATA=5,       //!< UPLOAD THE GENERATOR DATA FOR THE EXPOSURE 
+   CMD_EXPOSURE_MAS_DATA=6,       //!< UPLOAD THE INTEGRATION DATA FOR THE EXPOSURE 
+   CMD_EXPOSURE_START=7,          //!< ACTIVATE THE EXPOSURE SEQUENCE WITH THE MODE AND OPTIONS
+ 
+ */
 
 /**
  * This function assign a status register data to the STATUS REGISTERS of the CAN BUS

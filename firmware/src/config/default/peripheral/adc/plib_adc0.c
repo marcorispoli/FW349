@@ -61,7 +61,6 @@
 // Section: Global Data
 // *****************************************************************************
 // *****************************************************************************
-ADC_CALLBACK_OBJ ADC0_CallbackObject;
 
 #define ADC0_BIASCOMP_POS  (2)
 #define ADC0_BIASCOMP_Msk   (0x7 << ADC0_BIASCOMP_POS)
@@ -97,10 +96,10 @@ void ADC0_Initialize( void )
             | ADC_CALIB_BIASREFBUF(((*(uint64_t*)SW0_ADDR) & ADC0_BIASREFBUF_Msk)>> ADC0_BIASREFBUF_POS );
 
     /* prescaler */
-    ADC0_REGS->ADC_CTRLA = ADC_CTRLA_PRESCALER_DIV8;
+    ADC0_REGS->ADC_CTRLA = ADC_CTRLA_PRESCALER_DIV256;
 
     /* Sampling length */
-    ADC0_REGS->ADC_SAMPCTRL = ADC_SAMPCTRL_SAMPLEN(31U);
+    ADC0_REGS->ADC_SAMPCTRL = ADC_SAMPCTRL_SAMPLEN(58U);
 
     /* reference */
     ADC0_REGS->ADC_REFCTRL = ADC_REFCTRL_REFSEL_INTVCC1;
@@ -117,8 +116,6 @@ void ADC0_Initialize( void )
 
     /* Clear all interrupt flags */
     ADC0_REGS->ADC_INTFLAG = ADC_INTFLAG_Msk;
-    /* Enable interrupts */
-    ADC0_REGS->ADC_INTENSET = ADC_INTENSET_RESRDY_Msk;
 
     while(ADC0_REGS->ADC_SYNCBUSY)
     {
@@ -222,22 +219,16 @@ void ADC0_InterruptsDisable(ADC_STATUS interruptMask)
     ADC0_REGS->ADC_INTENCLR = interruptMask;
 }
 
-/* Register callback function */
-void ADC0_CallbackRegister( ADC_CALLBACK callback, uintptr_t context )
+/* Check whether result is ready */
+bool ADC0_ConversionStatusGet( void )
 {
-    ADC0_CallbackObject.callback = callback;
-
-    ADC0_CallbackObject.context = context;
-}
-
-void ADC0_RESRDY_InterruptHandler( void )
-{
-    ADC_STATUS status;
-    status = (ADC_STATUS) (ADC0_REGS->ADC_INTFLAG & ADC_INTFLAG_RESRDY_Msk);
-    /* Clear interrupt flag */
-    ADC0_REGS->ADC_INTFLAG = ADC_INTFLAG_RESRDY_Msk;
-    if (ADC0_CallbackObject.callback != NULL)
+    bool status;
+    status =  (bool)((ADC0_REGS->ADC_INTFLAG & ADC_INTFLAG_RESRDY_Msk) >> ADC_INTFLAG_RESRDY_Pos);
+    if (status == true)
     {
-        ADC0_CallbackObject.callback(status, ADC0_CallbackObject.context);
+        /* Clear interrupt flag */
+        ADC0_REGS->ADC_INTFLAG = ADC_INTFLAG_RESRDY_Msk;
     }
+    return status;
 }
+

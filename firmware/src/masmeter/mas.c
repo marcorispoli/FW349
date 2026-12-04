@@ -27,9 +27,18 @@ static void masVrefActivation(bool stat);
 static void masMonitorIntegrationStart(unsigned short period_ms);
 static void masMonitorIntegrationStop(void);
 static void MasInternalCurrentMonitor(bool stat, bool internal_vref);
+static unsigned short getCalibratedAnodicCurrent(unsigned short pulses, unsigned short integration_10ms_time);
+
 
 /**
  * \ingroup mAsmeterImplementation
+ * 
+ * This is the default Integrator callback called in the case no callback should be passed 
+ * to the StartIntegrator routine.
+ * 
+ * This callback is used by the External activation command to test the 
+ * behavior of the Integrator module.
+ * 
  */
 static void MasIntegratorDefaultCallback_Overflow(bool tmo, unsigned short dmas, unsigned short time_ms){
     
@@ -44,31 +53,70 @@ static void MasIntegratorDefaultCallback_Overflow(bool tmo, unsigned short dmas,
 /**
  * \ingroup mAsmeterImplementation
  * 
+ * This is the Overflow callback of the counter of the Integrator.
+ * 
+ * The Overflow of the Counter means that the requested mAs have been 
+ * integrated before the timeout.
+ *  
  * @param status
  * @param context
  */
 static void TC2_Overflow(TC_TIMER_STATUS status, uintptr_t context){
     // Fine Integrazione con successo
      if(MAS_Data.integrator.status){    
-        StopIntegrator(false);
+        StopIntegrator(false,0);
         return;
     }
 }
 /**
  * \ingroup mAsmeterImplementation
- * This is a One Sho Timer to calculate the current mAs pulses in a timed slot
+ * 
+ * This is the main Timer (TC0) overflow callback used to monitor the anodic current 
+ * and to timeouts the Integrator when activated.
+ * 
+ * This Timer acts differently if the Integrator is active 
+ * or not.
+ * 
+ * When the Integrator is active, this timer expires every 10ms. The 
+ * anodic current is then calculated based on the pulses counted in this interval time.
+ * The Timeout of the Integrator is achieved counting the number of overflows.
+ * 
+ * When the Monitor or Calibration is running, this timr expires every 1000 ms
+ * and the Calibrated current or monitor current is then calculated on his base time.
+ * 
+ * The calibration actually uses more than one second and the number of iteration 
+ * is passed as parameter in the Calibration activation procedures.
  * 
  * @param status
  * @param context
  */
 static void TCO_MasCallback(TC_TIMER_STATUS status, uintptr_t context){
+   
     
     ///////////////////  SEZIONE DEDICATA ALL'INTEGRATORE //////////////////////
     // Timeout dell'integratore 
     // Quando l'integratore viene attivato (per integrare i mAs) questo timer 
     // è utilizzato per segnalare il timeout
     if(MAS_Data.integrator.status){
-        StopIntegrator(true);
+        // Timeout event
+        if(!MAS_Data.integrator.timeout_10ms_cicles){
+            StopIntegrator(true,0);
+        }else{
+            MAS_Data.integrator.timeout_10ms_cicles--;
+            MAS_Data.integrator.integrated_time_ms += 10;
+            
+            // Calcolo della corrente anodica sulla base degli impulsi calcolati in 5ms
+            unsigned long pulses = TC2_Timer32bitCounterGet() - MAS_Data.integrator.pulse_count;
+            MAS_Data.integrator.anodic_current = getCalibratedAnodicCurrent(pulses ,1);
+            MAS_Data.integrator.pulse_count = TC2_Timer32bitCounterGet();
+            
+            MasMonitorStatusRegister.mas_counts_H = (unsigned char)((pulses>> 8) & 0x00FF);
+            MasMonitorStatusRegister.mas_counts_L = (unsigned char) pulses;  
+            MasMonitorStatusRegister.mas_anodic_current_L = MAS_Data.integrator.anodic_current;
+            MasMonitorStatusRegister.mas_anodic_current_H = (MAS_Data.integrator.anodic_current>>8);
+            encodeStatusRegister(&MasMonitorStatusRegister);
+        }
+        
         return;
     }
     
@@ -78,7 +126,16 @@ static void TCO_MasCallback(TC_TIMER_STATUS status, uintptr_t context){
     // un singolo time slot di integrazione.    
     MAS_Data.monitor.pulses = TC2_Timer32bitCounterGet();
     TC2_Timer32bitCounterSet(0);
-        
+    
+    // Aggiorna il conteggio sul registro
+    MasMonitorStatusRegister.mas_counts_H = ((MAS_Data.monitor.pulses >> 8) & 0x00FF);
+    MasMonitorStatusRegister.mas_counts_L = MAS_Data.monitor.pulses & 0x00FF;  
+
+    MAS_Data.monitor.anodic_current = getCalibratedAnodicCurrent(MAS_Data.monitor.pulses, MAS_Data.monitor.integration_time_ms / 10) ;
+    MasMonitorStatusRegister.mas_anodic_current_L = MAS_Data.monitor.anodic_current;
+    MasMonitorStatusRegister.mas_anodic_current_H = (MAS_Data.monitor.anodic_current>>8);
+    encodeStatusRegister(&MasMonitorStatusRegister);
+
     // Se c'è in corso una calibrazione, aggiunge i conteggi e gestisce il
     // numero di iterazioni
     if(MAS_Data.calibration.status){
@@ -124,6 +181,11 @@ void MasParameterInit(void){
 
 /**
  * \ingroup mAsmeterImplementation
+ * 
+ * This is the Initialization module.
+ * 
+ * This function shall be called before the while() cycle
+ * and after the Can Bus initialization.
  */
 void MasInit(void){
     
@@ -210,7 +272,7 @@ unsigned short getCalibratedAnodicCurrent(unsigned short pulses, unsigned short 
     float calibrated_test_pulse = (float) ((unsigned short) MasParamRegister.calibrated_L + (unsigned short) MasParamRegister.calibrated_H * 256);
     
     // Scala rispetto al tempo di integrazione attuale rispetto a quello usato in calibrazione
-    float ki = (float) integration_10ms_time / MasParamRegister.calibrated_10ms_time ;
+    float ki = (float) MasParamRegister.calibrated_10ms_time/ (float) integration_10ms_time ;
     
     return (unsigned short) ((float) pulses * (float) MasParamRegister.calibrated_ma * ki /(calibrated_test_pulse));
     
@@ -234,7 +296,8 @@ void ComputeCalibrationResult(void){
 
 /**
  * \ingroup mAsmeterImplementation
- * RTC GEneral Purpose timer to handle the Mas Activities in Idle
+ * 
+ * RTC GEneral Purpose timer to handle the Mas Activities in Idle time
  */
 void rtcMas15msCallback(void){
    
@@ -250,21 +313,7 @@ void rtcMas15msCallback(void){
            (SystemDataRegister.mas_internal_monitor != MAS_Data.monitor.status ) || 
            (SystemDataRegister.mas_monitor_with_vref != MAS_Data.monitor.vref_stat )
           )
-            MasInternalCurrentMonitor(SystemDataRegister.mas_internal_monitor,SystemDataRegister.mas_monitor_with_vref);
-
-        // Durante il monitoring, il valore degli impulsi e della corrente anodica stimata viene aggiornato 
-        // nella struttura dati e nei registri del protocollo Can
-        if(MAS_Data.monitor.status){
-            // Aggiorna il conteggio sul registro
-            MasMonitorStatusRegister.mas_counts_H = ((MAS_Data.monitor.pulses >> 8) & 0x00FF);
-            MasMonitorStatusRegister.mas_counts_L = MAS_Data.monitor.pulses & 0x00FF;  
-
-            MAS_Data.monitor.anodic_current = getCalibratedAnodicCurrent(MAS_Data.monitor.pulses, MAS_Data.monitor.integration_time_ms / 10) ;
-            MasMonitorStatusRegister.mas_anodic_current_L = MAS_Data.monitor.anodic_current;
-            MasMonitorStatusRegister.mas_anodic_current_H = (MAS_Data.monitor.anodic_current>>8);
-            encodeStatusRegister(&MasMonitorStatusRegister);
-
-        }
+          MasInternalCurrentMonitor(SystemDataRegister.mas_internal_monitor,SystemDataRegister.mas_monitor_with_vref);
     }
     
     // Gestione del termine auto-calibrazione
@@ -281,6 +330,16 @@ void rtcMas15msCallback(void){
 
 /**
  * \ingroup mAsmeterImplementation
+ * \ingroup mAsmeterInternalInterface
+ * 
+ * This function activates the Auto Calibration procedure.
+ * 
+ * The Auto calibration procedure activates the reference voltage 
+ * (2.04V) on the mAsmeter input, simulating a 204mA of anodic current.
+ * 
+ * The 1 second integration time is then used to count the 
+ * pulses that will be used as reference for the Anodic Current estimation 
+ * and for the conversion from mAs and Integrator pulses.
  * 
  * @return 
  */
@@ -316,8 +375,16 @@ bool MasAutoCalibration(void){
 
 /**
  * \ingroup mAsmeterImplementation
+ * \ingroup mAsmeterInternalInterface
  * 
- * @param anodic_current
+ * This function activates the Manual calibration procedure.
+ * 
+ * The Manual calibration procedure requires to 
+ * apply an external anodic current (or equivalent voltage) 
+ * and to provide the wanted integration time.
+ * 
+ * @param anodic_current this is the anodic current used for the calibration.
+ * 
  * @return 
  */
 bool MasManualCalibration(unsigned char anodic_current){
@@ -472,7 +539,7 @@ void masVrefActivation(bool stat){
  * @return 
  */
 bool StartIntegrator(unsigned short dmAs, unsigned short timeout_ms, MAS_COMPLETE_CALLBACK callback){    
-    LED_FLT_Set();
+    
     
     // Blocca tutte le attività in Idle
     masMonitorIntegrationStop();
@@ -504,8 +571,12 @@ bool StartIntegrator(unsigned short dmAs, unsigned short timeout_ms, MAS_COMPLET
     TC2_TimerCommandSet(1);
     
 
-    // Attiva il Timeout
-    TC0_Timer32bitPeriodSet(TC0_ms_to_TICK(timeout_ms));         
+    // Attiva il Timeout timer in slots da 5ms
+    TC0_Timer32bitPeriodSet(TC0_ms_to_TICK(10));
+    MAS_Data.integrator.timeout_10ms_cicles = timeout_ms/10;
+    MAS_Data.integrator.pulse_count = 0;
+    MAS_Data.integrator.integrated_time_ms = 0;
+    //TC0_Timer32bitPeriodSet(TC0_ms_to_TICK(timeout_ms));         
     TC0_TimerStart();
     TC0_TimerCommandSet(1);
     
@@ -514,6 +585,8 @@ bool StartIntegrator(unsigned short dmAs, unsigned short timeout_ms, MAS_COMPLET
 
 /**
  * \ingroup mAsmeterImplementation
+ * \ingroup mAsmeterInternalInterface
+ *  
  * This function terminates the Integrator process.
  * 
  * + The function can be called by the TC2 Counter if the total count is completed (timeout=false)
@@ -522,39 +595,62 @@ bool StartIntegrator(unsigned short dmAs, unsigned short timeout_ms, MAS_COMPLET
  * The function calculates the total integrated mAs and the integration time 
  * that will be available in the MAS_Data.integrator structure.
  * 
- * The Callback passed as parameter in the StartIntegrator() routine is then called.
+ * The Callback passed as parameter will be called or, if null, 
+ * The Callback passed as parameter in the StartIntegrator() routine is then called or, if null,
+ * The default callback is called.
  * 
  * @remark: at the Callback return, the MAS_Data.integrator structure is cleared.
  * 
  * @param timeout
  * + true: the timeout is expired. Only a a partial mAs has been integrated.
+ * 
+ * @param callback
+ * This is the callback requested at the Stop. If it should be NULL (0)
+ * the callback assigned at the start or the default callback will be called.
+ * 
  */
-ext void StopIntegrator(bool timeout){
-    if(!MAS_Data.integrator.status) return;
+
+ext void StopIntegrator(bool timeout, MAS_COMPLETE_CALLBACK callback){
+    if(!MAS_Data.integrator.status){ 
+        // Il masmetro non era in funzione percui i mas contati sono 0 e no timeout.
+        // Se allo stop è stata associata una callback specifica chiama quella 
+        // altrmenti chiama quella di default del masmetro
+        if(callback) callback(false, 0,0);
+        else MasIntegratorDefaultCallback_Overflow(false, 0,0);
+        return;
+    }
     
     // Acquisisce gli impulsi rimanenti 
     unsigned long integrator_pulses = TC2_Timer32bitCounterGet();
-    unsigned long imtegrator_time = TC0_Timer32bitCounterGet();
+    unsigned long integrator_residual_time_tick = TC0_Timer32bitCounterGet();
     TC2_TimerStop();
     TC0_TimerStop();
     
-    // Calcola gli impulsi necessari per il conteggio dei mAs richiesti
-    float masc = (float) MasParamRegister.calibrated_10ms_time * (float) MasParamRegister.calibrated_ma /100;
-    float pulsec = (float) (MasParamRegister.calibrated_H * 256 + MasParamRegister.calibrated_L);
     
     MAS_Data.integrator.error_timeout = timeout;    
-    if(timeout){
+    MAS_Data.integrator.integrated_time_ms +=  TC0_TICK_to_ms(integrator_residual_time_tick);
+   
+    // Attenzione che se il counter ha terminato il conteggio ( no timeout) il suo registro si azzera
+    // Pertanto, nel caso di non timeout, i mas contati sono quelli inizialmente richiesti!
+    if(timeout){        
+        // Calcola gli impulsi necessari per il conteggio dei mAs richiesti
+        float masc = (float) MasParamRegister.calibrated_10ms_time * (float) MasParamRegister.calibrated_ma /100;
+        float pulsec = (float) (MasParamRegister.calibrated_H * 256 + MasParamRegister.calibrated_L);
         MAS_Data.integrator.integrated_mAs = masc * (float) integrator_pulses / pulsec;
-        MAS_Data.integrator.integrated_time_ms = MAS_Data.integrator.timeout_ms;
-    }else{
-        MAS_Data.integrator.integrated_time_ms =  TC0_TICK_to_ms(imtegrator_time);
+    }else{   
         MAS_Data.integrator.integrated_mAs = MAS_Data.integrator.request_mAs;
     }
     
     // Chiama la callback se è assegnata
     MAS_Data.integrator.status = 0;
     MAS_Data.integrator.completed = 1;    
-    if(MAS_Data.integrator.Callback) MAS_Data.integrator.Callback(timeout, (unsigned short) MAS_Data.integrator.integrated_mAs*10,  MAS_Data.integrator.integrated_time_ms); 
+    
+    
+    // Chiamata della callback: se viene passata una callback specifica allora viene chiamata quella
+    // altrementi si considera o quella passata allo start o quella di default.
+    if(callback) callback(timeout, (unsigned short) MAS_Data.integrator.integrated_mAs*10,  MAS_Data.integrator.integrated_time_ms);
+    else if(MAS_Data.integrator.Callback) MAS_Data.integrator.Callback(timeout, (unsigned short) MAS_Data.integrator.integrated_mAs*10,  MAS_Data.integrator.integrated_time_ms); 
+    else MasIntegratorDefaultCallback_Overflow(timeout, (unsigned short) MAS_Data.integrator.integrated_mAs*10,  MAS_Data.integrator.integrated_time_ms);
     
     
     // Reset dei parametri del masmetro    
