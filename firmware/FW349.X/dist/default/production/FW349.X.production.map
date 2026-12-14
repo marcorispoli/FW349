@@ -45,195 +45,195 @@ section                    address  length [bytes]      (dec)  Description
 .text.__aeabi_ddiv           0xe80          0x216         534   
 .text.Dummy_Handler         0x1096            0x2           2   
 .text.CLOCK_Initialize      0x1098          0x1ec         492   
-.dinit                      0x1284          0x1c0         448   
-.text.CAN0_InterruptHan     0x1444          0x180         384   
-.text.SERCOM4_SPI_Write     0x15c4          0x16e         366   
-.text.StopIntegrator        0x1738          0x154         340   
-.text.__aeabi_dmul          0x188c          0x130         304   
-.text.MET_Can_Protocol_     0x19bc          0x128         296   
-.text.PORT_Initialize       0x1ae4          0x10c         268   
-.text.Step2DFilamentPre     0x1bf0           0xf4         244   
-.text.__dummy_decompres     0x1ce4            0x4           4   
-.text.Step2DDetectorPre     0x1ce8           0xf4         244   
-.text.StartIntegrator       0x1ddc           0xec         236   
-.text.Step2DStarterInit     0x1ec8           0xd8         216   
-.text.ExposureSequenceC     0x1fa0           0xd0         208   
-.text.Step2DStartXray       0x2070           0xc0         192   
-.text.Step2DStarterSpee     0x2130           0xbc         188   
-.text.MemoryManagement_     0x21ec            0x2           2   
-.text.BusFault_Handler      0x21ee            0x2           2   
-.text.Step2DWaitStarter     0x21f0           0xbc         188   
-.text.TCO_MasCallback       0x22ac           0xbc         188   
-.text.MasInit               0x2368           0xb8         184   
-.text.Step2DStarterActi     0x2420           0xb4         180   
-.text.UsageFault_Handle     0x24d4            0x2           2   
-.text.Dummy_App_Func        0x24d6            0x2           2   
-.text.Step2DFilamentRea     0x24d8           0xb4         180   
-.text.Exposure3DManualS     0x258c            0x2           2   
-.text.Exposure2DAecSequ     0x258e            0x2           2   
-.text.Step2DDetectorExp     0x2590           0xb4         180   
-.text.CAN0_MessageTrans     0x2644           0xac         172   
-.text._CMD_STARTER          0x26f0           0xaa         170   
-.text.NonMaskableInt_Ha     0x279a            0x2           2   
-.text._CMD_EXPOSURE_GEN     0x279c           0xa4         164   
-.text.ExposureResetResu     0x2840           0x9c         156   
-.text.Exposure3DAecSequ     0x28dc            0x2           2   
-.text.__dummy               0x28de            0x2           2   
-.text.GeneratorSetKvRef     0x28e0           0x9c         156   
-.text.StarterResetTimeo     0x2980           0x9c         156   
-.text._CMD_EXPOSURE_MAS     0x2a1c           0x98         152   
-.text.main                  0x2ab4           0x98         152   
-.text.CAN0_MessageRAMCo     0x2b4c           0x90         144   
-.text.Reset_Handler         0x2bdc           0x90         144   
-.text.Mas2DIntegratorCa     0x2c6c           0x90         144   
-.text.GeneratorInit         0x2cfc           0x88         136   
-.text.Step2DExecutingXr     0x2d88           0x84         132   
-.text.CAN0_Initialize       0x2e0c           0x80         128   
-.text.Exposure2DManualS     0x2e90           0x7c         124   
-.text.ExposureInit          0x2f0c           0x78         120   
-.text.Exposure2DEarlyCo     0x2f88           0x78         120   
-.text.StarterActivateLs     0x3000           0x78         120   
-.text.rtcMas15msCallbac     0x3078           0x74         116   
-.text.StarterActivateHs     0x30ec           0x74         116   
-.text.StarterInit           0x3160           0x74         116   
-.text.SetLeds               0x31d4           0x6c         108   
-.text.getCalibratedAnod     0x3240           0x68         104   
-.text.NVIC_Initialize       0x32a8           0x64         100   
-.text.masMonitorIntegra     0x3310           0x64         100   
-.text.ApplicationProtoc     0x3374           0x60          96   
-.text.ADC0_Initialize       0x33d4           0x60          96   
-.text.ADC1_Initialize       0x3434           0x60          96   
-.text.__libc_start_init     0x3494           0x5c          92   
-.text.MET_Can_AppRestar     0x34f0           0x58          88   
-.text.MET_Can_Protocol_     0x3548           0x54          84   
-.text.masVrefActivation     0x359c           0x54          84   
-.text.MasAutoCalibratio     0x35f0           0x54          84   
-.text.TCC0_TimerInitial     0x3644           0x50          80   
-.text.CAN0_MessageRecei     0x3694           0x4c          76   
-.text.GeneratorSetMainS     0x36e0           0x4c          76   
-.text.MasManualCalibrat     0x372c           0x4c          76   
-.text.__aeabi_d2f           0x3778           0x4c          76   
-.text.EIC_Initialize        0x37c4           0x48          72   
-.text.TC4_TimerInitiali     0x380c           0x48          72   
-.text.GetEW                 0x3854           0x48          72   
-.text.SetSpeedMode          0x389c           0x48          72   
-.text.rtcEventHandler       0x38e4           0x48          72   
-.text.RTC_Initialize        0x392c           0x44          68   
-.text.TC0_TimerInitiali     0x3970           0x44          68   
-.text.TC2_TimerInitiali     0x39b4           0x44          68   
-.text.StarterStop           0x39f8           0x44          68   
-.text                       0x3a3c           0x40          64  App's exec code 
-.text._CMD_EXPOSURE_STA     0x3a7c           0x40          64   
-.text.MET_Can_Protocol_     0x3abc           0x40          64   
-.text.SYS_Initialize        0x3afc           0x40          64   
-.text.MasInternalCurren     0x3b3c           0x40          64   
-.text.FilamentSyncSet       0x3b7c           0x3c          60   
-.text.TCC0_HVENA_FEEDBA     0x3bb8           0x3c          60   
-.text.ComputeCalibratio     0x3bf4           0x3c          60   
-.text.SetRunMode            0x3c30           0x3c          60   
-.text.SetFreeMode           0x3c6c           0x3c          60   
-.text.CAN0_ErrorGet         0x3ca8           0x3a          58   
-.text.HardFault_Handler     0x3ce2            0x2           2   
-.text.MET_Can_Protocol_     0x3ce4           0x38          56   
-.text.MET_Can_Protocol_     0x3d1c           0x38          56   
-.text.SetDetPrep            0x3d54           0x34          52   
-.text.GetFaultInput         0x3d88           0x34          52   
-.text.GetSpeedOkInput       0x3dbc           0x34          52   
-.text.__pic32c_data_ini     0x3df0           0x34          52   
-.text.__aeabi_f2d           0x3e24           0x34          52   
-.text.decodeDataRegiste     0x3e58           0x30          48   
-.text.decodeParamRegist     0x3e88           0x30          48   
-.text.EVSYS_Initialize      0x3eb8           0x30          48   
-.text.SetGridStart          0x3ee8           0x30          48   
-.text.GeneratorSetHVEna     0x3f18           0x30          48   
-.text.StarterResetFault     0x3f48           0x30          48   
-.text.encodeStatusRegis     0x3f78           0x2e          46   
-.text.encodeParamRegist     0x3fa6           0x2e          46   
-.text.SERCOM4_SPI_Initi     0x3fd4           0x2c          44   
-.text.TC0_TimerInterrup     0x4000           0x2c          44   
-.text.TC2_TimerInterrup     0x402c           0x2c          44   
-.text.TC4_TimerStart        0x4058           0x2c          44   
-.text.TC4_TimerInterrup     0x4084           0x2c          44   
-.text.ExposureInvalidat     0x40b0           0x2c          44   
-.text.ApplicationProtoc     0x40dc           0x28          40   
-.text._CMD_MAS_START_IN     0x4104           0x28          40   
-.text.MET_Can_Protocol_     0x412c           0x28          40   
-.text.MET_Can_Protocol_     0x4154           0x28          40   
-.text.RTC_InterruptHand     0x417c           0x28          40   
-.text.TC0_Timer32bitCou     0x41a4           0x28          40   
-.text.TC2_Timer32bitCou     0x41cc           0x28          40   
-.text.FilamentSyncGet       0x41f4           0x28          40   
-.text.MasParameterInit      0x421c           0x28          40   
-.text.StarterParameterI     0x4244           0x28          40   
-.text.MET_Can_Protocol_     0x426c           0x24          36   
-.text.SetDetHvon            0x4290           0x24          36   
-.text.TCC0_InterruptHan     0x42b4           0x24          36   
-.text.__aeabi_d2uiz         0x42d8           0x24          36   
-.text.MET_Can_Protocol_     0x42fc           0x20          32   
-.text.GetXrayRequest        0x431c           0x20          32   
-.text.SetGridUse            0x433c           0x20          32   
-.text.masMonitorIntegra     0x435c           0x20          32   
-.text.SetStatus             0x437c           0x20          32   
-.text.StarterSetFreeMod     0x439c           0x20          32   
-.text.SetFaultStatus        0x43bc           0x1e          30   
-.text.__dinit_copy          0x43da           0x1e          30   
-.text.CAN0_RxCallbackRe     0x43f8           0x1c          28   
-.text.GetGridEnable         0x4414           0x1c          28   
-.text.MasIntegratorDefa     0x4430           0x1c          28   
-.text.StarterGetExecuti     0x444c           0x1c          28   
-.text.memcpy                0x4468           0x1c          28   
-.text._CMD_MAS_AUTO_CAL     0x4484           0x1a          26   
-.text._CMD_MAS_MANUAL_C     0x449e           0x1a          26   
-.text.ADC0_Enable           0x44b8           0x18          24   
-.text.ADC0_ConversionSt     0x44d0           0x18          24   
-.text.ADC1_Enable           0x44e8           0x18          24   
-.text.ADC1_ConversionSt     0x4500           0x18          24   
-.text.RTC_Timer32Start      0x4518           0x18          24   
-.text.TC0_TimerStart        0x4530           0x18          24   
-.text.TC0_TimerStop         0x4548           0x18          24   
-.text.TC0_TimerCommandS     0x4560           0x18          24   
-.text.TC2_TimerStart        0x4578           0x18          24   
-.text.TC2_TimerStop         0x4590           0x18          24   
-.text.TC2_TimerCommandS     0x45a8           0x18          24   
-.text.TC4_TimerStop         0x45c0           0x18          24   
-.text.TC4_TimerCommandS     0x45d8           0x18          24   
-.text.WDT_Clear             0x45f0           0x18          24   
-.text.GetHVEnaFeedback      0x4608           0x18          24   
-.text.TC2_Overflow          0x4620           0x18          24   
-.text.TCC0_TimerStart       0x4638           0x18          24   
-.text.MET_Can_Protocol_     0x4650           0x14          20   
-.text.MET_Can_Protocol_     0x4664           0x14          20   
-.text.TC0_Timer32bitPer     0x4678           0x14          20   
-.text.TC2_Timer32bitCou     0x468c           0x14          20   
-.text.TC2_Timer32bitPer     0x46a0           0x14          20   
-.text.TC4_Timer16bitPer     0x46b4           0x14          20   
-.text.StarterIsFault        0x46c8           0x14          20   
-.rodata                     0x46dc           0x14          20  Read-only const 
-.text.memset                0x46f0           0x14          20   
-.text.__dinit_clear         0x4704           0x12          18   
-.text.DebugMonitor_Hand     0x4716            0x2           2   
-.text.MET_Can_Protocol_     0x4718           0x10          16   
+.dinit                      0x1284          0x1b0         432   
+.text.CAN0_InterruptHan     0x1434          0x180         384   
+.text.SERCOM4_SPI_Write     0x15b4          0x16e         366   
+.text.StopIntegrator        0x1728          0x160         352   
+.text.__aeabi_dmul          0x1888          0x130         304   
+.text.MET_Can_Protocol_     0x19b8          0x128         296   
+.text.PORT_Initialize       0x1ae0          0x10c         268   
+.text.StartIntegrator       0x1bec           0xfc         252   
+.text.Step2DFilamentPre     0x1ce8           0xf4         244   
+.text.__dummy_decompres     0x1ddc            0x4           4   
+.text.Step2DDetectorPre     0x1de0           0xf4         244   
+.text.MemoryManagement_     0x1ed4            0x2           2   
+.text.BusFault_Handler      0x1ed6            0x2           2   
+.text.Step2DStarterInit     0x1ed8           0xd8         216   
+.text.ExposureSequenceC     0x1fb0           0xd0         208   
+.text.Step2DStartXray       0x2080           0xc0         192   
+.text.Step2DStarterSpee     0x2140           0xbc         188   
+.text.UsageFault_Handle     0x21fc            0x2           2   
+.text.Dummy_App_Func        0x21fe            0x2           2   
+.text.Step2DWaitStarter     0x2200           0xbc         188   
+.text.TCO_MasCallback       0x22bc           0xbc         188   
+.text.MasInit               0x2378           0xb8         184   
+.text.Step2DStarterActi     0x2430           0xb4         180   
+.text.Exposure3DManualS     0x24e4            0x2           2   
+.text.Exposure2DAecSequ     0x24e6            0x2           2   
+.text.Step2DFilamentRea     0x24e8           0xb4         180   
+.text.Exposure3DAecSequ     0x259c            0x2           2   
+.text.__dummy               0x259e            0x2           2   
+.text.Step2DDetectorExp     0x25a0           0xb4         180   
+.text.CAN0_MessageTrans     0x2654           0xac         172   
+.text._CMD_STARTER          0x2700           0xaa         170   
+.text.NonMaskableInt_Ha     0x27aa            0x2           2   
+.text._CMD_EXPOSURE_GEN     0x27ac           0xa4         164   
+.text.ExposureResetResu     0x2850           0x9c         156   
+.text.GeneratorSetKvRef     0x28f0           0x9c         156   
+.text.StarterResetTimeo     0x2990           0x9c         156   
+.text._CMD_EXPOSURE_MAS     0x2a2c           0x98         152   
+.text.main                  0x2ac4           0x98         152   
+.text.CAN0_MessageRAMCo     0x2b5c           0x90         144   
+.text.Reset_Handler         0x2bec           0x90         144   
+.text.Mas2DIntegratorCa     0x2c7c           0x90         144   
+.text.GeneratorInit         0x2d0c           0x88         136   
+.text.Step2DExecutingXr     0x2d98           0x84         132   
+.text.CAN0_Initialize       0x2e1c           0x80         128   
+.text.Exposure2DManualS     0x2ea0           0x7c         124   
+.text.ExposureInit          0x2f1c           0x78         120   
+.text.Exposure2DEarlyCo     0x2f98           0x78         120   
+.text.StarterActivateLs     0x3010           0x78         120   
+.text.rtcMas15msCallbac     0x3088           0x74         116   
+.text.StarterActivateHs     0x30fc           0x74         116   
+.text.StarterInit           0x3170           0x74         116   
+.text.SetLeds               0x31e4           0x6c         108   
+.text.getCalibratedAnod     0x3250           0x68         104   
+.text.NVIC_Initialize       0x32b8           0x64         100   
+.text.masMonitorIntegra     0x3320           0x64         100   
+.text.ApplicationProtoc     0x3384           0x60          96   
+.text.ADC0_Initialize       0x33e4           0x60          96   
+.text.ADC1_Initialize       0x3444           0x60          96   
+.text.__libc_start_init     0x34a4           0x5c          92   
+.text.MET_Can_AppRestar     0x3500           0x58          88   
+.text.MET_Can_Protocol_     0x3558           0x54          84   
+.text.masVrefActivation     0x35ac           0x54          84   
+.text.MasAutoCalibratio     0x3600           0x54          84   
+.text.TCC0_TimerInitial     0x3654           0x50          80   
+.text.CAN0_MessageRecei     0x36a4           0x4c          76   
+.text.GeneratorSetMainS     0x36f0           0x4c          76   
+.text.MasManualCalibrat     0x373c           0x4c          76   
+.text.__aeabi_d2f           0x3788           0x4c          76   
+.text.EIC_Initialize        0x37d4           0x48          72   
+.text.TC4_TimerInitiali     0x381c           0x48          72   
+.text.GetEW                 0x3864           0x48          72   
+.text.SetSpeedMode          0x38ac           0x48          72   
+.text.rtcEventHandler       0x38f4           0x48          72   
+.text.RTC_Initialize        0x393c           0x44          68   
+.text.TC0_TimerInitiali     0x3980           0x44          68   
+.text.TC2_TimerInitiali     0x39c4           0x44          68   
+.text.StarterStop           0x3a08           0x44          68   
+.text                       0x3a4c           0x40          64  App's exec code 
+.text._CMD_EXPOSURE_STA     0x3a8c           0x40          64   
+.text.MET_Can_Protocol_     0x3acc           0x40          64   
+.text.SYS_Initialize        0x3b0c           0x40          64   
+.text.MasInternalCurren     0x3b4c           0x40          64   
+.text.FilamentSyncSet       0x3b8c           0x3c          60   
+.text.TCC0_HVENA_FEEDBA     0x3bc8           0x3c          60   
+.text.ComputeCalibratio     0x3c04           0x3c          60   
+.text.SetRunMode            0x3c40           0x3c          60   
+.text.SetFreeMode           0x3c7c           0x3c          60   
+.text.CAN0_ErrorGet         0x3cb8           0x3a          58   
+.text.HardFault_Handler     0x3cf2            0x2           2   
+.text.MET_Can_Protocol_     0x3cf4           0x38          56   
+.text.MET_Can_Protocol_     0x3d2c           0x38          56   
+.text.SetDetPrep            0x3d64           0x34          52   
+.text.GetFaultInput         0x3d98           0x34          52   
+.text.GetSpeedOkInput       0x3dcc           0x34          52   
+.text.__pic32c_data_ini     0x3e00           0x34          52   
+.text.__aeabi_f2d           0x3e34           0x34          52   
+.text.decodeDataRegiste     0x3e68           0x30          48   
+.text.decodeParamRegist     0x3e98           0x30          48   
+.text.EVSYS_Initialize      0x3ec8           0x30          48   
+.text.SetGridStart          0x3ef8           0x30          48   
+.text.GeneratorSetHVEna     0x3f28           0x30          48   
+.text.StarterResetFault     0x3f58           0x30          48   
+.text.encodeStatusRegis     0x3f88           0x2e          46   
+.text.encodeParamRegist     0x3fb6           0x2e          46   
+.text.SERCOM4_SPI_Initi     0x3fe4           0x2c          44   
+.text.TC0_TimerInterrup     0x4010           0x2c          44   
+.text.TC2_TimerInterrup     0x403c           0x2c          44   
+.text.TC4_TimerStart        0x4068           0x2c          44   
+.text.TC4_TimerInterrup     0x4094           0x2c          44   
+.text.ExposureInvalidat     0x40c0           0x2c          44   
+.text.ApplicationProtoc     0x40ec           0x28          40   
+.text._CMD_MAS_START_IN     0x4114           0x28          40   
+.text.MET_Can_Protocol_     0x413c           0x28          40   
+.text.MET_Can_Protocol_     0x4164           0x28          40   
+.text.RTC_InterruptHand     0x418c           0x28          40   
+.text.TC0_Timer32bitCou     0x41b4           0x28          40   
+.text.TC2_Timer32bitCou     0x41dc           0x28          40   
+.text.FilamentSyncGet       0x4204           0x28          40   
+.text.MasParameterInit      0x422c           0x28          40   
+.text.StarterParameterI     0x4254           0x28          40   
+.text.MET_Can_Protocol_     0x427c           0x24          36   
+.text.TCC0_InterruptHan     0x42a0           0x24          36   
+.text.SetDetHvon            0x42c4           0x24          36   
+.text.__aeabi_d2uiz         0x42e8           0x24          36   
+.text.MET_Can_Protocol_     0x430c           0x20          32   
+.text.GetXrayRequest        0x432c           0x20          32   
+.text.SetGridUse            0x434c           0x20          32   
+.text.masMonitorIntegra     0x436c           0x20          32   
+.text.SetStatus             0x438c           0x20          32   
+.text.StarterSetFreeMod     0x43ac           0x20          32   
+.text.SetFaultStatus        0x43cc           0x1e          30   
+.text.__dinit_copy          0x43ea           0x1e          30   
+.text.CAN0_RxCallbackRe     0x4408           0x1c          28   
+.text.GetGridEnable         0x4424           0x1c          28   
+.text.MasIntegratorDefa     0x4440           0x1c          28   
+.text.StarterGetExecuti     0x445c           0x1c          28   
+.text.memcpy                0x4478           0x1c          28   
+.text._CMD_MAS_AUTO_CAL     0x4494           0x1a          26   
+.text._CMD_MAS_MANUAL_C     0x44ae           0x1a          26   
+.text.ADC0_Enable           0x44c8           0x18          24   
+.text.ADC0_ConversionSt     0x44e0           0x18          24   
+.text.ADC1_Enable           0x44f8           0x18          24   
+.text.ADC1_ConversionSt     0x4510           0x18          24   
+.text.RTC_Timer32Start      0x4528           0x18          24   
+.text.TC0_TimerStart        0x4540           0x18          24   
+.text.TC0_TimerStop         0x4558           0x18          24   
+.text.TC0_TimerCommandS     0x4570           0x18          24   
+.text.TC2_TimerStart        0x4588           0x18          24   
+.text.TC2_TimerStop         0x45a0           0x18          24   
+.text.TC2_TimerCommandS     0x45b8           0x18          24   
+.text.TC4_TimerStop         0x45d0           0x18          24   
+.text.TC4_TimerCommandS     0x45e8           0x18          24   
+.text.TCC0_TimerStart       0x4600           0x18          24   
+.text.WDT_Clear             0x4618           0x18          24   
+.text.GetHVEnaFeedback      0x4630           0x18          24   
+.text.TC2_Overflow          0x4648           0x18          24   
+.text.MET_Can_Protocol_     0x4660           0x14          20   
+.text.MET_Can_Protocol_     0x4674           0x14          20   
+.text.TC0_Timer32bitPer     0x4688           0x14          20   
+.text.TC2_Timer32bitCou     0x469c           0x14          20   
+.text.TC2_Timer32bitPer     0x46b0           0x14          20   
+.text.TC4_Timer16bitPer     0x46c4           0x14          20   
+.text.StarterIsFault        0x46d8           0x14          20   
+.rodata                     0x46ec           0x14          20  Read-only const 
+.text.memset                0x4700           0x14          20   
+.text.__dinit_clear         0x4714           0x12          18   
+.text.DebugMonitor_Hand     0x4726            0x2           2   
 .text.MET_Can_Protocol_     0x4728           0x10          16   
-.text.CAN0_TxCallbackRe     0x4738           0x10          16   
-.rodata                     0x4748           0x10          16  Read-only const 
-.text.NVMCTRL_Initializ     0x4758           0x10          16   
-.text.NVMCTRL_SmartEEPR     0x4768           0x10          16   
-.text.StarterIsBusy         0x4778           0x10          16   
-.text.ADC1_ConversionRe     0x4788            0xc          12   
-.text.RTC_Timer32Callba     0x4794            0xc          12   
-.text.SERCOM4_SPI_Write     0x47a0            0xc          12   
-.text.TC0_TimerCallback     0x47ac            0xc          12   
-.text.TC2_TimerCallback     0x47b8            0xc          12   
-.text.TC4_TimerCallback     0x47c4            0xc          12   
-.text.StarterGetSpeedOk     0x47d0            0xc          12   
-.text.TCC0_TimerCallbac     0x47dc            0xc          12   
-.text.ApplicationProtoc     0x47e8            0x8           8   
-.rodata.can0StdFilter       0x47f0            0x8           8   
-.text.Step2DSequenceCom     0x47f8            0x8           8   
-.text.__aeabi_dsub          0x4800            0x8           8   
-      Total ROM used  :      0x47e8       18408  1.8% of 0xfe000
+.text.MET_Can_Protocol_     0x4738           0x10          16   
+.text.CAN0_TxCallbackRe     0x4748           0x10          16   
+.rodata                     0x4758           0x10          16  Read-only const 
+.text.NVMCTRL_Initializ     0x4768           0x10          16   
+.text.NVMCTRL_SmartEEPR     0x4778           0x10          16   
+.text.StarterIsBusy         0x4788           0x10          16   
+.text.ADC1_ConversionRe     0x4798            0xc          12   
+.text.RTC_Timer32Callba     0x47a4            0xc          12   
+.text.SERCOM4_SPI_Write     0x47b0            0xc          12   
+.text.TC0_TimerCallback     0x47bc            0xc          12   
+.text.TC2_TimerCallback     0x47c8            0xc          12   
+.text.TC4_TimerCallback     0x47d4            0xc          12   
+.text.TCC0_TimerCallbac     0x47e0            0xc          12   
+.text.StarterGetSpeedOk     0x47ec            0xc          12   
+.text.ApplicationProtoc     0x47f8            0x8           8   
+.rodata.can0StdFilter       0x4800            0x8           8   
+.text.Step2DSequenceCom     0x4808            0x8           8   
+.text.__aeabi_dsub          0x4810            0x8           8   
+      Total ROM used  :      0x47f4       18420  1.8% of 0xfe000
         --------------------------------------------------------------------------
-         Total Program Memory used  :      0x47e8       18408  1.8% of 0xfe000
+         Total Program Memory used  :      0x47f4       18420  1.8% of 0xfe000
         --------------------------------------------------------------------------
 
 
@@ -299,7 +299,7 @@ Microchip PIC32 Memory-Usage Report By Module
         1904           4        2518        4426        114a    MET_can_protocol.o       build/default/production/_ext/1894469536/MET_can_protocol.o
         2340           0           0        2340         924    exp2d.o                  build/default/production/_ext/2044394303/exp2d.o
         2130           0          40        2170         87a    starter.o                build/default/production/_ext/2116868501/starter.o
-        1760           0          56        1816         718    mas.o                    build/default/production/_ext/159060292/mas.o
+        1788           0          56        1844         734    mas.o                    build/default/production/_ext/159060292/mas.o
         1488           0         176        1664         680    exposure.o               build/default/production/_ext/2044394303/exposure.o
         1030           0         113        1143         477    plib_can0.o              build/default/production/_ext/60165182/plib_can0.o
          974          35          15        1024         400    protocol.o               build/default/production/_ext/1042908558/protocol.o
@@ -308,7 +308,7 @@ Microchip PIC32 Memory-Usage Report By Module
          534           0           0         534         216    __aeabi_ddiv.o           libm-fast-emfloat.a
          500           0          32         532         214    generator.o              build/default/production/_ext/911870553/generator.o
          492           0           0         492         1ec    plib_clock.o             build/default/production/_ext/1984496892/plib_clock.o
-         448           0           0         448         1c0    data_init                data_init
+         432           0           0         432         1b0    data_init                data_init
          422           0           0         422         1a6    plib_sercom4_spi_master.obuild/default/production/_ext/17022449/plib_sercom4_spi_master.o
          304           0           0         304         130    __aeabi_dmul.o           libm-fast-emfloat.a
          276           0           8         284         11c    plib_tc2.o               build/default/production/_ext/829342655/plib_tc2.o
@@ -317,15 +317,15 @@ Microchip PIC32 Memory-Usage Report By Module
          240           0           8         248          f8    plib_tc4.o               build/default/production/_ext/829342655/plib_tc4.o
          224           0           1         225          e1    main.o                   build/default/production/_ext/1360937237/main.o
          152           0           8         160          a0    plib_tcc0.o              build/default/production/_ext/60181570/plib_tcc0.o
-         144           0          12         156          9c    plib_rtc_timer.o         build/default/production/_ext/60180175/plib_rtc_timer.o
          156           0           0         156          9c    plib_adc1.o              build/default/production/_ext/60163342/plib_adc1.o
+         144           0          12         156          9c    plib_rtc_timer.o         build/default/production/_ext/60180175/plib_rtc_timer.o
          146           0           0         146          92    startup_xc32.o           build/default/production/_ext/1171490990/startup_xc32.o
          144           0           0         144          90    plib_adc0.o              build/default/production/_ext/60163342/plib_adc0.o
           72           0          28         100          64    crtbegin.o               d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtbegin.o
          100           0           0         100          64    plib_nvic.o              build/default/production/_ext/1865468468/plib_nvic.o
           94           0           0          94          5e    __libc_start_main.o      libc-musl.a
-           0           0          80          80          50    libc.o                   libc-musl.a
           76           0           4          80          50    data_init.o              libpic32c.a
+           0           0          80          80          50    libc.o                   libc-musl.a
           76           0           0          76          4c    __aeabi_d2f.o            libm-fast-emfloat.a
           76           0           0          76          4c    initialization.o         build/default/production/_ext/1171490990/initialization.o
           72           0           0          72          48    plib_eic.o               build/default/production/_ext/60167341/plib_eic.o
@@ -344,10 +344,10 @@ Microchip PIC32 Memory-Usage Report By Module
            8           0           0           8           8    crti.o                   d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crti.o
            0           0           4           4           4    __environ.o              libc-musl.a
            2           0           0           2           2    exp2d_aec.o              build/default/production/_ext/2044394303/exp2d_aec.o
-           2           0           0           2           2    exp3d_aec.o              build/default/production/_ext/2044394303/exp3d_aec.o
            2           0           0           2           2    exp3d.o                  build/default/production/_ext/2044394303/exp3d.o
+           2           0           0           2           2    exp3d_aec.o              build/default/production/_ext/2044394303/exp3d_aec.o
 --------------------------------------------------------------------------------
-       18420          39        3111       21570        5442    dist/default/production/FW349.X.production.elf
+       18432          39        3111       21582        544e    dist/default/production/FW349.X.production.elf
 
 
 Discarded input sections
@@ -624,6 +624,23 @@ Discarded input sections
                 0x0000000000000000       0x14 build/default/production/_ext/829342655/plib_tc4.o
  .text.TC4_Timer16bitPeriodGet
                 0x0000000000000000        0xc build/default/production/_ext/829342655/plib_tc4.o
+ .text          0x0000000000000000        0x0 build/default/production/_ext/60181570/plib_tcc0.o
+ .data          0x0000000000000000        0x0 build/default/production/_ext/60181570/plib_tcc0.o
+ .bss           0x0000000000000000        0x0 build/default/production/_ext/60181570/plib_tcc0.o
+ .text.TCC0_TimerStop
+                0x0000000000000000       0x18 build/default/production/_ext/60181570/plib_tcc0.o
+ .text.TCC0_TimerFrequencyGet
+                0x0000000000000000        0x8 build/default/production/_ext/60181570/plib_tcc0.o
+ .text.TCC0_TimerCommandSet
+                0x0000000000000000       0x18 build/default/production/_ext/60181570/plib_tcc0.o
+ .text.TCC0_Timer24bitCounterGet
+                0x0000000000000000       0x28 build/default/production/_ext/60181570/plib_tcc0.o
+ .text.TCC0_Timer24bitCounterSet
+                0x0000000000000000       0x18 build/default/production/_ext/60181570/plib_tcc0.o
+ .text.TCC0_Timer24bitPeriodSet
+                0x0000000000000000       0x18 build/default/production/_ext/60181570/plib_tcc0.o
+ .text.TCC0_Timer24bitPeriodGet
+                0x0000000000000000        0xc build/default/production/_ext/60181570/plib_tcc0.o
  .text          0x0000000000000000        0x0 build/default/production/_ext/60184501/plib_wdt.o
  .data          0x0000000000000000        0x0 build/default/production/_ext/60184501/plib_wdt.o
  .bss           0x0000000000000000        0x0 build/default/production/_ext/60184501/plib_wdt.o
@@ -691,6 +708,12 @@ Discarded input sections
  .text          0x0000000000000000        0x0 build/default/production/_ext/2044394303/exp3d.o
  .data          0x0000000000000000        0x0 build/default/production/_ext/2044394303/exp3d.o
  .bss           0x0000000000000000        0x0 build/default/production/_ext/2044394303/exp3d.o
+ .text          0x0000000000000000        0x0 build/default/production/_ext/2044394303/exp2d_aec.o
+ .data          0x0000000000000000        0x0 build/default/production/_ext/2044394303/exp2d_aec.o
+ .bss           0x0000000000000000        0x0 build/default/production/_ext/2044394303/exp2d_aec.o
+ .text          0x0000000000000000        0x0 build/default/production/_ext/2044394303/exp3d_aec.o
+ .data          0x0000000000000000        0x0 build/default/production/_ext/2044394303/exp3d_aec.o
+ .bss           0x0000000000000000        0x0 build/default/production/_ext/2044394303/exp3d_aec.o
  .text          0x0000000000000000        0x0 build/default/production/_ext/911870553/generator.o
  .data          0x0000000000000000        0x0 build/default/production/_ext/911870553/generator.o
  .bss           0x0000000000000000        0x0 build/default/production/_ext/911870553/generator.o
@@ -707,29 +730,6 @@ Discarded input sections
  .text          0x0000000000000000        0x0 build/default/production/_ext/1360937237/main.o
  .data          0x0000000000000000        0x0 build/default/production/_ext/1360937237/main.o
  .bss           0x0000000000000000        0x0 build/default/production/_ext/1360937237/main.o
- .text          0x0000000000000000        0x0 build/default/production/_ext/60181570/plib_tcc0.o
- .data          0x0000000000000000        0x0 build/default/production/_ext/60181570/plib_tcc0.o
- .bss           0x0000000000000000        0x0 build/default/production/_ext/60181570/plib_tcc0.o
- .text.TCC0_TimerStop
-                0x0000000000000000       0x18 build/default/production/_ext/60181570/plib_tcc0.o
- .text.TCC0_TimerFrequencyGet
-                0x0000000000000000        0x8 build/default/production/_ext/60181570/plib_tcc0.o
- .text.TCC0_TimerCommandSet
-                0x0000000000000000       0x18 build/default/production/_ext/60181570/plib_tcc0.o
- .text.TCC0_Timer24bitCounterGet
-                0x0000000000000000       0x28 build/default/production/_ext/60181570/plib_tcc0.o
- .text.TCC0_Timer24bitCounterSet
-                0x0000000000000000       0x18 build/default/production/_ext/60181570/plib_tcc0.o
- .text.TCC0_Timer24bitPeriodSet
-                0x0000000000000000       0x18 build/default/production/_ext/60181570/plib_tcc0.o
- .text.TCC0_Timer24bitPeriodGet
-                0x0000000000000000        0xc build/default/production/_ext/60181570/plib_tcc0.o
- .text          0x0000000000000000        0x0 build/default/production/_ext/2044394303/exp2d_aec.o
- .data          0x0000000000000000        0x0 build/default/production/_ext/2044394303/exp2d_aec.o
- .bss           0x0000000000000000        0x0 build/default/production/_ext/2044394303/exp2d_aec.o
- .text          0x0000000000000000        0x0 build/default/production/_ext/2044394303/exp3d_aec.o
- .data          0x0000000000000000        0x0 build/default/production/_ext/2044394303/exp3d_aec.o
- .bss           0x0000000000000000        0x0 build/default/production/_ext/2044394303/exp3d_aec.o
  .text          0x0000000000000000        0x0 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
  .data          0x0000000000000000        0x0 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
  .xc_stack_usage
@@ -854,6 +854,7 @@ LOAD build/default/production/_ext/17022449/plib_sercom4_spi_master.o
 LOAD build/default/production/_ext/829342655/plib_tc0.o
 LOAD build/default/production/_ext/829342655/plib_tc2.o
 LOAD build/default/production/_ext/829342655/plib_tc4.o
+LOAD build/default/production/_ext/60181570/plib_tcc0.o
 LOAD build/default/production/_ext/60184501/plib_wdt.o
 LOAD build/default/production/_ext/163028504/xc32_monitor.o
 LOAD build/default/production/_ext/1171490990/initialization.o
@@ -864,13 +865,12 @@ LOAD build/default/production/_ext/1171490990/libc_syscalls.o
 LOAD build/default/production/_ext/2044394303/exposure.o
 LOAD build/default/production/_ext/2044394303/exp2d.o
 LOAD build/default/production/_ext/2044394303/exp3d.o
+LOAD build/default/production/_ext/2044394303/exp2d_aec.o
+LOAD build/default/production/_ext/2044394303/exp3d_aec.o
 LOAD build/default/production/_ext/911870553/generator.o
 LOAD build/default/production/_ext/159060292/mas.o
 LOAD build/default/production/_ext/2116868501/starter.o
 LOAD build/default/production/_ext/1360937237/main.o
-LOAD build/default/production/_ext/60181570/plib_tcc0.o
-LOAD build/default/production/_ext/2044394303/exp2d_aec.o
-LOAD build/default/production/_ext/2044394303/exp3d_aec.o
                 0x0000000000000001                __MPLAB_BUILD = 0x1
                 0x00000000000fe000                __rom_end = (ORIGIN (rom) + LENGTH (rom))
                 0x0000000020040000                __ram_end = (ORIGIN (ram) + LENGTH (ram))
@@ -1018,35 +1018,35 @@ LOAD stack
  .ARM.attributes
                 0x000000000000035e       0x34 build/default/production/_ext/829342655/plib_tc4.o
  .ARM.attributes
-                0x0000000000000392       0x34 build/default/production/_ext/60184501/plib_wdt.o
+                0x0000000000000392       0x34 build/default/production/_ext/60181570/plib_tcc0.o
  .ARM.attributes
-                0x00000000000003c6       0x34 build/default/production/_ext/1171490990/initialization.o
+                0x00000000000003c6       0x34 build/default/production/_ext/60184501/plib_wdt.o
  .ARM.attributes
-                0x00000000000003fa       0x34 build/default/production/_ext/1171490990/interrupts.o
+                0x00000000000003fa       0x34 build/default/production/_ext/1171490990/initialization.o
  .ARM.attributes
-                0x000000000000042e       0x34 build/default/production/_ext/1171490990/exceptions.o
+                0x000000000000042e       0x34 build/default/production/_ext/1171490990/interrupts.o
  .ARM.attributes
-                0x0000000000000462       0x34 build/default/production/_ext/1171490990/startup_xc32.o
+                0x0000000000000462       0x34 build/default/production/_ext/1171490990/exceptions.o
  .ARM.attributes
-                0x0000000000000496       0x34 build/default/production/_ext/2044394303/exposure.o
+                0x0000000000000496       0x34 build/default/production/_ext/1171490990/startup_xc32.o
  .ARM.attributes
-                0x00000000000004ca       0x34 build/default/production/_ext/2044394303/exp2d.o
+                0x00000000000004ca       0x34 build/default/production/_ext/2044394303/exposure.o
  .ARM.attributes
-                0x00000000000004fe       0x34 build/default/production/_ext/2044394303/exp3d.o
+                0x00000000000004fe       0x34 build/default/production/_ext/2044394303/exp2d.o
  .ARM.attributes
-                0x0000000000000532       0x34 build/default/production/_ext/911870553/generator.o
+                0x0000000000000532       0x34 build/default/production/_ext/2044394303/exp3d.o
  .ARM.attributes
-                0x0000000000000566       0x34 build/default/production/_ext/159060292/mas.o
+                0x0000000000000566       0x34 build/default/production/_ext/2044394303/exp2d_aec.o
  .ARM.attributes
-                0x000000000000059a       0x34 build/default/production/_ext/2116868501/starter.o
+                0x000000000000059a       0x34 build/default/production/_ext/2044394303/exp3d_aec.o
  .ARM.attributes
-                0x00000000000005ce       0x34 build/default/production/_ext/1360937237/main.o
+                0x00000000000005ce       0x34 build/default/production/_ext/911870553/generator.o
  .ARM.attributes
-                0x0000000000000602       0x34 build/default/production/_ext/60181570/plib_tcc0.o
+                0x0000000000000602       0x34 build/default/production/_ext/159060292/mas.o
  .ARM.attributes
-                0x0000000000000636       0x34 build/default/production/_ext/2044394303/exp2d_aec.o
+                0x0000000000000636       0x34 build/default/production/_ext/2116868501/starter.o
  .ARM.attributes
-                0x000000000000066a       0x34 build/default/production/_ext/2044394303/exp3d_aec.o
+                0x000000000000066a       0x34 build/default/production/_ext/1360937237/main.o
  .ARM.attributes
                 0x000000000000069e       0x34 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
  .ARM.attributes
@@ -1099,6 +1099,7 @@ LOAD stack
  .comment       0x000000000000002b       0x2c build/default/production/_ext/829342655/plib_tc0.o
  .comment       0x000000000000002b       0x2c build/default/production/_ext/829342655/plib_tc2.o
  .comment       0x000000000000002b       0x2c build/default/production/_ext/829342655/plib_tc4.o
+ .comment       0x000000000000002b       0x2c build/default/production/_ext/60181570/plib_tcc0.o
  .comment       0x000000000000002b       0x2c build/default/production/_ext/60184501/plib_wdt.o
  .comment       0x000000000000002b       0x2c build/default/production/_ext/1171490990/initialization.o
  .comment       0x000000000000002b       0x2c build/default/production/_ext/1171490990/interrupts.o
@@ -1107,13 +1108,12 @@ LOAD stack
  .comment       0x000000000000002b       0x2c build/default/production/_ext/2044394303/exposure.o
  .comment       0x000000000000002b       0x2c build/default/production/_ext/2044394303/exp2d.o
  .comment       0x000000000000002b       0x2c build/default/production/_ext/2044394303/exp3d.o
+ .comment       0x000000000000002b       0x2c build/default/production/_ext/2044394303/exp2d_aec.o
+ .comment       0x000000000000002b       0x2c build/default/production/_ext/2044394303/exp3d_aec.o
  .comment       0x000000000000002b       0x2c build/default/production/_ext/911870553/generator.o
  .comment       0x000000000000002b       0x2c build/default/production/_ext/159060292/mas.o
  .comment       0x000000000000002b       0x2c build/default/production/_ext/2116868501/starter.o
  .comment       0x000000000000002b       0x2c build/default/production/_ext/1360937237/main.o
- .comment       0x000000000000002b       0x2c build/default/production/_ext/60181570/plib_tcc0.o
- .comment       0x000000000000002b       0x2c build/default/production/_ext/2044394303/exp2d_aec.o
- .comment       0x000000000000002b       0x2c build/default/production/_ext/2044394303/exp3d_aec.o
  .comment       0x000000000000002b       0x2c d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
  .comment       0x000000000000002b       0x2c d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
  .comment       0x000000000000002b       0x2c d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
@@ -1123,46 +1123,46 @@ LOAD stack
  .comment       0x000000000000002b       0x2c d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
  .comment       0x000000000000002b       0x2c d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
 
-.debug_info     0x0000000000000000    0x1171a
- .debug_info    0x0000000000000000     0x187e build/default/production/_ext/1042908558/protocol.o
- .debug_info    0x000000000000187e     0x1408 build/default/production/_ext/1894469536/MET_can_protocol.o
- .debug_info    0x0000000000002c86      0x68a build/default/production/_ext/60163342/plib_adc0.o
- .debug_info    0x0000000000003310      0x68a build/default/production/_ext/60163342/plib_adc1.o
- .debug_info    0x000000000000399a     0x1156 build/default/production/_ext/60165182/plib_can0.o
- .debug_info    0x0000000000004af0      0x658 build/default/production/_ext/1984496892/plib_clock.o
- .debug_info    0x0000000000005148      0x201 build/default/production/_ext/60167341/plib_eic.o
- .debug_info    0x0000000000005349      0x28f build/default/production/_ext/1986646378/plib_evsys.o
- .debug_info    0x00000000000055d8      0xbdc build/default/production/_ext/1865468468/plib_nvic.o
- .debug_info    0x00000000000061b4      0x71a build/default/production/_ext/1593096446/plib_nvmctrl.o
- .debug_info    0x00000000000068ce      0x6e2 build/default/production/_ext/1865521619/plib_port.o
- .debug_info    0x0000000000006fb0      0xa9d build/default/production/_ext/60180175/plib_rtc_timer.o
- .debug_info    0x0000000000007a4d      0xd55 build/default/production/_ext/17022449/plib_sercom4_spi_master.o
- .debug_info    0x00000000000087a2      0x7f1 build/default/production/_ext/829342655/plib_tc0.o
- .debug_info    0x0000000000008f93      0x7f1 build/default/production/_ext/829342655/plib_tc2.o
- .debug_info    0x0000000000009784      0x7f1 build/default/production/_ext/829342655/plib_tc4.o
- .debug_info    0x0000000000009f75      0x1d5 build/default/production/_ext/60184501/plib_wdt.o
- .debug_info    0x000000000000a14a      0x218 build/default/production/_ext/1171490990/initialization.o
- .debug_info    0x000000000000a362      0xa73 build/default/production/_ext/1171490990/interrupts.o
- .debug_info    0x000000000000add5      0x116 build/default/production/_ext/1171490990/exceptions.o
- .debug_info    0x000000000000aeeb      0x5b1 build/default/production/_ext/1171490990/startup_xc32.o
- .debug_info    0x000000000000b49c     0x10ca build/default/production/_ext/2044394303/exposure.o
- .debug_info    0x000000000000c566     0x12f6 build/default/production/_ext/2044394303/exp2d.o
- .debug_info    0x000000000000d85c      0x117 build/default/production/_ext/2044394303/exp3d.o
- .debug_info    0x000000000000d973      0x7f5 build/default/production/_ext/911870553/generator.o
- .debug_info    0x000000000000e168     0x11e4 build/default/production/_ext/159060292/mas.o
- .debug_info    0x000000000000f34c      0xf5c build/default/production/_ext/2116868501/starter.o
- .debug_info    0x00000000000102a8      0x466 build/default/production/_ext/1360937237/main.o
- .debug_info    0x000000000001070e      0x555 build/default/production/_ext/60181570/plib_tcc0.o
- .debug_info    0x0000000000010c63      0x117 build/default/production/_ext/2044394303/exp2d_aec.o
- .debug_info    0x0000000000010d7a      0x117 build/default/production/_ext/2044394303/exp3d_aec.o
- .debug_info    0x0000000000010e91       0x54 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
- .debug_info    0x0000000000010ee5       0xf3 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
- .debug_info    0x0000000000010fd8       0xbb d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
- .debug_info    0x0000000000011093      0x2fb d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
- .debug_info    0x000000000001138e      0x276 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(libc.o)
- .debug_info    0x0000000000011604       0x97 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__environ.o)
- .debug_info    0x000000000001169b       0x3f d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
- .debug_info    0x00000000000116da       0x40 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
+.debug_info     0x0000000000000000    0x11785
+ .debug_info    0x0000000000000000     0x1892 build/default/production/_ext/1042908558/protocol.o
+ .debug_info    0x0000000000001892     0x1408 build/default/production/_ext/1894469536/MET_can_protocol.o
+ .debug_info    0x0000000000002c9a      0x68a build/default/production/_ext/60163342/plib_adc0.o
+ .debug_info    0x0000000000003324      0x68a build/default/production/_ext/60163342/plib_adc1.o
+ .debug_info    0x00000000000039ae     0x1156 build/default/production/_ext/60165182/plib_can0.o
+ .debug_info    0x0000000000004b04      0x658 build/default/production/_ext/1984496892/plib_clock.o
+ .debug_info    0x000000000000515c      0x201 build/default/production/_ext/60167341/plib_eic.o
+ .debug_info    0x000000000000535d      0x28f build/default/production/_ext/1986646378/plib_evsys.o
+ .debug_info    0x00000000000055ec      0xbdc build/default/production/_ext/1865468468/plib_nvic.o
+ .debug_info    0x00000000000061c8      0x71a build/default/production/_ext/1593096446/plib_nvmctrl.o
+ .debug_info    0x00000000000068e2      0x6e2 build/default/production/_ext/1865521619/plib_port.o
+ .debug_info    0x0000000000006fc4      0xa9d build/default/production/_ext/60180175/plib_rtc_timer.o
+ .debug_info    0x0000000000007a61      0xd55 build/default/production/_ext/17022449/plib_sercom4_spi_master.o
+ .debug_info    0x00000000000087b6      0x7f1 build/default/production/_ext/829342655/plib_tc0.o
+ .debug_info    0x0000000000008fa7      0x7f1 build/default/production/_ext/829342655/plib_tc2.o
+ .debug_info    0x0000000000009798      0x7f1 build/default/production/_ext/829342655/plib_tc4.o
+ .debug_info    0x0000000000009f89      0x555 build/default/production/_ext/60181570/plib_tcc0.o
+ .debug_info    0x000000000000a4de      0x1d5 build/default/production/_ext/60184501/plib_wdt.o
+ .debug_info    0x000000000000a6b3      0x218 build/default/production/_ext/1171490990/initialization.o
+ .debug_info    0x000000000000a8cb      0xa73 build/default/production/_ext/1171490990/interrupts.o
+ .debug_info    0x000000000000b33e      0x116 build/default/production/_ext/1171490990/exceptions.o
+ .debug_info    0x000000000000b454      0x5b1 build/default/production/_ext/1171490990/startup_xc32.o
+ .debug_info    0x000000000000ba05     0x10dc build/default/production/_ext/2044394303/exposure.o
+ .debug_info    0x000000000000cae1     0x12fa build/default/production/_ext/2044394303/exp2d.o
+ .debug_info    0x000000000000dddb      0x117 build/default/production/_ext/2044394303/exp3d.o
+ .debug_info    0x000000000000def2      0x117 build/default/production/_ext/2044394303/exp2d_aec.o
+ .debug_info    0x000000000000e009      0x117 build/default/production/_ext/2044394303/exp3d_aec.o
+ .debug_info    0x000000000000e120      0x7f5 build/default/production/_ext/911870553/generator.o
+ .debug_info    0x000000000000e915     0x1213 build/default/production/_ext/159060292/mas.o
+ .debug_info    0x000000000000fb28      0xf6e build/default/production/_ext/2116868501/starter.o
+ .debug_info    0x0000000000010a96      0x466 build/default/production/_ext/1360937237/main.o
+ .debug_info    0x0000000000010efc       0x54 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+ .debug_info    0x0000000000010f50       0xf3 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
+ .debug_info    0x0000000000011043       0xbb d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
+ .debug_info    0x00000000000110fe      0x2fb d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
+ .debug_info    0x00000000000113f9      0x276 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(libc.o)
+ .debug_info    0x000000000001166f       0x97 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__environ.o)
+ .debug_info    0x0000000000011706       0x3f d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
+ .debug_info    0x0000000000011745       0x40 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
 
 .debug_abbrev   0x0000000000000000     0x3a53
  .debug_abbrev  0x0000000000000000      0x2a9 build/default/production/_ext/1042908558/protocol.o
@@ -1181,21 +1181,21 @@ LOAD stack
  .debug_abbrev  0x00000000000018bf      0x1be build/default/production/_ext/829342655/plib_tc0.o
  .debug_abbrev  0x0000000000001a7d      0x1be build/default/production/_ext/829342655/plib_tc2.o
  .debug_abbrev  0x0000000000001c3b      0x1be build/default/production/_ext/829342655/plib_tc4.o
- .debug_abbrev  0x0000000000001df9       0xa4 build/default/production/_ext/60184501/plib_wdt.o
- .debug_abbrev  0x0000000000001e9d       0x96 build/default/production/_ext/1171490990/initialization.o
- .debug_abbrev  0x0000000000001f33       0xc0 build/default/production/_ext/1171490990/interrupts.o
- .debug_abbrev  0x0000000000001ff3       0x49 build/default/production/_ext/1171490990/exceptions.o
- .debug_abbrev  0x000000000000203c      0x1fe build/default/production/_ext/1171490990/startup_xc32.o
- .debug_abbrev  0x000000000000223a      0x38a build/default/production/_ext/2044394303/exposure.o
- .debug_abbrev  0x00000000000025c4      0x1ee build/default/production/_ext/2044394303/exp2d.o
- .debug_abbrev  0x00000000000027b2       0x8d build/default/production/_ext/2044394303/exp3d.o
- .debug_abbrev  0x000000000000283f      0x2cd build/default/production/_ext/911870553/generator.o
- .debug_abbrev  0x0000000000002b0c      0x381 build/default/production/_ext/159060292/mas.o
- .debug_abbrev  0x0000000000002e8d      0x343 build/default/production/_ext/2116868501/starter.o
- .debug_abbrev  0x00000000000031d0      0x16c build/default/production/_ext/1360937237/main.o
- .debug_abbrev  0x000000000000333c      0x197 build/default/production/_ext/60181570/plib_tcc0.o
- .debug_abbrev  0x00000000000034d3       0x8d build/default/production/_ext/2044394303/exp2d_aec.o
- .debug_abbrev  0x0000000000003560       0x8d build/default/production/_ext/2044394303/exp3d_aec.o
+ .debug_abbrev  0x0000000000001df9      0x197 build/default/production/_ext/60181570/plib_tcc0.o
+ .debug_abbrev  0x0000000000001f90       0xa4 build/default/production/_ext/60184501/plib_wdt.o
+ .debug_abbrev  0x0000000000002034       0x96 build/default/production/_ext/1171490990/initialization.o
+ .debug_abbrev  0x00000000000020ca       0xc0 build/default/production/_ext/1171490990/interrupts.o
+ .debug_abbrev  0x000000000000218a       0x49 build/default/production/_ext/1171490990/exceptions.o
+ .debug_abbrev  0x00000000000021d3      0x1fe build/default/production/_ext/1171490990/startup_xc32.o
+ .debug_abbrev  0x00000000000023d1      0x38a build/default/production/_ext/2044394303/exposure.o
+ .debug_abbrev  0x000000000000275b      0x1ee build/default/production/_ext/2044394303/exp2d.o
+ .debug_abbrev  0x0000000000002949       0x8d build/default/production/_ext/2044394303/exp3d.o
+ .debug_abbrev  0x00000000000029d6       0x8d build/default/production/_ext/2044394303/exp2d_aec.o
+ .debug_abbrev  0x0000000000002a63       0x8d build/default/production/_ext/2044394303/exp3d_aec.o
+ .debug_abbrev  0x0000000000002af0      0x2cd build/default/production/_ext/911870553/generator.o
+ .debug_abbrev  0x0000000000002dbd      0x381 build/default/production/_ext/159060292/mas.o
+ .debug_abbrev  0x000000000000313e      0x343 build/default/production/_ext/2116868501/starter.o
+ .debug_abbrev  0x0000000000003481      0x16c build/default/production/_ext/1360937237/main.o
  .debug_abbrev  0x00000000000035ed       0x44 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
  .debug_abbrev  0x0000000000003631       0xbb d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
  .debug_abbrev  0x00000000000036ec       0xa2 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
@@ -1205,7 +1205,7 @@ LOAD stack
  .debug_abbrev  0x00000000000039f7       0x2e d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
  .debug_abbrev  0x0000000000003a25       0x2e d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
 
-.debug_loc      0x0000000000000000     0x4820
+.debug_loc      0x0000000000000000     0x47b2
  .debug_loc     0x0000000000000000      0x92b build/default/production/_ext/1042908558/protocol.o
  .debug_loc     0x000000000000092b      0xa7c build/default/production/_ext/1894469536/MET_can_protocol.o
  .debug_loc     0x00000000000013a7      0x129 build/default/production/_ext/60163342/plib_adc0.o
@@ -1219,20 +1219,20 @@ LOAD stack
  .debug_loc     0x0000000000002ec6       0x5f build/default/production/_ext/829342655/plib_tc0.o
  .debug_loc     0x0000000000002f25       0x5f build/default/production/_ext/829342655/plib_tc2.o
  .debug_loc     0x0000000000002f84       0x5f build/default/production/_ext/829342655/plib_tc4.o
- .debug_loc     0x0000000000002fe3       0x45 build/default/production/_ext/1171490990/initialization.o
- .debug_loc     0x0000000000003028       0x60 build/default/production/_ext/1171490990/startup_xc32.o
- .debug_loc     0x0000000000003088      0x106 build/default/production/_ext/2044394303/exposure.o
- .debug_loc     0x000000000000318e      0x710 build/default/production/_ext/2044394303/exp2d.o
- .debug_loc     0x000000000000389e      0x1f6 build/default/production/_ext/911870553/generator.o
- .debug_loc     0x0000000000003a94      0x7a4 build/default/production/_ext/159060292/mas.o
- .debug_loc     0x0000000000004238      0x31d build/default/production/_ext/2116868501/starter.o
- .debug_loc     0x0000000000004555       0x20 build/default/production/_ext/1360937237/main.o
- .debug_loc     0x0000000000004575       0xaa build/default/production/_ext/60181570/plib_tcc0.o
- .debug_loc     0x000000000000461f       0x14 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
- .debug_loc     0x0000000000004633      0x10b d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
- .debug_loc     0x000000000000473e       0x7d d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
- .debug_loc     0x00000000000047bb       0x51 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
- .debug_loc     0x000000000000480c       0x14 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
+ .debug_loc     0x0000000000002fe3       0xaa build/default/production/_ext/60181570/plib_tcc0.o
+ .debug_loc     0x000000000000308d       0x45 build/default/production/_ext/1171490990/initialization.o
+ .debug_loc     0x00000000000030d2       0x60 build/default/production/_ext/1171490990/startup_xc32.o
+ .debug_loc     0x0000000000003132      0x106 build/default/production/_ext/2044394303/exposure.o
+ .debug_loc     0x0000000000003238      0x710 build/default/production/_ext/2044394303/exp2d.o
+ .debug_loc     0x0000000000003948      0x1f6 build/default/production/_ext/911870553/generator.o
+ .debug_loc     0x0000000000003b3e      0x736 build/default/production/_ext/159060292/mas.o
+ .debug_loc     0x0000000000004274      0x31d build/default/production/_ext/2116868501/starter.o
+ .debug_loc     0x0000000000004591       0x20 build/default/production/_ext/1360937237/main.o
+ .debug_loc     0x00000000000045b1       0x14 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+ .debug_loc     0x00000000000045c5      0x10b d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
+ .debug_loc     0x00000000000046d0       0x7d d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
+ .debug_loc     0x000000000000474d       0x51 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
+ .debug_loc     0x000000000000479e       0x14 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
 
 .debug_aranges  0x0000000000000000      0xc88
  .debug_aranges
@@ -1268,35 +1268,35 @@ LOAD stack
  .debug_aranges
                 0x0000000000000670       0x70 build/default/production/_ext/829342655/plib_tc4.o
  .debug_aranges
-                0x00000000000006e0       0x38 build/default/production/_ext/60184501/plib_wdt.o
+                0x00000000000006e0       0x70 build/default/production/_ext/60181570/plib_tcc0.o
  .debug_aranges
-                0x0000000000000718       0x20 build/default/production/_ext/1171490990/initialization.o
+                0x0000000000000750       0x38 build/default/production/_ext/60184501/plib_wdt.o
  .debug_aranges
-                0x0000000000000738       0x20 build/default/production/_ext/1171490990/interrupts.o
+                0x0000000000000788       0x20 build/default/production/_ext/1171490990/initialization.o
  .debug_aranges
-                0x0000000000000758       0x48 build/default/production/_ext/1171490990/exceptions.o
+                0x00000000000007a8       0x20 build/default/production/_ext/1171490990/interrupts.o
  .debug_aranges
-                0x00000000000007a0       0x28 build/default/production/_ext/1171490990/startup_xc32.o
+                0x00000000000007c8       0x48 build/default/production/_ext/1171490990/exceptions.o
  .debug_aranges
-                0x00000000000007c8       0x90 build/default/production/_ext/2044394303/exposure.o
+                0x0000000000000810       0x28 build/default/production/_ext/1171490990/startup_xc32.o
  .debug_aranges
-                0x0000000000000858       0x88 build/default/production/_ext/2044394303/exp2d.o
+                0x0000000000000838       0x90 build/default/production/_ext/2044394303/exposure.o
  .debug_aranges
-                0x00000000000008e0       0x20 build/default/production/_ext/2044394303/exp3d.o
+                0x00000000000008c8       0x88 build/default/production/_ext/2044394303/exp2d.o
  .debug_aranges
-                0x0000000000000900       0x50 build/default/production/_ext/911870553/generator.o
+                0x0000000000000950       0x20 build/default/production/_ext/2044394303/exp3d.o
  .debug_aranges
-                0x0000000000000950       0x98 build/default/production/_ext/159060292/mas.o
+                0x0000000000000970       0x20 build/default/production/_ext/2044394303/exp2d_aec.o
  .debug_aranges
-                0x00000000000009e8       0xc8 build/default/production/_ext/2116868501/starter.o
+                0x0000000000000990       0x20 build/default/production/_ext/2044394303/exp3d_aec.o
  .debug_aranges
-                0x0000000000000ab0       0x28 build/default/production/_ext/1360937237/main.o
+                0x00000000000009b0       0x50 build/default/production/_ext/911870553/generator.o
  .debug_aranges
-                0x0000000000000ad8       0x70 build/default/production/_ext/60181570/plib_tcc0.o
+                0x0000000000000a00       0x98 build/default/production/_ext/159060292/mas.o
  .debug_aranges
-                0x0000000000000b48       0x20 build/default/production/_ext/2044394303/exp2d_aec.o
+                0x0000000000000a98       0xc8 build/default/production/_ext/2116868501/starter.o
  .debug_aranges
-                0x0000000000000b68       0x20 build/default/production/_ext/2044394303/exp3d_aec.o
+                0x0000000000000b60       0x28 build/default/production/_ext/1360937237/main.o
  .debug_aranges
                 0x0000000000000b88       0x28 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
  .debug_aranges
@@ -1331,21 +1331,21 @@ LOAD stack
  .debug_ranges  0x0000000000000508       0x60 build/default/production/_ext/829342655/plib_tc0.o
  .debug_ranges  0x0000000000000568       0x60 build/default/production/_ext/829342655/plib_tc2.o
  .debug_ranges  0x00000000000005c8       0x60 build/default/production/_ext/829342655/plib_tc4.o
- .debug_ranges  0x0000000000000628       0x28 build/default/production/_ext/60184501/plib_wdt.o
- .debug_ranges  0x0000000000000650       0x10 build/default/production/_ext/1171490990/initialization.o
- .debug_ranges  0x0000000000000660       0x10 build/default/production/_ext/1171490990/interrupts.o
- .debug_ranges  0x0000000000000670       0x38 build/default/production/_ext/1171490990/exceptions.o
- .debug_ranges  0x00000000000006a8       0x18 build/default/production/_ext/1171490990/startup_xc32.o
- .debug_ranges  0x00000000000006c0       0x98 build/default/production/_ext/2044394303/exposure.o
- .debug_ranges  0x0000000000000758       0x78 build/default/production/_ext/2044394303/exp2d.o
- .debug_ranges  0x00000000000007d0       0x10 build/default/production/_ext/2044394303/exp3d.o
- .debug_ranges  0x00000000000007e0       0x40 build/default/production/_ext/911870553/generator.o
- .debug_ranges  0x0000000000000820       0x88 build/default/production/_ext/159060292/mas.o
- .debug_ranges  0x00000000000008a8       0xb8 build/default/production/_ext/2116868501/starter.o
- .debug_ranges  0x0000000000000960       0x18 build/default/production/_ext/1360937237/main.o
- .debug_ranges  0x0000000000000978       0x60 build/default/production/_ext/60181570/plib_tcc0.o
- .debug_ranges  0x00000000000009d8       0x10 build/default/production/_ext/2044394303/exp2d_aec.o
- .debug_ranges  0x00000000000009e8       0x10 build/default/production/_ext/2044394303/exp3d_aec.o
+ .debug_ranges  0x0000000000000628       0x60 build/default/production/_ext/60181570/plib_tcc0.o
+ .debug_ranges  0x0000000000000688       0x28 build/default/production/_ext/60184501/plib_wdt.o
+ .debug_ranges  0x00000000000006b0       0x10 build/default/production/_ext/1171490990/initialization.o
+ .debug_ranges  0x00000000000006c0       0x10 build/default/production/_ext/1171490990/interrupts.o
+ .debug_ranges  0x00000000000006d0       0x38 build/default/production/_ext/1171490990/exceptions.o
+ .debug_ranges  0x0000000000000708       0x18 build/default/production/_ext/1171490990/startup_xc32.o
+ .debug_ranges  0x0000000000000720       0x98 build/default/production/_ext/2044394303/exposure.o
+ .debug_ranges  0x00000000000007b8       0x78 build/default/production/_ext/2044394303/exp2d.o
+ .debug_ranges  0x0000000000000830       0x10 build/default/production/_ext/2044394303/exp3d.o
+ .debug_ranges  0x0000000000000840       0x10 build/default/production/_ext/2044394303/exp2d_aec.o
+ .debug_ranges  0x0000000000000850       0x10 build/default/production/_ext/2044394303/exp3d_aec.o
+ .debug_ranges  0x0000000000000860       0x40 build/default/production/_ext/911870553/generator.o
+ .debug_ranges  0x00000000000008a0       0x88 build/default/production/_ext/159060292/mas.o
+ .debug_ranges  0x0000000000000928       0xb8 build/default/production/_ext/2116868501/starter.o
+ .debug_ranges  0x00000000000009e0       0x18 build/default/production/_ext/1360937237/main.o
  .debug_ranges  0x00000000000009f8       0x18 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
  .debug_ranges  0x0000000000000a10       0x10 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
  .debug_ranges  0x0000000000000a20       0x10 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
@@ -1353,7 +1353,7 @@ LOAD stack
  .debug_ranges  0x0000000000000a70       0x10 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
  .debug_ranges  0x0000000000000a80       0x10 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
 
-.debug_line     0x0000000000000000     0x8142
+.debug_line     0x0000000000000000     0x814c
  .debug_line    0x0000000000000000      0x601 build/default/production/_ext/1042908558/protocol.o
  .debug_line    0x0000000000000601      0xcc5 build/default/production/_ext/1894469536/MET_can_protocol.o
  .debug_line    0x00000000000012c6      0x348 build/default/production/_ext/60163342/plib_adc0.o
@@ -1370,70 +1370,70 @@ LOAD stack
  .debug_line    0x0000000000003b55      0x301 build/default/production/_ext/829342655/plib_tc0.o
  .debug_line    0x0000000000003e56      0x309 build/default/production/_ext/829342655/plib_tc2.o
  .debug_line    0x000000000000415f      0x31d build/default/production/_ext/829342655/plib_tc4.o
- .debug_line    0x000000000000447c      0x196 build/default/production/_ext/60184501/plib_wdt.o
- .debug_line    0x0000000000004612      0x333 build/default/production/_ext/1171490990/initialization.o
- .debug_line    0x0000000000004945       0xac build/default/production/_ext/1171490990/interrupts.o
- .debug_line    0x00000000000049f1       0xc6 build/default/production/_ext/1171490990/exceptions.o
- .debug_line    0x0000000000004ab7      0x24f build/default/production/_ext/1171490990/startup_xc32.o
- .debug_line    0x0000000000004d06      0x72c build/default/production/_ext/2044394303/exposure.o
- .debug_line    0x0000000000005432      0x72e build/default/production/_ext/2044394303/exp2d.o
- .debug_line    0x0000000000005b60       0xd9 build/default/production/_ext/2044394303/exp3d.o
- .debug_line    0x0000000000005c39      0x383 build/default/production/_ext/911870553/generator.o
- .debug_line    0x0000000000005fbc      0x8af build/default/production/_ext/159060292/mas.o
- .debug_line    0x000000000000686b      0xa79 build/default/production/_ext/2116868501/starter.o
- .debug_line    0x00000000000072e4      0x2cd build/default/production/_ext/1360937237/main.o
- .debug_line    0x00000000000075b1      0x304 build/default/production/_ext/60181570/plib_tcc0.o
- .debug_line    0x00000000000078b5       0xdf build/default/production/_ext/2044394303/exp2d_aec.o
- .debug_line    0x0000000000007994       0xdd build/default/production/_ext/2044394303/exp3d_aec.o
- .debug_line    0x0000000000007a71       0x92 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
- .debug_line    0x0000000000007b03       0xf9 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
- .debug_line    0x0000000000007bfc       0xe3 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
- .debug_line    0x0000000000007cdf      0x1c7 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
- .debug_line    0x0000000000007ea6       0xb5 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(libc.o)
- .debug_line    0x0000000000007f5b       0xfb d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__environ.o)
- .debug_line    0x0000000000008056       0x72 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
- .debug_line    0x00000000000080c8       0x7a d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
+ .debug_line    0x000000000000447c      0x304 build/default/production/_ext/60181570/plib_tcc0.o
+ .debug_line    0x0000000000004780      0x196 build/default/production/_ext/60184501/plib_wdt.o
+ .debug_line    0x0000000000004916      0x333 build/default/production/_ext/1171490990/initialization.o
+ .debug_line    0x0000000000004c49       0xac build/default/production/_ext/1171490990/interrupts.o
+ .debug_line    0x0000000000004cf5       0xc6 build/default/production/_ext/1171490990/exceptions.o
+ .debug_line    0x0000000000004dbb      0x24f build/default/production/_ext/1171490990/startup_xc32.o
+ .debug_line    0x000000000000500a      0x72c build/default/production/_ext/2044394303/exposure.o
+ .debug_line    0x0000000000005736      0x72e build/default/production/_ext/2044394303/exp2d.o
+ .debug_line    0x0000000000005e64       0xd9 build/default/production/_ext/2044394303/exp3d.o
+ .debug_line    0x0000000000005f3d       0xdf build/default/production/_ext/2044394303/exp2d_aec.o
+ .debug_line    0x000000000000601c       0xdd build/default/production/_ext/2044394303/exp3d_aec.o
+ .debug_line    0x00000000000060f9      0x383 build/default/production/_ext/911870553/generator.o
+ .debug_line    0x000000000000647c      0x8b9 build/default/production/_ext/159060292/mas.o
+ .debug_line    0x0000000000006d35      0xa79 build/default/production/_ext/2116868501/starter.o
+ .debug_line    0x00000000000077ae      0x2cd build/default/production/_ext/1360937237/main.o
+ .debug_line    0x0000000000007a7b       0x92 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+ .debug_line    0x0000000000007b0d       0xf9 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
+ .debug_line    0x0000000000007c06       0xe3 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
+ .debug_line    0x0000000000007ce9      0x1c7 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
+ .debug_line    0x0000000000007eb0       0xb5 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(libc.o)
+ .debug_line    0x0000000000007f65       0xfb d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__environ.o)
+ .debug_line    0x0000000000008060       0x72 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
+ .debug_line    0x00000000000080d2       0x7a d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
 
-.debug_str      0x0000000000000000     0xf93c
- .debug_str     0x0000000000000000     0x1318 build/default/production/_ext/1042908558/protocol.o
- .debug_str     0x0000000000001318      0xfde build/default/production/_ext/1894469536/MET_can_protocol.o
- .debug_str     0x00000000000022f6      0x89a build/default/production/_ext/60163342/plib_adc0.o
- .debug_str     0x0000000000002b90      0x89a build/default/production/_ext/60163342/plib_adc1.o
- .debug_str     0x000000000000342a      0xe2c build/default/production/_ext/60165182/plib_can0.o
- .debug_str     0x0000000000004256      0x5e7 build/default/production/_ext/1984496892/plib_clock.o
- .debug_str     0x000000000000483d      0x300 build/default/production/_ext/60167341/plib_eic.o
- .debug_str     0x0000000000004b3d      0x358 build/default/production/_ext/1986646378/plib_evsys.o
- .debug_str     0x0000000000004e95      0xbab build/default/production/_ext/1865468468/plib_nvic.o
- .debug_str     0x0000000000005a40      0x5dc build/default/production/_ext/1593096446/plib_nvmctrl.o
- .debug_str     0x000000000000601c      0x844 build/default/production/_ext/1865521619/plib_port.o
- .debug_str     0x0000000000006860      0x6f3 build/default/production/_ext/60180175/plib_rtc_timer.o
- .debug_str     0x0000000000006f53      0x68e build/default/production/_ext/17022449/plib_sercom4_spi_master.o
- .debug_str     0x00000000000075e1      0x54f build/default/production/_ext/829342655/plib_tc0.o
- .debug_str     0x0000000000007b30      0x54f build/default/production/_ext/829342655/plib_tc2.o
- .debug_str     0x000000000000807f      0x54f build/default/production/_ext/829342655/plib_tc4.o
- .debug_str     0x00000000000085ce      0x2e2 build/default/production/_ext/60184501/plib_wdt.o
- .debug_str     0x00000000000088b0      0x339 build/default/production/_ext/1171490990/initialization.o
- .debug_str     0x0000000000008be9      0xe36 build/default/production/_ext/1171490990/interrupts.o
- .debug_str     0x0000000000009a1f      0x291 build/default/production/_ext/1171490990/exceptions.o
- .debug_str     0x0000000000009cb0      0x3ef build/default/production/_ext/1171490990/startup_xc32.o
- .debug_str     0x000000000000a09f      0xd06 build/default/production/_ext/2044394303/exposure.o
- .debug_str     0x000000000000ada5      0xb38 build/default/production/_ext/2044394303/exp2d.o
- .debug_str     0x000000000000b8dd      0x2a6 build/default/production/_ext/2044394303/exp3d.o
- .debug_str     0x000000000000bb83      0x5cd build/default/production/_ext/911870553/generator.o
- .debug_str     0x000000000000c150      0xbbe build/default/production/_ext/159060292/mas.o
- .debug_str     0x000000000000cd0e      0x906 build/default/production/_ext/2116868501/starter.o
- .debug_str     0x000000000000d614      0x52e build/default/production/_ext/1360937237/main.o
- .debug_str     0x000000000000db42      0x55f build/default/production/_ext/60181570/plib_tcc0.o
- .debug_str     0x000000000000e0a1      0x2a7 build/default/production/_ext/2044394303/exp2d_aec.o
- .debug_str     0x000000000000e348      0x2a7 build/default/production/_ext/2044394303/exp3d_aec.o
- .debug_str     0x000000000000e5ef      0x1f5 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
- .debug_str     0x000000000000e7e4      0x22f d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
- .debug_str     0x000000000000ea13      0x21b d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
- .debug_str     0x000000000000ec2e      0x3d4 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
- .debug_str     0x000000000000f002      0x33f d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(libc.o)
- .debug_str     0x000000000000f341      0x23f d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__environ.o)
- .debug_str     0x000000000000f580      0x1df d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
- .debug_str     0x000000000000f75f      0x1dd d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
+.debug_str      0x0000000000000000     0xf9a0
+ .debug_str     0x0000000000000000     0x1331 build/default/production/_ext/1042908558/protocol.o
+ .debug_str     0x0000000000001331      0xfde build/default/production/_ext/1894469536/MET_can_protocol.o
+ .debug_str     0x000000000000230f      0x89a build/default/production/_ext/60163342/plib_adc0.o
+ .debug_str     0x0000000000002ba9      0x89a build/default/production/_ext/60163342/plib_adc1.o
+ .debug_str     0x0000000000003443      0xe2c build/default/production/_ext/60165182/plib_can0.o
+ .debug_str     0x000000000000426f      0x5e7 build/default/production/_ext/1984496892/plib_clock.o
+ .debug_str     0x0000000000004856      0x300 build/default/production/_ext/60167341/plib_eic.o
+ .debug_str     0x0000000000004b56      0x358 build/default/production/_ext/1986646378/plib_evsys.o
+ .debug_str     0x0000000000004eae      0xbab build/default/production/_ext/1865468468/plib_nvic.o
+ .debug_str     0x0000000000005a59      0x5dc build/default/production/_ext/1593096446/plib_nvmctrl.o
+ .debug_str     0x0000000000006035      0x844 build/default/production/_ext/1865521619/plib_port.o
+ .debug_str     0x0000000000006879      0x6f3 build/default/production/_ext/60180175/plib_rtc_timer.o
+ .debug_str     0x0000000000006f6c      0x68e build/default/production/_ext/17022449/plib_sercom4_spi_master.o
+ .debug_str     0x00000000000075fa      0x54f build/default/production/_ext/829342655/plib_tc0.o
+ .debug_str     0x0000000000007b49      0x54f build/default/production/_ext/829342655/plib_tc2.o
+ .debug_str     0x0000000000008098      0x54f build/default/production/_ext/829342655/plib_tc4.o
+ .debug_str     0x00000000000085e7      0x55f build/default/production/_ext/60181570/plib_tcc0.o
+ .debug_str     0x0000000000008b46      0x2e2 build/default/production/_ext/60184501/plib_wdt.o
+ .debug_str     0x0000000000008e28      0x339 build/default/production/_ext/1171490990/initialization.o
+ .debug_str     0x0000000000009161      0xe36 build/default/production/_ext/1171490990/interrupts.o
+ .debug_str     0x0000000000009f97      0x291 build/default/production/_ext/1171490990/exceptions.o
+ .debug_str     0x000000000000a228      0x3ef build/default/production/_ext/1171490990/startup_xc32.o
+ .debug_str     0x000000000000a617      0xd1f build/default/production/_ext/2044394303/exposure.o
+ .debug_str     0x000000000000b336      0xb38 build/default/production/_ext/2044394303/exp2d.o
+ .debug_str     0x000000000000be6e      0x2a6 build/default/production/_ext/2044394303/exp3d.o
+ .debug_str     0x000000000000c114      0x2a7 build/default/production/_ext/2044394303/exp2d_aec.o
+ .debug_str     0x000000000000c3bb      0x2a7 build/default/production/_ext/2044394303/exp3d_aec.o
+ .debug_str     0x000000000000c662      0x5cd build/default/production/_ext/911870553/generator.o
+ .debug_str     0x000000000000cc2f      0xbd7 build/default/production/_ext/159060292/mas.o
+ .debug_str     0x000000000000d806      0x91f build/default/production/_ext/2116868501/starter.o
+ .debug_str     0x000000000000e125      0x52e build/default/production/_ext/1360937237/main.o
+ .debug_str     0x000000000000e653      0x1f5 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+ .debug_str     0x000000000000e848      0x22f d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
+ .debug_str     0x000000000000ea77      0x21b d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
+ .debug_str     0x000000000000ec92      0x3d4 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
+ .debug_str     0x000000000000f066      0x33f d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(libc.o)
+ .debug_str     0x000000000000f3a5      0x23f d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__environ.o)
+ .debug_str     0x000000000000f5e4      0x1df d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
+ .debug_str     0x000000000000f7c3      0x1dd d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
 
 .debug_frame    0x0000000000000000     0x1914
  .debug_frame   0x0000000000000000      0x180 build/default/production/_ext/1042908558/protocol.o
@@ -1452,21 +1452,21 @@ LOAD stack
  .debug_frame   0x0000000000000b90       0xc8 build/default/production/_ext/829342655/plib_tc0.o
  .debug_frame   0x0000000000000c58       0xc8 build/default/production/_ext/829342655/plib_tc2.o
  .debug_frame   0x0000000000000d20       0xc8 build/default/production/_ext/829342655/plib_tc4.o
- .debug_frame   0x0000000000000de8       0x50 build/default/production/_ext/60184501/plib_wdt.o
- .debug_frame   0x0000000000000e38       0x28 build/default/production/_ext/1171490990/initialization.o
- .debug_frame   0x0000000000000e60       0x20 build/default/production/_ext/1171490990/interrupts.o
- .debug_frame   0x0000000000000e80       0x70 build/default/production/_ext/1171490990/exceptions.o
- .debug_frame   0x0000000000000ef0       0x38 build/default/production/_ext/1171490990/startup_xc32.o
- .debug_frame   0x0000000000000f28      0x130 build/default/production/_ext/2044394303/exposure.o
- .debug_frame   0x0000000000001058      0x184 build/default/production/_ext/2044394303/exp2d.o
- .debug_frame   0x00000000000011dc       0x20 build/default/production/_ext/2044394303/exp3d.o
- .debug_frame   0x00000000000011fc       0xbc build/default/production/_ext/911870553/generator.o
- .debug_frame   0x00000000000012b8      0x1f4 build/default/production/_ext/159060292/mas.o
- .debug_frame   0x00000000000014ac      0x21c build/default/production/_ext/2116868501/starter.o
- .debug_frame   0x00000000000016c8       0x38 build/default/production/_ext/1360937237/main.o
- .debug_frame   0x0000000000001700       0xc8 build/default/production/_ext/60181570/plib_tcc0.o
- .debug_frame   0x00000000000017c8       0x20 build/default/production/_ext/2044394303/exp2d_aec.o
- .debug_frame   0x00000000000017e8       0x20 build/default/production/_ext/2044394303/exp3d_aec.o
+ .debug_frame   0x0000000000000de8       0xc8 build/default/production/_ext/60181570/plib_tcc0.o
+ .debug_frame   0x0000000000000eb0       0x50 build/default/production/_ext/60184501/plib_wdt.o
+ .debug_frame   0x0000000000000f00       0x28 build/default/production/_ext/1171490990/initialization.o
+ .debug_frame   0x0000000000000f28       0x20 build/default/production/_ext/1171490990/interrupts.o
+ .debug_frame   0x0000000000000f48       0x70 build/default/production/_ext/1171490990/exceptions.o
+ .debug_frame   0x0000000000000fb8       0x38 build/default/production/_ext/1171490990/startup_xc32.o
+ .debug_frame   0x0000000000000ff0      0x130 build/default/production/_ext/2044394303/exposure.o
+ .debug_frame   0x0000000000001120      0x184 build/default/production/_ext/2044394303/exp2d.o
+ .debug_frame   0x00000000000012a4       0x20 build/default/production/_ext/2044394303/exp3d.o
+ .debug_frame   0x00000000000012c4       0x20 build/default/production/_ext/2044394303/exp2d_aec.o
+ .debug_frame   0x00000000000012e4       0x20 build/default/production/_ext/2044394303/exp3d_aec.o
+ .debug_frame   0x0000000000001304       0xbc build/default/production/_ext/911870553/generator.o
+ .debug_frame   0x00000000000013c0      0x1f4 build/default/production/_ext/159060292/mas.o
+ .debug_frame   0x00000000000015b4      0x21c build/default/production/_ext/2116868501/starter.o
+ .debug_frame   0x00000000000017d0       0x38 build/default/production/_ext/1360937237/main.o
  .debug_frame   0x0000000000001808       0x3c d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
  .debug_frame   0x0000000000001844       0x2c d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
  .debug_frame   0x0000000000001870       0x20 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
@@ -1751,1002 +1751,1002 @@ LOAD stack
                 0x0000000000001098      0x1ec build/default/production/_ext/1984496892/plib_clock.o
                 0x0000000000001098                CLOCK_Initialize
 
-.dinit%48       0x0000000000001284      0x1c0
- .dinit         0x0000000000001284      0x1c0 data_init
+.dinit%48       0x0000000000001284      0x1b0
+ .dinit         0x0000000000001284      0x1b0 data_init
 
 .text.CAN0_InterruptHandler%49
-                0x0000000000001444      0x180
+                0x0000000000001434      0x180
  .text.CAN0_InterruptHandler
-                0x0000000000001444      0x180 build/default/production/_ext/60165182/plib_can0.o
-                0x0000000000001444                CAN0_InterruptHandler
+                0x0000000000001434      0x180 build/default/production/_ext/60165182/plib_can0.o
+                0x0000000000001434                CAN0_InterruptHandler
 
 .text.SERCOM4_SPI_WriteRead%50
-                0x00000000000015c4      0x16e
+                0x00000000000015b4      0x16e
  .text.SERCOM4_SPI_WriteRead
-                0x00000000000015c4      0x16e build/default/production/_ext/17022449/plib_sercom4_spi_master.o
-                0x00000000000015c4                SERCOM4_SPI_WriteRead
+                0x00000000000015b4      0x16e build/default/production/_ext/17022449/plib_sercom4_spi_master.o
+                0x00000000000015b4                SERCOM4_SPI_WriteRead
 
 .text.StopIntegrator%51
-                0x0000000000001738      0x154
+                0x0000000000001728      0x160
  .text.StopIntegrator
-                0x0000000000001738      0x154 build/default/production/_ext/159060292/mas.o
-                0x0000000000001738                StopIntegrator
+                0x0000000000001728      0x160 build/default/production/_ext/159060292/mas.o
+                0x0000000000001728                StopIntegrator
 
 .text.__aeabi_dmul%52
-                0x000000000000188c      0x130
+                0x0000000000001888      0x130
  .text.__aeabi_dmul
-                0x000000000000188c      0x130 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dmul.o)
-                0x000000000000188c                __aeabi_dmul
+                0x0000000000001888      0x130 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dmul.o)
+                0x0000000000001888                __aeabi_dmul
 
 .text.MET_Can_Protocol_Init%53
-                0x00000000000019bc      0x128
+                0x00000000000019b8      0x128
  .text.MET_Can_Protocol_Init
-                0x00000000000019bc      0x128 build/default/production/_ext/1894469536/MET_can_protocol.o
-                0x00000000000019bc                MET_Can_Protocol_Init
+                0x00000000000019b8      0x128 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x00000000000019b8                MET_Can_Protocol_Init
 
 .text.PORT_Initialize%54
-                0x0000000000001ae4      0x10c
+                0x0000000000001ae0      0x10c
  .text.PORT_Initialize
-                0x0000000000001ae4      0x10c build/default/production/_ext/1865521619/plib_port.o
-                0x0000000000001ae4                PORT_Initialize
+                0x0000000000001ae0      0x10c build/default/production/_ext/1865521619/plib_port.o
+                0x0000000000001ae0                PORT_Initialize
 
-.text.Step2DFilamentPreparation%55
-                0x0000000000001bf0       0xf4
- .text.Step2DFilamentPreparation
-                0x0000000000001bf0       0xf4 build/default/production/_ext/2044394303/exp2d.o
+.text.StartIntegrator%55
+                0x0000000000001bec       0xfc
+ .text.StartIntegrator
+                0x0000000000001bec       0xfc build/default/production/_ext/159060292/mas.o
+                0x0000000000001bec                StartIntegrator
 
-.text.Step2DDetectorPreparation%56
+.text.Step2DFilamentPreparation%56
                 0x0000000000001ce8       0xf4
- .text.Step2DDetectorPreparation
+ .text.Step2DFilamentPreparation
                 0x0000000000001ce8       0xf4 build/default/production/_ext/2044394303/exp2d.o
 
-.text.StartIntegrator%57
-                0x0000000000001ddc       0xec
- .text.StartIntegrator
-                0x0000000000001ddc       0xec build/default/production/_ext/159060292/mas.o
-                0x0000000000001ddc                StartIntegrator
+.text.Step2DDetectorPreparation%57
+                0x0000000000001de0       0xf4
+ .text.Step2DDetectorPreparation
+                0x0000000000001de0       0xf4 build/default/production/_ext/2044394303/exp2d.o
 
 .text.Step2DStarterInitialization%58
-                0x0000000000001ec8       0xd8
+                0x0000000000001ed8       0xd8
  .text.Step2DStarterInitialization
-                0x0000000000001ec8       0xd8 build/default/production/_ext/2044394303/exp2d.o
+                0x0000000000001ed8       0xd8 build/default/production/_ext/2044394303/exp2d.o
 
 .text.ExposureSequenceCompleted%59
-                0x0000000000001fa0       0xd0
+                0x0000000000001fb0       0xd0
  .text.ExposureSequenceCompleted
-                0x0000000000001fa0       0xd0 build/default/production/_ext/2044394303/exposure.o
-                0x0000000000001fa0                ExposureSequenceCompleted
+                0x0000000000001fb0       0xd0 build/default/production/_ext/2044394303/exposure.o
+                0x0000000000001fb0                ExposureSequenceCompleted
 
 .text.Step2DStartXray%60
-                0x0000000000002070       0xc0
+                0x0000000000002080       0xc0
  .text.Step2DStartXray
-                0x0000000000002070       0xc0 build/default/production/_ext/2044394303/exp2d.o
+                0x0000000000002080       0xc0 build/default/production/_ext/2044394303/exp2d.o
 
 .text.Step2DStarterSpeedOk%61
-                0x0000000000002130       0xbc
+                0x0000000000002140       0xbc
  .text.Step2DStarterSpeedOk
-                0x0000000000002130       0xbc build/default/production/_ext/2044394303/exp2d.o
+                0x0000000000002140       0xbc build/default/production/_ext/2044394303/exp2d.o
 
 .text.Step2DWaitStarterBusy%62
-                0x00000000000021f0       0xbc
+                0x0000000000002200       0xbc
  .text.Step2DWaitStarterBusy
-                0x00000000000021f0       0xbc build/default/production/_ext/2044394303/exp2d.o
+                0x0000000000002200       0xbc build/default/production/_ext/2044394303/exp2d.o
 
 .text.TCO_MasCallback%63
-                0x00000000000022ac       0xbc
+                0x00000000000022bc       0xbc
  .text.TCO_MasCallback
-                0x00000000000022ac       0xbc build/default/production/_ext/159060292/mas.o
+                0x00000000000022bc       0xbc build/default/production/_ext/159060292/mas.o
 
 .text.MasInit%64
-                0x0000000000002368       0xb8
- .text.MasInit  0x0000000000002368       0xb8 build/default/production/_ext/159060292/mas.o
-                0x0000000000002368                MasInit
+                0x0000000000002378       0xb8
+ .text.MasInit  0x0000000000002378       0xb8 build/default/production/_ext/159060292/mas.o
+                0x0000000000002378                MasInit
 
 .text.Step2DStarterActivation%65
-                0x0000000000002420       0xb4
+                0x0000000000002430       0xb4
  .text.Step2DStarterActivation
-                0x0000000000002420       0xb4 build/default/production/_ext/2044394303/exp2d.o
+                0x0000000000002430       0xb4 build/default/production/_ext/2044394303/exp2d.o
 
 .text.Step2DFilamentReady%66
-                0x00000000000024d8       0xb4
+                0x00000000000024e8       0xb4
  .text.Step2DFilamentReady
-                0x00000000000024d8       0xb4 build/default/production/_ext/2044394303/exp2d.o
+                0x00000000000024e8       0xb4 build/default/production/_ext/2044394303/exp2d.o
 
 .text.Step2DDetectorExpwin%67
-                0x0000000000002590       0xb4
+                0x00000000000025a0       0xb4
  .text.Step2DDetectorExpwin
-                0x0000000000002590       0xb4 build/default/production/_ext/2044394303/exp2d.o
+                0x00000000000025a0       0xb4 build/default/production/_ext/2044394303/exp2d.o
 
 .text.CAN0_MessageTransmit%68
-                0x0000000000002644       0xac
+                0x0000000000002654       0xac
  .text.CAN0_MessageTransmit
-                0x0000000000002644       0xac build/default/production/_ext/60165182/plib_can0.o
-                0x0000000000002644                CAN0_MessageTransmit
+                0x0000000000002654       0xac build/default/production/_ext/60165182/plib_can0.o
+                0x0000000000002654                CAN0_MessageTransmit
 
 .text._CMD_STARTER%69
-                0x00000000000026f0       0xaa
+                0x0000000000002700       0xaa
  .text._CMD_STARTER
-                0x00000000000026f0       0xaa build/default/production/_ext/1042908558/protocol.o
-                0x00000000000026f0                _CMD_STARTER
+                0x0000000000002700       0xaa build/default/production/_ext/1042908558/protocol.o
+                0x0000000000002700                _CMD_STARTER
 
 .text._CMD_EXPOSURE_GEN_DATA%70
-                0x000000000000279c       0xa4
+                0x00000000000027ac       0xa4
  .text._CMD_EXPOSURE_GEN_DATA
-                0x000000000000279c       0xa4 build/default/production/_ext/1042908558/protocol.o
-                0x000000000000279c                _CMD_EXPOSURE_GEN_DATA
+                0x00000000000027ac       0xa4 build/default/production/_ext/1042908558/protocol.o
+                0x00000000000027ac                _CMD_EXPOSURE_GEN_DATA
 
 .text.ExposureResetResult%71
-                0x0000000000002840       0x9c
+                0x0000000000002850       0x9c
  .text.ExposureResetResult
-                0x0000000000002840       0x9c build/default/production/_ext/2044394303/exposure.o
+                0x0000000000002850       0x9c build/default/production/_ext/2044394303/exposure.o
 
 .text.GeneratorSetKvRef%72
-                0x00000000000028e0       0x9c
+                0x00000000000028f0       0x9c
  .text.GeneratorSetKvRef
-                0x00000000000028e0       0x9c build/default/production/_ext/911870553/generator.o
-                0x00000000000028e0                GeneratorSetKvRef
+                0x00000000000028f0       0x9c build/default/production/_ext/911870553/generator.o
+                0x00000000000028f0                GeneratorSetKvRef
 
 .text.StarterResetTimeout%73
-                0x0000000000002980       0x9c
+                0x0000000000002990       0x9c
  .text.StarterResetTimeout
-                0x0000000000002980       0x9c build/default/production/_ext/2116868501/starter.o
-                0x0000000000002980                StarterResetTimeout
+                0x0000000000002990       0x9c build/default/production/_ext/2116868501/starter.o
+                0x0000000000002990                StarterResetTimeout
 
 .text._CMD_EXPOSURE_MAS_DATA%74
-                0x0000000000002a1c       0x98
+                0x0000000000002a2c       0x98
  .text._CMD_EXPOSURE_MAS_DATA
-                0x0000000000002a1c       0x98 build/default/production/_ext/1042908558/protocol.o
-                0x0000000000002a1c                _CMD_EXPOSURE_MAS_DATA
+                0x0000000000002a2c       0x98 build/default/production/_ext/1042908558/protocol.o
+                0x0000000000002a2c                _CMD_EXPOSURE_MAS_DATA
 
-.text.main%75   0x0000000000002ab4       0x98
- .text.main     0x0000000000002ab4       0x98 build/default/production/_ext/1360937237/main.o
-                0x0000000000002ab4                main
+.text.main%75   0x0000000000002ac4       0x98
+ .text.main     0x0000000000002ac4       0x98 build/default/production/_ext/1360937237/main.o
+                0x0000000000002ac4                main
 
 .text.CAN0_MessageRAMConfigSet%76
-                0x0000000000002b4c       0x90
+                0x0000000000002b5c       0x90
  .text.CAN0_MessageRAMConfigSet
-                0x0000000000002b4c       0x90 build/default/production/_ext/60165182/plib_can0.o
-                0x0000000000002b4c                CAN0_MessageRAMConfigSet
+                0x0000000000002b5c       0x90 build/default/production/_ext/60165182/plib_can0.o
+                0x0000000000002b5c                CAN0_MessageRAMConfigSet
 
 .text.Reset_Handler%77
-                0x0000000000002bdc       0x90
+                0x0000000000002bec       0x90
  .text.Reset_Handler
-                0x0000000000002bdc       0x90 build/default/production/_ext/1171490990/startup_xc32.o
-                0x0000000000002bdc                Reset_Handler
+                0x0000000000002bec       0x90 build/default/production/_ext/1171490990/startup_xc32.o
+                0x0000000000002bec                Reset_Handler
 
 .text.Mas2DIntegratorCallback_Overflow%78
-                0x0000000000002c6c       0x90
+                0x0000000000002c7c       0x90
  .text.Mas2DIntegratorCallback_Overflow
-                0x0000000000002c6c       0x90 build/default/production/_ext/2044394303/exp2d.o
+                0x0000000000002c7c       0x90 build/default/production/_ext/2044394303/exp2d.o
 
 .text.GeneratorInit%79
-                0x0000000000002cfc       0x88
+                0x0000000000002d0c       0x88
  .text.GeneratorInit
-                0x0000000000002cfc       0x88 build/default/production/_ext/911870553/generator.o
-                0x0000000000002cfc                GeneratorInit
+                0x0000000000002d0c       0x88 build/default/production/_ext/911870553/generator.o
+                0x0000000000002d0c                GeneratorInit
 
 .text.Step2DExecutingXray%80
-                0x0000000000002d88       0x84
+                0x0000000000002d98       0x84
  .text.Step2DExecutingXray
-                0x0000000000002d88       0x84 build/default/production/_ext/2044394303/exp2d.o
+                0x0000000000002d98       0x84 build/default/production/_ext/2044394303/exp2d.o
 
 .text.CAN0_Initialize%81
-                0x0000000000002e0c       0x80
+                0x0000000000002e1c       0x80
  .text.CAN0_Initialize
-                0x0000000000002e0c       0x80 build/default/production/_ext/60165182/plib_can0.o
-                0x0000000000002e0c                CAN0_Initialize
+                0x0000000000002e1c       0x80 build/default/production/_ext/60165182/plib_can0.o
+                0x0000000000002e1c                CAN0_Initialize
 
 .text.Exposure2DManualSequenceInitialization%82
-                0x0000000000002e90       0x7c
+                0x0000000000002ea0       0x7c
  .text.Exposure2DManualSequenceInitialization
-                0x0000000000002e90       0x7c build/default/production/_ext/2044394303/exp2d.o
-                0x0000000000002e90                Exposure2DManualSequenceInitialization
+                0x0000000000002ea0       0x7c build/default/production/_ext/2044394303/exp2d.o
+                0x0000000000002ea0                Exposure2DManualSequenceInitialization
 
 .text.ExposureInit%83
-                0x0000000000002f0c       0x78
+                0x0000000000002f1c       0x78
  .text.ExposureInit
-                0x0000000000002f0c       0x78 build/default/production/_ext/2044394303/exposure.o
-                0x0000000000002f0c                ExposureInit
+                0x0000000000002f1c       0x78 build/default/production/_ext/2044394303/exposure.o
+                0x0000000000002f1c                ExposureInit
 
 .text.Exposure2DEarlyCompleted%84
-                0x0000000000002f88       0x78
+                0x0000000000002f98       0x78
  .text.Exposure2DEarlyCompleted
-                0x0000000000002f88       0x78 build/default/production/_ext/2044394303/exp2d.o
+                0x0000000000002f98       0x78 build/default/production/_ext/2044394303/exp2d.o
 
 .text.StarterActivateLsRun%85
-                0x0000000000003000       0x78
+                0x0000000000003010       0x78
  .text.StarterActivateLsRun
-                0x0000000000003000       0x78 build/default/production/_ext/2116868501/starter.o
-                0x0000000000003000                StarterActivateLsRun
+                0x0000000000003010       0x78 build/default/production/_ext/2116868501/starter.o
+                0x0000000000003010                StarterActivateLsRun
 
 .text.rtcMas15msCallback%86
-                0x0000000000003078       0x74
+                0x0000000000003088       0x74
  .text.rtcMas15msCallback
-                0x0000000000003078       0x74 build/default/production/_ext/159060292/mas.o
-                0x0000000000003078                rtcMas15msCallback
+                0x0000000000003088       0x74 build/default/production/_ext/159060292/mas.o
+                0x0000000000003088                rtcMas15msCallback
 
 .text.StarterActivateHsRun%87
-                0x00000000000030ec       0x74
+                0x00000000000030fc       0x74
  .text.StarterActivateHsRun
-                0x00000000000030ec       0x74 build/default/production/_ext/2116868501/starter.o
-                0x00000000000030ec                StarterActivateHsRun
+                0x00000000000030fc       0x74 build/default/production/_ext/2116868501/starter.o
+                0x00000000000030fc                StarterActivateHsRun
 
 .text.StarterInit%88
-                0x0000000000003160       0x74
+                0x0000000000003170       0x74
  .text.StarterInit
-                0x0000000000003160       0x74 build/default/production/_ext/2116868501/starter.o
-                0x0000000000003160                StarterInit
+                0x0000000000003170       0x74 build/default/production/_ext/2116868501/starter.o
+                0x0000000000003170                StarterInit
 
 .text.SetLeds%89
-                0x00000000000031d4       0x6c
- .text.SetLeds  0x00000000000031d4       0x6c build/default/production/_ext/2116868501/starter.o
+                0x00000000000031e4       0x6c
+ .text.SetLeds  0x00000000000031e4       0x6c build/default/production/_ext/2116868501/starter.o
 
 .text.getCalibratedAnodicCurrent%90
-                0x0000000000003240       0x68
+                0x0000000000003250       0x68
  .text.getCalibratedAnodicCurrent
-                0x0000000000003240       0x68 build/default/production/_ext/159060292/mas.o
+                0x0000000000003250       0x68 build/default/production/_ext/159060292/mas.o
 
 .text.NVIC_Initialize%91
-                0x00000000000032a8       0x64
+                0x00000000000032b8       0x64
  .text.NVIC_Initialize
-                0x00000000000032a8       0x64 build/default/production/_ext/1865468468/plib_nvic.o
-                0x00000000000032a8                NVIC_Initialize
+                0x00000000000032b8       0x64 build/default/production/_ext/1865468468/plib_nvic.o
+                0x00000000000032b8                NVIC_Initialize
 
 .text.masMonitorIntegrationStart%92
-                0x0000000000003310       0x64
+                0x0000000000003320       0x64
  .text.masMonitorIntegrationStart
-                0x0000000000003310       0x64 build/default/production/_ext/159060292/mas.o
+                0x0000000000003320       0x64 build/default/production/_ext/159060292/mas.o
 
 .text.ApplicationProtocolCommandHandler%93
-                0x0000000000003374       0x60
+                0x0000000000003384       0x60
  .text.ApplicationProtocolCommandHandler
-                0x0000000000003374       0x60 build/default/production/_ext/1042908558/protocol.o
+                0x0000000000003384       0x60 build/default/production/_ext/1042908558/protocol.o
 
 .text.ADC0_Initialize%94
-                0x00000000000033d4       0x60
+                0x00000000000033e4       0x60
  .text.ADC0_Initialize
-                0x00000000000033d4       0x60 build/default/production/_ext/60163342/plib_adc0.o
-                0x00000000000033d4                ADC0_Initialize
+                0x00000000000033e4       0x60 build/default/production/_ext/60163342/plib_adc0.o
+                0x00000000000033e4                ADC0_Initialize
 
 .text.ADC1_Initialize%95
-                0x0000000000003434       0x60
+                0x0000000000003444       0x60
  .text.ADC1_Initialize
-                0x0000000000003434       0x60 build/default/production/_ext/60163342/plib_adc1.o
-                0x0000000000003434                ADC1_Initialize
+                0x0000000000003444       0x60 build/default/production/_ext/60163342/plib_adc1.o
+                0x0000000000003444                ADC1_Initialize
 
 .text.__libc_start_init%96
-                0x0000000000003494       0x5c
+                0x00000000000034a4       0x5c
  .text.__libc_start_init
-                0x0000000000003494       0x5c d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
-                0x0000000000003494                __libc_init_array
+                0x00000000000034a4       0x5c d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
+                0x00000000000034a4                __libc_init_array
 
 .text.MET_Can_AppRestartCallback%97
-                0x00000000000034f0       0x58
+                0x0000000000003500       0x58
  .text.MET_Can_AppRestartCallback
-                0x00000000000034f0       0x58 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x0000000000003500       0x58 build/default/production/_ext/1894469536/MET_can_protocol.o
 
 .text.MET_Can_Protocol_StoreParameters%98
-                0x0000000000003548       0x54
+                0x0000000000003558       0x54
  .text.MET_Can_Protocol_StoreParameters
-                0x0000000000003548       0x54 build/default/production/_ext/1894469536/MET_can_protocol.o
-                0x0000000000003548                MET_Can_Protocol_StoreParameters
+                0x0000000000003558       0x54 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x0000000000003558                MET_Can_Protocol_StoreParameters
 
 .text.masVrefActivation%99
-                0x000000000000359c       0x54
+                0x00000000000035ac       0x54
  .text.masVrefActivation
-                0x000000000000359c       0x54 build/default/production/_ext/159060292/mas.o
+                0x00000000000035ac       0x54 build/default/production/_ext/159060292/mas.o
 
 .text.MasAutoCalibration%100
-                0x00000000000035f0       0x54
+                0x0000000000003600       0x54
  .text.MasAutoCalibration
-                0x00000000000035f0       0x54 build/default/production/_ext/159060292/mas.o
-                0x00000000000035f0                MasAutoCalibration
+                0x0000000000003600       0x54 build/default/production/_ext/159060292/mas.o
+                0x0000000000003600                MasAutoCalibration
 
 .text.TCC0_TimerInitialize%101
-                0x0000000000003644       0x50
+                0x0000000000003654       0x50
  .text.TCC0_TimerInitialize
-                0x0000000000003644       0x50 build/default/production/_ext/60181570/plib_tcc0.o
-                0x0000000000003644                TCC0_TimerInitialize
+                0x0000000000003654       0x50 build/default/production/_ext/60181570/plib_tcc0.o
+                0x0000000000003654                TCC0_TimerInitialize
 
 .text.CAN0_MessageReceive%102
-                0x0000000000003694       0x4c
+                0x00000000000036a4       0x4c
  .text.CAN0_MessageReceive
-                0x0000000000003694       0x4c build/default/production/_ext/60165182/plib_can0.o
-                0x0000000000003694                CAN0_MessageReceive
+                0x00000000000036a4       0x4c build/default/production/_ext/60165182/plib_can0.o
+                0x00000000000036a4                CAN0_MessageReceive
 
 .text.GeneratorSetMainSwitches%103
-                0x00000000000036e0       0x4c
+                0x00000000000036f0       0x4c
  .text.GeneratorSetMainSwitches
-                0x00000000000036e0       0x4c build/default/production/_ext/911870553/generator.o
-                0x00000000000036e0                GeneratorSetMainSwitches
+                0x00000000000036f0       0x4c build/default/production/_ext/911870553/generator.o
+                0x00000000000036f0                GeneratorSetMainSwitches
 
 .text.MasManualCalibration%104
-                0x000000000000372c       0x4c
+                0x000000000000373c       0x4c
  .text.MasManualCalibration
-                0x000000000000372c       0x4c build/default/production/_ext/159060292/mas.o
-                0x000000000000372c                MasManualCalibration
+                0x000000000000373c       0x4c build/default/production/_ext/159060292/mas.o
+                0x000000000000373c                MasManualCalibration
 
 .text.__aeabi_d2f%105
-                0x0000000000003778       0x4c
+                0x0000000000003788       0x4c
  .text.__aeabi_d2f
-                0x0000000000003778       0x4c d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_d2f.o)
-                0x0000000000003778                __aeabi_d2f
+                0x0000000000003788       0x4c d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_d2f.o)
+                0x0000000000003788                __aeabi_d2f
 
 .text.EIC_Initialize%106
-                0x00000000000037c4       0x48
+                0x00000000000037d4       0x48
  .text.EIC_Initialize
-                0x00000000000037c4       0x48 build/default/production/_ext/60167341/plib_eic.o
-                0x00000000000037c4                EIC_Initialize
+                0x00000000000037d4       0x48 build/default/production/_ext/60167341/plib_eic.o
+                0x00000000000037d4                EIC_Initialize
 
 .text.TC4_TimerInitialize%107
-                0x000000000000380c       0x48
+                0x000000000000381c       0x48
  .text.TC4_TimerInitialize
-                0x000000000000380c       0x48 build/default/production/_ext/829342655/plib_tc4.o
-                0x000000000000380c                TC4_TimerInitialize
+                0x000000000000381c       0x48 build/default/production/_ext/829342655/plib_tc4.o
+                0x000000000000381c                TC4_TimerInitialize
 
 .text.GetEW%108
-                0x0000000000003854       0x48
- .text.GetEW    0x0000000000003854       0x48 build/default/production/_ext/2044394303/exposure.o
-                0x0000000000003854                GetEW
+                0x0000000000003864       0x48
+ .text.GetEW    0x0000000000003864       0x48 build/default/production/_ext/2044394303/exposure.o
+                0x0000000000003864                GetEW
 
 .text.SetSpeedMode%109
-                0x000000000000389c       0x48
+                0x00000000000038ac       0x48
  .text.SetSpeedMode
-                0x000000000000389c       0x48 build/default/production/_ext/2116868501/starter.o
+                0x00000000000038ac       0x48 build/default/production/_ext/2116868501/starter.o
 
 .text.rtcEventHandler%110
-                0x00000000000038e4       0x48
+                0x00000000000038f4       0x48
  .text.rtcEventHandler
-                0x00000000000038e4       0x48 build/default/production/_ext/1360937237/main.o
+                0x00000000000038f4       0x48 build/default/production/_ext/1360937237/main.o
 
 .text.RTC_Initialize%111
-                0x000000000000392c       0x44
+                0x000000000000393c       0x44
  .text.RTC_Initialize
-                0x000000000000392c       0x44 build/default/production/_ext/60180175/plib_rtc_timer.o
-                0x000000000000392c                RTC_Initialize
+                0x000000000000393c       0x44 build/default/production/_ext/60180175/plib_rtc_timer.o
+                0x000000000000393c                RTC_Initialize
 
 .text.TC0_TimerInitialize%112
-                0x0000000000003970       0x44
+                0x0000000000003980       0x44
  .text.TC0_TimerInitialize
-                0x0000000000003970       0x44 build/default/production/_ext/829342655/plib_tc0.o
-                0x0000000000003970                TC0_TimerInitialize
+                0x0000000000003980       0x44 build/default/production/_ext/829342655/plib_tc0.o
+                0x0000000000003980                TC0_TimerInitialize
 
 .text.TC2_TimerInitialize%113
-                0x00000000000039b4       0x44
+                0x00000000000039c4       0x44
  .text.TC2_TimerInitialize
-                0x00000000000039b4       0x44 build/default/production/_ext/829342655/plib_tc2.o
-                0x00000000000039b4                TC2_TimerInitialize
+                0x00000000000039c4       0x44 build/default/production/_ext/829342655/plib_tc2.o
+                0x00000000000039c4                TC2_TimerInitialize
 
 .text.StarterStop%114
-                0x00000000000039f8       0x44
+                0x0000000000003a08       0x44
  .text.StarterStop
-                0x00000000000039f8       0x44 build/default/production/_ext/2116868501/starter.o
-                0x00000000000039f8                StarterStop
+                0x0000000000003a08       0x44 build/default/production/_ext/2116868501/starter.o
+                0x0000000000003a08                StarterStop
 
-.text%115       0x0000000000003a3c       0x40
- .text          0x0000000000003a3c       0x40 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.text%115       0x0000000000003a4c       0x40
+ .text          0x0000000000003a4c       0x40 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
 .text._CMD_EXPOSURE_START%116
-                0x0000000000003a7c       0x40
+                0x0000000000003a8c       0x40
  .text._CMD_EXPOSURE_START
-                0x0000000000003a7c       0x40 build/default/production/_ext/1042908558/protocol.o
-                0x0000000000003a7c                _CMD_EXPOSURE_START
+                0x0000000000003a8c       0x40 build/default/production/_ext/1042908558/protocol.o
+                0x0000000000003a8c                _CMD_EXPOSURE_START
 
 .text.MET_Can_Protocol_SetDefaultParameter%117
-                0x0000000000003abc       0x40
+                0x0000000000003acc       0x40
  .text.MET_Can_Protocol_SetDefaultParameter
-                0x0000000000003abc       0x40 build/default/production/_ext/1894469536/MET_can_protocol.o
-                0x0000000000003abc                MET_Can_Protocol_SetDefaultParameter
+                0x0000000000003acc       0x40 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x0000000000003acc                MET_Can_Protocol_SetDefaultParameter
 
 .text.SYS_Initialize%118
-                0x0000000000003afc       0x40
+                0x0000000000003b0c       0x40
  .text.SYS_Initialize
-                0x0000000000003afc       0x40 build/default/production/_ext/1171490990/initialization.o
-                0x0000000000003afc                SYS_Initialize
+                0x0000000000003b0c       0x40 build/default/production/_ext/1171490990/initialization.o
+                0x0000000000003b0c                SYS_Initialize
 
 .text.MasInternalCurrentMonitor%119
-                0x0000000000003b3c       0x40
+                0x0000000000003b4c       0x40
  .text.MasInternalCurrentMonitor
-                0x0000000000003b3c       0x40 build/default/production/_ext/159060292/mas.o
+                0x0000000000003b4c       0x40 build/default/production/_ext/159060292/mas.o
 
 .text.FilamentSyncSet%120
-                0x0000000000003b7c       0x3c
+                0x0000000000003b8c       0x3c
  .text.FilamentSyncSet
-                0x0000000000003b7c       0x3c build/default/production/_ext/2044394303/exposure.o
-                0x0000000000003b7c                FilamentSyncSet
+                0x0000000000003b8c       0x3c build/default/production/_ext/2044394303/exposure.o
+                0x0000000000003b8c                FilamentSyncSet
 
 .text.TCC0_HVENA_FEEDBACK_5ms_Callback%121
-                0x0000000000003bb8       0x3c
+                0x0000000000003bc8       0x3c
  .text.TCC0_HVENA_FEEDBACK_5ms_Callback
-                0x0000000000003bb8       0x3c build/default/production/_ext/911870553/generator.o
+                0x0000000000003bc8       0x3c build/default/production/_ext/911870553/generator.o
 
 .text.ComputeCalibrationResult%122
-                0x0000000000003bf4       0x3c
+                0x0000000000003c04       0x3c
  .text.ComputeCalibrationResult
-                0x0000000000003bf4       0x3c build/default/production/_ext/159060292/mas.o
-                0x0000000000003bf4                ComputeCalibrationResult
+                0x0000000000003c04       0x3c build/default/production/_ext/159060292/mas.o
+                0x0000000000003c04                ComputeCalibrationResult
 
 .text.SetRunMode%123
-                0x0000000000003c30       0x3c
+                0x0000000000003c40       0x3c
  .text.SetRunMode
-                0x0000000000003c30       0x3c build/default/production/_ext/2116868501/starter.o
+                0x0000000000003c40       0x3c build/default/production/_ext/2116868501/starter.o
 
 .text.SetFreeMode%124
-                0x0000000000003c6c       0x3c
+                0x0000000000003c7c       0x3c
  .text.SetFreeMode
-                0x0000000000003c6c       0x3c build/default/production/_ext/2116868501/starter.o
+                0x0000000000003c7c       0x3c build/default/production/_ext/2116868501/starter.o
 
 .text.CAN0_ErrorGet%125
-                0x0000000000003ca8       0x3a
+                0x0000000000003cb8       0x3a
  .text.CAN0_ErrorGet
-                0x0000000000003ca8       0x3a build/default/production/_ext/60165182/plib_can0.o
-                0x0000000000003ca8                CAN0_ErrorGet
+                0x0000000000003cb8       0x3a build/default/production/_ext/60165182/plib_can0.o
+                0x0000000000003cb8                CAN0_ErrorGet
 
 .text.MET_Can_Protocol_Reception_Trigger%126
-                0x0000000000003ce4       0x38
+                0x0000000000003cf4       0x38
  .text.MET_Can_Protocol_Reception_Trigger
-                0x0000000000003ce4       0x38 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x0000000000003cf4       0x38 build/default/production/_ext/1894469536/MET_can_protocol.o
 
 .text.MET_Can_Protocol_Reception_Callback%127
-                0x0000000000003d1c       0x38
+                0x0000000000003d2c       0x38
  .text.MET_Can_Protocol_Reception_Callback
-                0x0000000000003d1c       0x38 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x0000000000003d2c       0x38 build/default/production/_ext/1894469536/MET_can_protocol.o
 
 .text.SetDetPrep%128
-                0x0000000000003d54       0x34
+                0x0000000000003d64       0x34
  .text.SetDetPrep
-                0x0000000000003d54       0x34 build/default/production/_ext/2044394303/exposure.o
-                0x0000000000003d54                SetDetPrep
+                0x0000000000003d64       0x34 build/default/production/_ext/2044394303/exposure.o
+                0x0000000000003d64                SetDetPrep
 
 .text.GetFaultInput%129
-                0x0000000000003d88       0x34
+                0x0000000000003d98       0x34
  .text.GetFaultInput
-                0x0000000000003d88       0x34 build/default/production/_ext/2116868501/starter.o
+                0x0000000000003d98       0x34 build/default/production/_ext/2116868501/starter.o
 
 .text.GetSpeedOkInput%130
-                0x0000000000003dbc       0x34
+                0x0000000000003dcc       0x34
  .text.GetSpeedOkInput
-                0x0000000000003dbc       0x34 build/default/production/_ext/2116868501/starter.o
+                0x0000000000003dcc       0x34 build/default/production/_ext/2116868501/starter.o
 
 .text.__pic32c_data_initialization%131
-                0x0000000000003df0       0x34
+                0x0000000000003e00       0x34
  .text.__pic32c_data_initialization
-                0x0000000000003df0       0x34 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
-                0x0000000000003df0                __pic32c_data_initialization
+                0x0000000000003e00       0x34 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+                0x0000000000003e00                __pic32c_data_initialization
 
 .text.__aeabi_f2d%132
-                0x0000000000003e24       0x34
+                0x0000000000003e34       0x34
  .text.__aeabi_f2d
-                0x0000000000003e24       0x34 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_f2d.o)
-                0x0000000000003e24                __aeabi_f2d
+                0x0000000000003e34       0x34 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_f2d.o)
+                0x0000000000003e34                __aeabi_f2d
 
 .text.decodeDataRegister%133
-                0x0000000000003e58       0x30
+                0x0000000000003e68       0x30
  .text.decodeDataRegister
-                0x0000000000003e58       0x30 build/default/production/_ext/1042908558/protocol.o
-                0x0000000000003e58                decodeDataRegister
+                0x0000000000003e68       0x30 build/default/production/_ext/1042908558/protocol.o
+                0x0000000000003e68                decodeDataRegister
 
 .text.decodeParamRegister%134
-                0x0000000000003e88       0x30
+                0x0000000000003e98       0x30
  .text.decodeParamRegister
-                0x0000000000003e88       0x30 build/default/production/_ext/1042908558/protocol.o
-                0x0000000000003e88                decodeParamRegister
+                0x0000000000003e98       0x30 build/default/production/_ext/1042908558/protocol.o
+                0x0000000000003e98                decodeParamRegister
 
 .text.EVSYS_Initialize%135
-                0x0000000000003eb8       0x30
+                0x0000000000003ec8       0x30
  .text.EVSYS_Initialize
-                0x0000000000003eb8       0x30 build/default/production/_ext/1986646378/plib_evsys.o
-                0x0000000000003eb8                EVSYS_Initialize
+                0x0000000000003ec8       0x30 build/default/production/_ext/1986646378/plib_evsys.o
+                0x0000000000003ec8                EVSYS_Initialize
 
 .text.SetGridStart%136
-                0x0000000000003ee8       0x30
+                0x0000000000003ef8       0x30
  .text.SetGridStart
-                0x0000000000003ee8       0x30 build/default/production/_ext/2044394303/exposure.o
-                0x0000000000003ee8                SetGridStart
+                0x0000000000003ef8       0x30 build/default/production/_ext/2044394303/exposure.o
+                0x0000000000003ef8                SetGridStart
 
 .text.GeneratorSetHVEna%137
-                0x0000000000003f18       0x30
+                0x0000000000003f28       0x30
  .text.GeneratorSetHVEna
-                0x0000000000003f18       0x30 build/default/production/_ext/911870553/generator.o
-                0x0000000000003f18                GeneratorSetHVEna
+                0x0000000000003f28       0x30 build/default/production/_ext/911870553/generator.o
+                0x0000000000003f28                GeneratorSetHVEna
 
 .text.StarterResetFault%138
-                0x0000000000003f48       0x30
+                0x0000000000003f58       0x30
  .text.StarterResetFault
-                0x0000000000003f48       0x30 build/default/production/_ext/2116868501/starter.o
-                0x0000000000003f48                StarterResetFault
+                0x0000000000003f58       0x30 build/default/production/_ext/2116868501/starter.o
+                0x0000000000003f58                StarterResetFault
 
 .text.encodeStatusRegister%139
-                0x0000000000003f78       0x2e
+                0x0000000000003f88       0x2e
  .text.encodeStatusRegister
-                0x0000000000003f78       0x2e build/default/production/_ext/1042908558/protocol.o
-                0x0000000000003f78                encodeStatusRegister
+                0x0000000000003f88       0x2e build/default/production/_ext/1042908558/protocol.o
+                0x0000000000003f88                encodeStatusRegister
 
 .text.encodeParamRegister%140
-                0x0000000000003fa6       0x2e
+                0x0000000000003fb6       0x2e
  .text.encodeParamRegister
-                0x0000000000003fa6       0x2e build/default/production/_ext/1042908558/protocol.o
-                0x0000000000003fa6                encodeParamRegister
+                0x0000000000003fb6       0x2e build/default/production/_ext/1042908558/protocol.o
+                0x0000000000003fb6                encodeParamRegister
 
 .text.SERCOM4_SPI_Initialize%141
-                0x0000000000003fd4       0x2c
+                0x0000000000003fe4       0x2c
  .text.SERCOM4_SPI_Initialize
-                0x0000000000003fd4       0x2c build/default/production/_ext/17022449/plib_sercom4_spi_master.o
-                0x0000000000003fd4                SERCOM4_SPI_Initialize
+                0x0000000000003fe4       0x2c build/default/production/_ext/17022449/plib_sercom4_spi_master.o
+                0x0000000000003fe4                SERCOM4_SPI_Initialize
 
 .text.TC0_TimerInterruptHandler%142
-                0x0000000000004000       0x2c
+                0x0000000000004010       0x2c
  .text.TC0_TimerInterruptHandler
-                0x0000000000004000       0x2c build/default/production/_ext/829342655/plib_tc0.o
-                0x0000000000004000                TC0_TimerInterruptHandler
+                0x0000000000004010       0x2c build/default/production/_ext/829342655/plib_tc0.o
+                0x0000000000004010                TC0_TimerInterruptHandler
 
 .text.TC2_TimerInterruptHandler%143
-                0x000000000000402c       0x2c
+                0x000000000000403c       0x2c
  .text.TC2_TimerInterruptHandler
-                0x000000000000402c       0x2c build/default/production/_ext/829342655/plib_tc2.o
-                0x000000000000402c                TC2_TimerInterruptHandler
+                0x000000000000403c       0x2c build/default/production/_ext/829342655/plib_tc2.o
+                0x000000000000403c                TC2_TimerInterruptHandler
 
 .text.TC4_TimerStart%144
-                0x0000000000004058       0x2c
+                0x0000000000004068       0x2c
  .text.TC4_TimerStart
-                0x0000000000004058       0x2c build/default/production/_ext/829342655/plib_tc4.o
-                0x0000000000004058                TC4_TimerStart
+                0x0000000000004068       0x2c build/default/production/_ext/829342655/plib_tc4.o
+                0x0000000000004068                TC4_TimerStart
 
 .text.TC4_TimerInterruptHandler%145
-                0x0000000000004084       0x2c
+                0x0000000000004094       0x2c
  .text.TC4_TimerInterruptHandler
-                0x0000000000004084       0x2c build/default/production/_ext/829342655/plib_tc4.o
-                0x0000000000004084                TC4_TimerInterruptHandler
+                0x0000000000004094       0x2c build/default/production/_ext/829342655/plib_tc4.o
+                0x0000000000004094                TC4_TimerInterruptHandler
 
 .text.ExposureInvalidate%146
-                0x00000000000040b0       0x2c
+                0x00000000000040c0       0x2c
  .text.ExposureInvalidate
-                0x00000000000040b0       0x2c build/default/production/_ext/2044394303/exposure.o
+                0x00000000000040c0       0x2c build/default/production/_ext/2044394303/exposure.o
 
 .text.ApplicationProtocolInit%147
-                0x00000000000040dc       0x28
+                0x00000000000040ec       0x28
  .text.ApplicationProtocolInit
-                0x00000000000040dc       0x28 build/default/production/_ext/1042908558/protocol.o
-                0x00000000000040dc                ApplicationProtocolInit
+                0x00000000000040ec       0x28 build/default/production/_ext/1042908558/protocol.o
+                0x00000000000040ec                ApplicationProtocolInit
 
 .text._CMD_MAS_START_INTEGRATOR%148
-                0x0000000000004104       0x28
+                0x0000000000004114       0x28
  .text._CMD_MAS_START_INTEGRATOR
-                0x0000000000004104       0x28 build/default/production/_ext/1042908558/protocol.o
-                0x0000000000004104                _CMD_MAS_START_INTEGRATOR
+                0x0000000000004114       0x28 build/default/production/_ext/1042908558/protocol.o
+                0x0000000000004114                _CMD_MAS_START_INTEGRATOR
 
 .text.MET_Can_Protocol_GetData%149
-                0x000000000000412c       0x28
+                0x000000000000413c       0x28
  .text.MET_Can_Protocol_GetData
-                0x000000000000412c       0x28 build/default/production/_ext/1894469536/MET_can_protocol.o
-                0x000000000000412c                MET_Can_Protocol_GetData
+                0x000000000000413c       0x28 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x000000000000413c                MET_Can_Protocol_GetData
 
 .text.MET_Can_Protocol_GetParameter%150
-                0x0000000000004154       0x28
+                0x0000000000004164       0x28
  .text.MET_Can_Protocol_GetParameter
-                0x0000000000004154       0x28 build/default/production/_ext/1894469536/MET_can_protocol.o
-                0x0000000000004154                MET_Can_Protocol_GetParameter
+                0x0000000000004164       0x28 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x0000000000004164                MET_Can_Protocol_GetParameter
 
 .text.RTC_InterruptHandler%151
-                0x000000000000417c       0x28
+                0x000000000000418c       0x28
  .text.RTC_InterruptHandler
-                0x000000000000417c       0x28 build/default/production/_ext/60180175/plib_rtc_timer.o
-                0x000000000000417c                RTC_InterruptHandler
+                0x000000000000418c       0x28 build/default/production/_ext/60180175/plib_rtc_timer.o
+                0x000000000000418c                RTC_InterruptHandler
 
 .text.TC0_Timer32bitCounterGet%152
-                0x00000000000041a4       0x28
+                0x00000000000041b4       0x28
  .text.TC0_Timer32bitCounterGet
-                0x00000000000041a4       0x28 build/default/production/_ext/829342655/plib_tc0.o
-                0x00000000000041a4                TC0_Timer32bitCounterGet
+                0x00000000000041b4       0x28 build/default/production/_ext/829342655/plib_tc0.o
+                0x00000000000041b4                TC0_Timer32bitCounterGet
 
 .text.TC2_Timer32bitCounterGet%153
-                0x00000000000041cc       0x28
+                0x00000000000041dc       0x28
  .text.TC2_Timer32bitCounterGet
-                0x00000000000041cc       0x28 build/default/production/_ext/829342655/plib_tc2.o
-                0x00000000000041cc                TC2_Timer32bitCounterGet
+                0x00000000000041dc       0x28 build/default/production/_ext/829342655/plib_tc2.o
+                0x00000000000041dc                TC2_Timer32bitCounterGet
 
 .text.FilamentSyncGet%154
-                0x00000000000041f4       0x28
+                0x0000000000004204       0x28
  .text.FilamentSyncGet
-                0x00000000000041f4       0x28 build/default/production/_ext/2044394303/exposure.o
-                0x00000000000041f4                FilamentSyncGet
+                0x0000000000004204       0x28 build/default/production/_ext/2044394303/exposure.o
+                0x0000000000004204                FilamentSyncGet
 
 .text.MasParameterInit%155
-                0x000000000000421c       0x28
+                0x000000000000422c       0x28
  .text.MasParameterInit
-                0x000000000000421c       0x28 build/default/production/_ext/159060292/mas.o
-                0x000000000000421c                MasParameterInit
+                0x000000000000422c       0x28 build/default/production/_ext/159060292/mas.o
+                0x000000000000422c                MasParameterInit
 
 .text.StarterParameterInit%156
-                0x0000000000004244       0x28
+                0x0000000000004254       0x28
  .text.StarterParameterInit
-                0x0000000000004244       0x28 build/default/production/_ext/2116868501/starter.o
-                0x0000000000004244                StarterParameterInit
+                0x0000000000004254       0x28 build/default/production/_ext/2116868501/starter.o
+                0x0000000000004254                StarterParameterInit
 
 .text.MET_Can_Protocol_SetParameter%157
-                0x000000000000426c       0x24
+                0x000000000000427c       0x24
  .text.MET_Can_Protocol_SetParameter
-                0x000000000000426c       0x24 build/default/production/_ext/1894469536/MET_can_protocol.o
-                0x000000000000426c                MET_Can_Protocol_SetParameter
+                0x000000000000427c       0x24 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x000000000000427c                MET_Can_Protocol_SetParameter
 
-.text.SetDetHvon%158
-                0x0000000000004290       0x24
- .text.SetDetHvon
-                0x0000000000004290       0x24 build/default/production/_ext/2044394303/exposure.o
-                0x0000000000004290                SetDetHvon
-
-.text.TCC0_InterruptHandler%159
-                0x00000000000042b4       0x24
+.text.TCC0_InterruptHandler%158
+                0x00000000000042a0       0x24
  .text.TCC0_InterruptHandler
-                0x00000000000042b4       0x24 build/default/production/_ext/60181570/plib_tcc0.o
-                0x00000000000042b4                TCC0_InterruptHandler
+                0x00000000000042a0       0x24 build/default/production/_ext/60181570/plib_tcc0.o
+                0x00000000000042a0                TCC0_InterruptHandler
+
+.text.SetDetHvon%159
+                0x00000000000042c4       0x24
+ .text.SetDetHvon
+                0x00000000000042c4       0x24 build/default/production/_ext/2044394303/exposure.o
+                0x00000000000042c4                SetDetHvon
 
 .text.__aeabi_d2uiz%160
-                0x00000000000042d8       0x24
+                0x00000000000042e8       0x24
  .text.__aeabi_d2uiz
-                0x00000000000042d8       0x24 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_d2uiz.o)
-                0x00000000000042d8                __aeabi_d2uiz
+                0x00000000000042e8       0x24 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_d2uiz.o)
+                0x00000000000042e8                __aeabi_d2uiz
 
 .text.MET_Can_Protocol_SetStatusReg%161
-                0x00000000000042fc       0x20
+                0x000000000000430c       0x20
  .text.MET_Can_Protocol_SetStatusReg
-                0x00000000000042fc       0x20 build/default/production/_ext/1894469536/MET_can_protocol.o
-                0x00000000000042fc                MET_Can_Protocol_SetStatusReg
+                0x000000000000430c       0x20 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x000000000000430c                MET_Can_Protocol_SetStatusReg
 
 .text.GetXrayRequest%162
-                0x000000000000431c       0x20
+                0x000000000000432c       0x20
  .text.GetXrayRequest
-                0x000000000000431c       0x20 build/default/production/_ext/2044394303/exposure.o
-                0x000000000000431c                GetXrayRequest
+                0x000000000000432c       0x20 build/default/production/_ext/2044394303/exposure.o
+                0x000000000000432c                GetXrayRequest
 
 .text.SetGridUse%163
-                0x000000000000433c       0x20
+                0x000000000000434c       0x20
  .text.SetGridUse
-                0x000000000000433c       0x20 build/default/production/_ext/2044394303/exposure.o
-                0x000000000000433c                SetGridUse
+                0x000000000000434c       0x20 build/default/production/_ext/2044394303/exposure.o
+                0x000000000000434c                SetGridUse
 
 .text.masMonitorIntegrationStop%164
-                0x000000000000435c       0x20
+                0x000000000000436c       0x20
  .text.masMonitorIntegrationStop
-                0x000000000000435c       0x20 build/default/production/_ext/159060292/mas.o
+                0x000000000000436c       0x20 build/default/production/_ext/159060292/mas.o
 
 .text.SetStatus%165
-                0x000000000000437c       0x20
+                0x000000000000438c       0x20
  .text.SetStatus
-                0x000000000000437c       0x20 build/default/production/_ext/2116868501/starter.o
+                0x000000000000438c       0x20 build/default/production/_ext/2116868501/starter.o
 
 .text.StarterSetFreeMode%166
-                0x000000000000439c       0x20
+                0x00000000000043ac       0x20
  .text.StarterSetFreeMode
-                0x000000000000439c       0x20 build/default/production/_ext/2116868501/starter.o
-                0x000000000000439c                StarterSetFreeMode
+                0x00000000000043ac       0x20 build/default/production/_ext/2116868501/starter.o
+                0x00000000000043ac                StarterSetFreeMode
 
 .text.SetFaultStatus%167
-                0x00000000000043bc       0x1e
+                0x00000000000043cc       0x1e
  .text.SetFaultStatus
-                0x00000000000043bc       0x1e build/default/production/_ext/2116868501/starter.o
+                0x00000000000043cc       0x1e build/default/production/_ext/2116868501/starter.o
 
 .text.__dinit_copy%168
-                0x00000000000043da       0x1e
+                0x00000000000043ea       0x1e
  .text.__dinit_copy
-                0x00000000000043da       0x1e d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
-                0x00000000000043da                __dinit_copy_needed
-                0x00000000000043da                __dinit_copy
+                0x00000000000043ea       0x1e d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
+                0x00000000000043ea                __dinit_copy_needed
+                0x00000000000043ea                __dinit_copy
 
 .text.CAN0_RxCallbackRegister%169
-                0x00000000000043f8       0x1c
+                0x0000000000004408       0x1c
  .text.CAN0_RxCallbackRegister
-                0x00000000000043f8       0x1c build/default/production/_ext/60165182/plib_can0.o
-                0x00000000000043f8                CAN0_RxCallbackRegister
+                0x0000000000004408       0x1c build/default/production/_ext/60165182/plib_can0.o
+                0x0000000000004408                CAN0_RxCallbackRegister
 
 .text.GetGridEnable%170
-                0x0000000000004414       0x1c
+                0x0000000000004424       0x1c
  .text.GetGridEnable
-                0x0000000000004414       0x1c build/default/production/_ext/2044394303/exposure.o
-                0x0000000000004414                GetGridEnable
+                0x0000000000004424       0x1c build/default/production/_ext/2044394303/exposure.o
+                0x0000000000004424                GetGridEnable
 
 .text.MasIntegratorDefaultCallback_Overflow%171
-                0x0000000000004430       0x1c
+                0x0000000000004440       0x1c
  .text.MasIntegratorDefaultCallback_Overflow
-                0x0000000000004430       0x1c build/default/production/_ext/159060292/mas.o
+                0x0000000000004440       0x1c build/default/production/_ext/159060292/mas.o
 
 .text.StarterGetExecutionTimoutMs%172
-                0x000000000000444c       0x1c
+                0x000000000000445c       0x1c
  .text.StarterGetExecutionTimoutMs
-                0x000000000000444c       0x1c build/default/production/_ext/2116868501/starter.o
-                0x000000000000444c                StarterGetExecutionTimoutMs
+                0x000000000000445c       0x1c build/default/production/_ext/2116868501/starter.o
+                0x000000000000445c                StarterGetExecutionTimoutMs
 
 .text.memcpy%173
-                0x0000000000004468       0x1c
- .text.memcpy   0x0000000000004468       0x1c d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
-                0x0000000000004468                memcpy
+                0x0000000000004478       0x1c
+ .text.memcpy   0x0000000000004478       0x1c d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
+                0x0000000000004478                memcpy
 
 .text._CMD_MAS_AUTO_CALIBRATION%174
-                0x0000000000004484       0x1a
+                0x0000000000004494       0x1a
  .text._CMD_MAS_AUTO_CALIBRATION
-                0x0000000000004484       0x1a build/default/production/_ext/1042908558/protocol.o
-                0x0000000000004484                _CMD_MAS_AUTO_CALIBRATION
+                0x0000000000004494       0x1a build/default/production/_ext/1042908558/protocol.o
+                0x0000000000004494                _CMD_MAS_AUTO_CALIBRATION
 
 .text._CMD_MAS_MANUAL_CALIBRATION%175
-                0x000000000000449e       0x1a
+                0x00000000000044ae       0x1a
  .text._CMD_MAS_MANUAL_CALIBRATION
-                0x000000000000449e       0x1a build/default/production/_ext/1042908558/protocol.o
-                0x000000000000449e                _CMD_MAS_MANUAL_CALIBRATION
+                0x00000000000044ae       0x1a build/default/production/_ext/1042908558/protocol.o
+                0x00000000000044ae                _CMD_MAS_MANUAL_CALIBRATION
 
 .text.ADC0_Enable%176
-                0x00000000000044b8       0x18
+                0x00000000000044c8       0x18
  .text.ADC0_Enable
-                0x00000000000044b8       0x18 build/default/production/_ext/60163342/plib_adc0.o
-                0x00000000000044b8                ADC0_Enable
+                0x00000000000044c8       0x18 build/default/production/_ext/60163342/plib_adc0.o
+                0x00000000000044c8                ADC0_Enable
 
 .text.ADC0_ConversionStart%177
-                0x00000000000044d0       0x18
+                0x00000000000044e0       0x18
  .text.ADC0_ConversionStart
-                0x00000000000044d0       0x18 build/default/production/_ext/60163342/plib_adc0.o
-                0x00000000000044d0                ADC0_ConversionStart
+                0x00000000000044e0       0x18 build/default/production/_ext/60163342/plib_adc0.o
+                0x00000000000044e0                ADC0_ConversionStart
 
 .text.ADC1_Enable%178
-                0x00000000000044e8       0x18
+                0x00000000000044f8       0x18
  .text.ADC1_Enable
-                0x00000000000044e8       0x18 build/default/production/_ext/60163342/plib_adc1.o
-                0x00000000000044e8                ADC1_Enable
+                0x00000000000044f8       0x18 build/default/production/_ext/60163342/plib_adc1.o
+                0x00000000000044f8                ADC1_Enable
 
 .text.ADC1_ConversionStart%179
-                0x0000000000004500       0x18
+                0x0000000000004510       0x18
  .text.ADC1_ConversionStart
-                0x0000000000004500       0x18 build/default/production/_ext/60163342/plib_adc1.o
-                0x0000000000004500                ADC1_ConversionStart
+                0x0000000000004510       0x18 build/default/production/_ext/60163342/plib_adc1.o
+                0x0000000000004510                ADC1_ConversionStart
 
 .text.RTC_Timer32Start%180
-                0x0000000000004518       0x18
+                0x0000000000004528       0x18
  .text.RTC_Timer32Start
-                0x0000000000004518       0x18 build/default/production/_ext/60180175/plib_rtc_timer.o
-                0x0000000000004518                RTC_Timer32Start
+                0x0000000000004528       0x18 build/default/production/_ext/60180175/plib_rtc_timer.o
+                0x0000000000004528                RTC_Timer32Start
 
 .text.TC0_TimerStart%181
-                0x0000000000004530       0x18
+                0x0000000000004540       0x18
  .text.TC0_TimerStart
-                0x0000000000004530       0x18 build/default/production/_ext/829342655/plib_tc0.o
-                0x0000000000004530                TC0_TimerStart
+                0x0000000000004540       0x18 build/default/production/_ext/829342655/plib_tc0.o
+                0x0000000000004540                TC0_TimerStart
 
 .text.TC0_TimerStop%182
-                0x0000000000004548       0x18
+                0x0000000000004558       0x18
  .text.TC0_TimerStop
-                0x0000000000004548       0x18 build/default/production/_ext/829342655/plib_tc0.o
-                0x0000000000004548                TC0_TimerStop
+                0x0000000000004558       0x18 build/default/production/_ext/829342655/plib_tc0.o
+                0x0000000000004558                TC0_TimerStop
 
 .text.TC0_TimerCommandSet%183
-                0x0000000000004560       0x18
+                0x0000000000004570       0x18
  .text.TC0_TimerCommandSet
-                0x0000000000004560       0x18 build/default/production/_ext/829342655/plib_tc0.o
-                0x0000000000004560                TC0_TimerCommandSet
+                0x0000000000004570       0x18 build/default/production/_ext/829342655/plib_tc0.o
+                0x0000000000004570                TC0_TimerCommandSet
 
 .text.TC2_TimerStart%184
-                0x0000000000004578       0x18
+                0x0000000000004588       0x18
  .text.TC2_TimerStart
-                0x0000000000004578       0x18 build/default/production/_ext/829342655/plib_tc2.o
-                0x0000000000004578                TC2_TimerStart
+                0x0000000000004588       0x18 build/default/production/_ext/829342655/plib_tc2.o
+                0x0000000000004588                TC2_TimerStart
 
 .text.TC2_TimerStop%185
-                0x0000000000004590       0x18
+                0x00000000000045a0       0x18
  .text.TC2_TimerStop
-                0x0000000000004590       0x18 build/default/production/_ext/829342655/plib_tc2.o
-                0x0000000000004590                TC2_TimerStop
+                0x00000000000045a0       0x18 build/default/production/_ext/829342655/plib_tc2.o
+                0x00000000000045a0                TC2_TimerStop
 
 .text.TC2_TimerCommandSet%186
-                0x00000000000045a8       0x18
+                0x00000000000045b8       0x18
  .text.TC2_TimerCommandSet
-                0x00000000000045a8       0x18 build/default/production/_ext/829342655/plib_tc2.o
-                0x00000000000045a8                TC2_TimerCommandSet
+                0x00000000000045b8       0x18 build/default/production/_ext/829342655/plib_tc2.o
+                0x00000000000045b8                TC2_TimerCommandSet
 
 .text.TC4_TimerStop%187
-                0x00000000000045c0       0x18
+                0x00000000000045d0       0x18
  .text.TC4_TimerStop
-                0x00000000000045c0       0x18 build/default/production/_ext/829342655/plib_tc4.o
-                0x00000000000045c0                TC4_TimerStop
+                0x00000000000045d0       0x18 build/default/production/_ext/829342655/plib_tc4.o
+                0x00000000000045d0                TC4_TimerStop
 
 .text.TC4_TimerCommandSet%188
-                0x00000000000045d8       0x18
+                0x00000000000045e8       0x18
  .text.TC4_TimerCommandSet
-                0x00000000000045d8       0x18 build/default/production/_ext/829342655/plib_tc4.o
-                0x00000000000045d8                TC4_TimerCommandSet
+                0x00000000000045e8       0x18 build/default/production/_ext/829342655/plib_tc4.o
+                0x00000000000045e8                TC4_TimerCommandSet
 
-.text.WDT_Clear%189
-                0x00000000000045f0       0x18
- .text.WDT_Clear
-                0x00000000000045f0       0x18 build/default/production/_ext/60184501/plib_wdt.o
-                0x00000000000045f0                WDT_Clear
-
-.text.GetHVEnaFeedback%190
-                0x0000000000004608       0x18
- .text.GetHVEnaFeedback
-                0x0000000000004608       0x18 build/default/production/_ext/911870553/generator.o
-                0x0000000000004608                GetHVEnaFeedback
-
-.text.TC2_Overflow%191
-                0x0000000000004620       0x18
- .text.TC2_Overflow
-                0x0000000000004620       0x18 build/default/production/_ext/159060292/mas.o
-
-.text.TCC0_TimerStart%192
-                0x0000000000004638       0x18
+.text.TCC0_TimerStart%189
+                0x0000000000004600       0x18
  .text.TCC0_TimerStart
-                0x0000000000004638       0x18 build/default/production/_ext/60181570/plib_tcc0.o
-                0x0000000000004638                TCC0_TimerStart
+                0x0000000000004600       0x18 build/default/production/_ext/60181570/plib_tcc0.o
+                0x0000000000004600                TCC0_TimerStart
+
+.text.WDT_Clear%190
+                0x0000000000004618       0x18
+ .text.WDT_Clear
+                0x0000000000004618       0x18 build/default/production/_ext/60184501/plib_wdt.o
+                0x0000000000004618                WDT_Clear
+
+.text.GetHVEnaFeedback%191
+                0x0000000000004630       0x18
+ .text.GetHVEnaFeedback
+                0x0000000000004630       0x18 build/default/production/_ext/911870553/generator.o
+                0x0000000000004630                GetHVEnaFeedback
+
+.text.TC2_Overflow%192
+                0x0000000000004648       0x18
+ .text.TC2_Overflow
+                0x0000000000004648       0x18 build/default/production/_ext/159060292/mas.o
 
 .text.MET_Can_Protocol_returnCommandExecuting%193
-                0x0000000000004650       0x14
+                0x0000000000004660       0x14
  .text.MET_Can_Protocol_returnCommandExecuting
-                0x0000000000004650       0x14 build/default/production/_ext/1894469536/MET_can_protocol.o
-                0x0000000000004650                MET_Can_Protocol_returnCommandExecuting
+                0x0000000000004660       0x14 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x0000000000004660                MET_Can_Protocol_returnCommandExecuting
 
 .text.MET_Can_Protocol_returnCommandExecuted%194
-                0x0000000000004664       0x14
+                0x0000000000004674       0x14
  .text.MET_Can_Protocol_returnCommandExecuted
-                0x0000000000004664       0x14 build/default/production/_ext/1894469536/MET_can_protocol.o
-                0x0000000000004664                MET_Can_Protocol_returnCommandExecuted
+                0x0000000000004674       0x14 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x0000000000004674                MET_Can_Protocol_returnCommandExecuted
 
 .text.TC0_Timer32bitPeriodSet%195
-                0x0000000000004678       0x14
+                0x0000000000004688       0x14
  .text.TC0_Timer32bitPeriodSet
-                0x0000000000004678       0x14 build/default/production/_ext/829342655/plib_tc0.o
-                0x0000000000004678                TC0_Timer32bitPeriodSet
+                0x0000000000004688       0x14 build/default/production/_ext/829342655/plib_tc0.o
+                0x0000000000004688                TC0_Timer32bitPeriodSet
 
 .text.TC2_Timer32bitCounterSet%196
-                0x000000000000468c       0x14
+                0x000000000000469c       0x14
  .text.TC2_Timer32bitCounterSet
-                0x000000000000468c       0x14 build/default/production/_ext/829342655/plib_tc2.o
-                0x000000000000468c                TC2_Timer32bitCounterSet
+                0x000000000000469c       0x14 build/default/production/_ext/829342655/plib_tc2.o
+                0x000000000000469c                TC2_Timer32bitCounterSet
 
 .text.TC2_Timer32bitPeriodSet%197
-                0x00000000000046a0       0x14
+                0x00000000000046b0       0x14
  .text.TC2_Timer32bitPeriodSet
-                0x00000000000046a0       0x14 build/default/production/_ext/829342655/plib_tc2.o
-                0x00000000000046a0                TC2_Timer32bitPeriodSet
+                0x00000000000046b0       0x14 build/default/production/_ext/829342655/plib_tc2.o
+                0x00000000000046b0                TC2_Timer32bitPeriodSet
 
 .text.TC4_Timer16bitPeriodSet%198
-                0x00000000000046b4       0x14
+                0x00000000000046c4       0x14
  .text.TC4_Timer16bitPeriodSet
-                0x00000000000046b4       0x14 build/default/production/_ext/829342655/plib_tc4.o
-                0x00000000000046b4                TC4_Timer16bitPeriodSet
+                0x00000000000046c4       0x14 build/default/production/_ext/829342655/plib_tc4.o
+                0x00000000000046c4                TC4_Timer16bitPeriodSet
 
 .text.StarterIsFault%199
-                0x00000000000046c8       0x14
+                0x00000000000046d8       0x14
  .text.StarterIsFault
-                0x00000000000046c8       0x14 build/default/production/_ext/2116868501/starter.o
-                0x00000000000046c8                StarterIsFault
+                0x00000000000046d8       0x14 build/default/production/_ext/2116868501/starter.o
+                0x00000000000046d8                StarterIsFault
 
-.rodata%200     0x00000000000046dc       0x14
- .rodata        0x00000000000046dc       0x14 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+.rodata%200     0x00000000000046ec       0x14
+ .rodata        0x00000000000046ec       0x14 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
 
 .text.memset%201
-                0x00000000000046f0       0x14
- .text.memset   0x00000000000046f0       0x14 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
-                0x00000000000046f0                memset
+                0x0000000000004700       0x14
+ .text.memset   0x0000000000004700       0x14 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
+                0x0000000000004700                memset
 
 .text.__dinit_clear%202
-                0x0000000000004704       0x12
+                0x0000000000004714       0x12
  .text.__dinit_clear
-                0x0000000000004704       0x12 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
-                0x0000000000004704                __dinit_clear
-                0x0000000000004704                __dinit_clear_needed
+                0x0000000000004714       0x12 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
+                0x0000000000004714                __dinit_clear
+                0x0000000000004714                __dinit_clear_needed
 
 .text.MET_Can_Protocol_returnCommandError%203
-                0x0000000000004718       0x10
+                0x0000000000004728       0x10
  .text.MET_Can_Protocol_returnCommandError
-                0x0000000000004718       0x10 build/default/production/_ext/1894469536/MET_can_protocol.o
-                0x0000000000004718                MET_Can_Protocol_returnCommandError
+                0x0000000000004728       0x10 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x0000000000004728                MET_Can_Protocol_returnCommandError
 
 .text.MET_Can_Protocol_returnCommandAborted%204
-                0x0000000000004728       0x10
+                0x0000000000004738       0x10
  .text.MET_Can_Protocol_returnCommandAborted
-                0x0000000000004728       0x10 build/default/production/_ext/1894469536/MET_can_protocol.o
-                0x0000000000004728                MET_Can_Protocol_returnCommandAborted
+                0x0000000000004738       0x10 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x0000000000004738                MET_Can_Protocol_returnCommandAborted
 
 .text.CAN0_TxCallbackRegister%205
-                0x0000000000004738       0x10
+                0x0000000000004748       0x10
  .text.CAN0_TxCallbackRegister
-                0x0000000000004738       0x10 build/default/production/_ext/60165182/plib_can0.o
-                0x0000000000004738                CAN0_TxCallbackRegister
+                0x0000000000004748       0x10 build/default/production/_ext/60165182/plib_can0.o
+                0x0000000000004748                CAN0_TxCallbackRegister
 
-.rodata%206     0x0000000000004748       0x10
- .rodata        0x0000000000004748       0x10 build/default/production/_ext/60165182/plib_can0.o
+.rodata%206     0x0000000000004758       0x10
+ .rodata        0x0000000000004758       0x10 build/default/production/_ext/60165182/plib_can0.o
 
 .text.NVMCTRL_Initialize%207
-                0x0000000000004758       0x10
+                0x0000000000004768       0x10
  .text.NVMCTRL_Initialize
-                0x0000000000004758       0x10 build/default/production/_ext/1593096446/plib_nvmctrl.o
-                0x0000000000004758                NVMCTRL_Initialize
+                0x0000000000004768       0x10 build/default/production/_ext/1593096446/plib_nvmctrl.o
+                0x0000000000004768                NVMCTRL_Initialize
 
 .text.NVMCTRL_SmartEEPROM_IsBusy%208
-                0x0000000000004768       0x10
+                0x0000000000004778       0x10
  .text.NVMCTRL_SmartEEPROM_IsBusy
-                0x0000000000004768       0x10 build/default/production/_ext/1593096446/plib_nvmctrl.o
-                0x0000000000004768                NVMCTRL_SmartEEPROM_IsBusy
+                0x0000000000004778       0x10 build/default/production/_ext/1593096446/plib_nvmctrl.o
+                0x0000000000004778                NVMCTRL_SmartEEPROM_IsBusy
 
 .text.StarterIsBusy%209
-                0x0000000000004778       0x10
+                0x0000000000004788       0x10
  .text.StarterIsBusy
-                0x0000000000004778       0x10 build/default/production/_ext/2116868501/starter.o
-                0x0000000000004778                StarterIsBusy
+                0x0000000000004788       0x10 build/default/production/_ext/2116868501/starter.o
+                0x0000000000004788                StarterIsBusy
 
 .text.ADC1_ConversionResultGet%210
-                0x0000000000004788        0xc
+                0x0000000000004798        0xc
  .text.ADC1_ConversionResultGet
-                0x0000000000004788        0xc build/default/production/_ext/60163342/plib_adc1.o
-                0x0000000000004788                ADC1_ConversionResultGet
+                0x0000000000004798        0xc build/default/production/_ext/60163342/plib_adc1.o
+                0x0000000000004798                ADC1_ConversionResultGet
 
 .text.RTC_Timer32CallbackRegister%211
-                0x0000000000004794        0xc
+                0x00000000000047a4        0xc
  .text.RTC_Timer32CallbackRegister
-                0x0000000000004794        0xc build/default/production/_ext/60180175/plib_rtc_timer.o
-                0x0000000000004794                RTC_Timer32CallbackRegister
+                0x00000000000047a4        0xc build/default/production/_ext/60180175/plib_rtc_timer.o
+                0x00000000000047a4                RTC_Timer32CallbackRegister
 
 .text.SERCOM4_SPI_Write%212
-                0x00000000000047a0        0xc
+                0x00000000000047b0        0xc
  .text.SERCOM4_SPI_Write
-                0x00000000000047a0        0xc build/default/production/_ext/17022449/plib_sercom4_spi_master.o
-                0x00000000000047a0                SERCOM4_SPI_Write
+                0x00000000000047b0        0xc build/default/production/_ext/17022449/plib_sercom4_spi_master.o
+                0x00000000000047b0                SERCOM4_SPI_Write
 
 .text.TC0_TimerCallbackRegister%213
-                0x00000000000047ac        0xc
+                0x00000000000047bc        0xc
  .text.TC0_TimerCallbackRegister
-                0x00000000000047ac        0xc build/default/production/_ext/829342655/plib_tc0.o
-                0x00000000000047ac                TC0_TimerCallbackRegister
+                0x00000000000047bc        0xc build/default/production/_ext/829342655/plib_tc0.o
+                0x00000000000047bc                TC0_TimerCallbackRegister
 
 .text.TC2_TimerCallbackRegister%214
-                0x00000000000047b8        0xc
+                0x00000000000047c8        0xc
  .text.TC2_TimerCallbackRegister
-                0x00000000000047b8        0xc build/default/production/_ext/829342655/plib_tc2.o
-                0x00000000000047b8                TC2_TimerCallbackRegister
+                0x00000000000047c8        0xc build/default/production/_ext/829342655/plib_tc2.o
+                0x00000000000047c8                TC2_TimerCallbackRegister
 
 .text.TC4_TimerCallbackRegister%215
-                0x00000000000047c4        0xc
+                0x00000000000047d4        0xc
  .text.TC4_TimerCallbackRegister
-                0x00000000000047c4        0xc build/default/production/_ext/829342655/plib_tc4.o
-                0x00000000000047c4                TC4_TimerCallbackRegister
+                0x00000000000047d4        0xc build/default/production/_ext/829342655/plib_tc4.o
+                0x00000000000047d4                TC4_TimerCallbackRegister
 
-.text.StarterGetSpeedOk%216
-                0x00000000000047d0        0xc
- .text.StarterGetSpeedOk
-                0x00000000000047d0        0xc build/default/production/_ext/2116868501/starter.o
-                0x00000000000047d0                StarterGetSpeedOk
-
-.text.TCC0_TimerCallbackRegister%217
-                0x00000000000047dc        0xc
+.text.TCC0_TimerCallbackRegister%216
+                0x00000000000047e0        0xc
  .text.TCC0_TimerCallbackRegister
-                0x00000000000047dc        0xc build/default/production/_ext/60181570/plib_tcc0.o
-                0x00000000000047dc                TCC0_TimerCallbackRegister
+                0x00000000000047e0        0xc build/default/production/_ext/60181570/plib_tcc0.o
+                0x00000000000047e0                TCC0_TimerCallbackRegister
+
+.text.StarterGetSpeedOk%217
+                0x00000000000047ec        0xc
+ .text.StarterGetSpeedOk
+                0x00000000000047ec        0xc build/default/production/_ext/2116868501/starter.o
+                0x00000000000047ec                StarterGetSpeedOk
 
 .text.ApplicationProtocolLoop%218
-                0x00000000000047e8        0x8
+                0x00000000000047f8        0x8
  .text.ApplicationProtocolLoop
-                0x00000000000047e8        0x8 build/default/production/_ext/1042908558/protocol.o
-                0x00000000000047e8                ApplicationProtocolLoop
+                0x00000000000047f8        0x8 build/default/production/_ext/1042908558/protocol.o
+                0x00000000000047f8                ApplicationProtocolLoop
 
 .rodata.can0StdFilter%219
-                0x00000000000047f0        0x8
+                0x0000000000004800        0x8
  .rodata.can0StdFilter
-                0x00000000000047f0        0x8 build/default/production/_ext/60165182/plib_can0.o
+                0x0000000000004800        0x8 build/default/production/_ext/60165182/plib_can0.o
 
 .text.Step2DSequenceCompleted%220
-                0x00000000000047f8        0x8
+                0x0000000000004808        0x8
  .text.Step2DSequenceCompleted
-                0x00000000000047f8        0x8 build/default/production/_ext/2044394303/exp2d.o
+                0x0000000000004808        0x8 build/default/production/_ext/2044394303/exp2d.o
 
 .text.__aeabi_dsub%221
-                0x0000000000004800        0x8
+                0x0000000000004810        0x8
  .text.__aeabi_dsub
-                0x0000000000004800        0x8 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dsub.o)
-                0x0000000000004800                __aeabi_dsub
+                0x0000000000004810        0x8 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dsub.o)
+                0x0000000000004810                __aeabi_dsub
 
 .text.__dummy_decompress%222
-                0x0000000000001ce4        0x4
+                0x0000000000001ddc        0x4
  .text.__dummy_decompress
-                0x0000000000001ce4        0x4 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
-                0x0000000000001ce4                __dinit_decompress
-                0x0000000000001ce4                __dinit_copy_val_data
-                0x0000000000001ce4                __dinit_copy_emb
+                0x0000000000001ddc        0x4 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+                0x0000000000001ddc                __dinit_decompress
+                0x0000000000001ddc                __dinit_copy_val_data
+                0x0000000000001ddc                __dinit_copy_emb
 
 .text.Dummy_Handler%223
                 0x0000000000001096        0x2
@@ -2869,71 +2869,71 @@ LOAD stack
                 0x0000000000001096                ICM_Handler
 
 .text.NonMaskableInt_Handler%224
-                0x000000000000279a        0x2
+                0x00000000000027aa        0x2
  .text.NonMaskableInt_Handler
-                0x000000000000279a        0x2 build/default/production/_ext/1171490990/exceptions.o
-                0x000000000000279a                NonMaskableInt_Handler
+                0x00000000000027aa        0x2 build/default/production/_ext/1171490990/exceptions.o
+                0x00000000000027aa                NonMaskableInt_Handler
 
 .text.HardFault_Handler%225
-                0x0000000000003ce2        0x2
+                0x0000000000003cf2        0x2
  .text.HardFault_Handler
-                0x0000000000003ce2        0x2 build/default/production/_ext/1171490990/exceptions.o
-                0x0000000000003ce2                HardFault_Handler
+                0x0000000000003cf2        0x2 build/default/production/_ext/1171490990/exceptions.o
+                0x0000000000003cf2                HardFault_Handler
 
 .text.DebugMonitor_Handler%226
-                0x0000000000004716        0x2
+                0x0000000000004726        0x2
  .text.DebugMonitor_Handler
-                0x0000000000004716        0x2 build/default/production/_ext/1171490990/exceptions.o
-                0x0000000000004716                DebugMonitor_Handler
+                0x0000000000004726        0x2 build/default/production/_ext/1171490990/exceptions.o
+                0x0000000000004726                DebugMonitor_Handler
 
 .text.MemoryManagement_Handler%227
-                0x00000000000021ec        0x2
+                0x0000000000001ed4        0x2
  .text.MemoryManagement_Handler
-                0x00000000000021ec        0x2 build/default/production/_ext/1171490990/exceptions.o
-                0x00000000000021ec                MemoryManagement_Handler
+                0x0000000000001ed4        0x2 build/default/production/_ext/1171490990/exceptions.o
+                0x0000000000001ed4                MemoryManagement_Handler
 
 .text.BusFault_Handler%228
-                0x00000000000021ee        0x2
+                0x0000000000001ed6        0x2
  .text.BusFault_Handler
-                0x00000000000021ee        0x2 build/default/production/_ext/1171490990/exceptions.o
-                0x00000000000021ee                BusFault_Handler
+                0x0000000000001ed6        0x2 build/default/production/_ext/1171490990/exceptions.o
+                0x0000000000001ed6                BusFault_Handler
 
 .text.UsageFault_Handler%229
-                0x00000000000024d4        0x2
+                0x00000000000021fc        0x2
  .text.UsageFault_Handler
-                0x00000000000024d4        0x2 build/default/production/_ext/1171490990/exceptions.o
-                0x00000000000024d4                UsageFault_Handler
+                0x00000000000021fc        0x2 build/default/production/_ext/1171490990/exceptions.o
+                0x00000000000021fc                UsageFault_Handler
 
 .text.Dummy_App_Func%230
-                0x00000000000024d6        0x2
+                0x00000000000021fe        0x2
  .text.Dummy_App_Func
-                0x00000000000024d6        0x2 build/default/production/_ext/1171490990/startup_xc32.o
-                0x00000000000024d6                _on_reset
-                0x00000000000024d6                _on_bootstrap
-                0x00000000000024d6                __xc32_on_reset
-                0x00000000000024d6                Dummy_App_Func
-                0x00000000000024d6                __xc32_on_bootstrap
+                0x00000000000021fe        0x2 build/default/production/_ext/1171490990/startup_xc32.o
+                0x00000000000021fe                _on_reset
+                0x00000000000021fe                _on_bootstrap
+                0x00000000000021fe                __xc32_on_reset
+                0x00000000000021fe                Dummy_App_Func
+                0x00000000000021fe                __xc32_on_bootstrap
 
 .text.Exposure3DManualSequenceInitialization%231
-                0x000000000000258c        0x2
+                0x00000000000024e4        0x2
  .text.Exposure3DManualSequenceInitialization
-                0x000000000000258c        0x2 build/default/production/_ext/2044394303/exp3d.o
-                0x000000000000258c                Exposure3DManualSequenceInitialization
+                0x00000000000024e4        0x2 build/default/production/_ext/2044394303/exp3d.o
+                0x00000000000024e4                Exposure3DManualSequenceInitialization
 
 .text.Exposure2DAecSequenceInitialization%232
-                0x000000000000258e        0x2
+                0x00000000000024e6        0x2
  .text.Exposure2DAecSequenceInitialization
-                0x000000000000258e        0x2 build/default/production/_ext/2044394303/exp2d_aec.o
-                0x000000000000258e                Exposure2DAecSequenceInitialization
+                0x00000000000024e6        0x2 build/default/production/_ext/2044394303/exp2d_aec.o
+                0x00000000000024e6                Exposure2DAecSequenceInitialization
 
 .text.Exposure3DAecSequenceInitialization%233
-                0x00000000000028dc        0x2
+                0x000000000000259c        0x2
  .text.Exposure3DAecSequenceInitialization
-                0x00000000000028dc        0x2 build/default/production/_ext/2044394303/exp3d_aec.o
-                0x00000000000028dc                Exposure3DAecSequenceInitialization
+                0x000000000000259c        0x2 build/default/production/_ext/2044394303/exp3d_aec.o
+                0x000000000000259c                Exposure3DAecSequenceInitialization
 
 .text.__dummy%234
-                0x00000000000028de        0x2
- .text.__dummy  0x00000000000028de        0x2 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
-                0x00000000000028de                __init_stdio
-                0x00000000000028de                __init_host
+                0x000000000000259e        0x2
+ .text.__dummy  0x000000000000259e        0x2 d:/microchip/xc32/v4.45/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
+                0x000000000000259e                __init_stdio
+                0x000000000000259e                __init_host

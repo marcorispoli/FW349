@@ -82,6 +82,14 @@ void _CMD_MAS_AUTO_CALIBRATION(void){
 * This command executes the MasManualCalibration() routine,
 * starting the Manual Calibration procedure. 
 * See the Manual Calibration section for details. 
+* 
+* @note The command returns an immediate execution code. 
+* The Master shall monitor command execution monitoring the 
+* "SystemStatusRegister.mas_manual_calibration_activated" flag:
+* + This flag is activated as soon as the calibration starts;
+* + This flag is cleared as soon as the calibration terminates and the 
+* calibrated data are stored into the \ref MasParamRegister.
+* 
 *          
 * @param
 * + d0: this is the anodic current in mA used for calibration.
@@ -391,7 +399,7 @@ void _CMD_EXPOSURE_MAS_DATA(uint8_t d0,uint8_t d1,uint8_t d2,uint8_t d3){
 * 
 * @return
 * 
-* + SUCCESS: MET_Can_Protocol_returnCommandExecuting(0,0);
+* + SUCCESS: MET_Can_Protocol_returnCommandExecuting();
 * + ERROR: MET_CAN_COMMAND_INVALID_DATA
 */
 void _CMD_EXPOSURE_START(uint8_t d0,uint8_t d1){

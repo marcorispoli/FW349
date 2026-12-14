@@ -580,6 +580,9 @@ bool StartIntegrator(unsigned short dmAs, unsigned short timeout_ms, MAS_COMPLET
     TC0_TimerStart();
     TC0_TimerCommandSet(1);
     
+    
+    SystemStatusRegister.mas_integrator_activated = true;
+    encodeStatusRegister(&SystemStatusRegister);          
     return true;
 }
 
@@ -611,6 +614,10 @@ bool StartIntegrator(unsigned short dmAs, unsigned short timeout_ms, MAS_COMPLET
  */
 
 ext void StopIntegrator(bool timeout, MAS_COMPLETE_CALLBACK callback){
+    
+    SystemStatusRegister.mas_integrator_activated = false;
+    encodeStatusRegister(&SystemStatusRegister);          
+
     if(!MAS_Data.integrator.status){ 
         // Il masmetro non era in funzione percui i mas contati sono 0 e no timeout.
         // Se allo stop è stata associata una callback specifica chiama quella 
