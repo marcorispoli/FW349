@@ -8,3 +8,8 @@
 **/build
 **/debug
 **/dist
+**/.generated_files
+**/nbproject/private/
+**/nbproject/Makefile-*
+**/nbproject/Package-*
+**/Makefile

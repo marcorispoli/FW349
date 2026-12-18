@@ -226,10 +226,7 @@ void _CMD_STARTER(uint8_t d0){
 * @remark The valid target kV is in the range of 20 to 49 kV ([d2:d1] in the range of 200:490 )
 * @warning the command is rejected in the case of an invalid kV parameter
 * 
-* The Parameter D3 defines the generator features:
-* D3.b0 = Main Switch 1 Status;
-* D3.b1 = Main Switch 2 Status;
-* 
+* The Parameter D3 defines the generator features: to be implemented
 * 
 * @param d0: Target Pulse Code
 * @param d1: dkV low byte 
@@ -258,25 +255,48 @@ void _CMD_EXPOSURE_GEN_DATA(uint8_t d0,uint8_t d1,uint8_t d2,uint8_t d3){
         return;
    }
    
+   // Sulla base dei kV selezionati e delle options (non implementate) 
+   // dsi determina l'impostazione dell oscambio dei primari ottimale.
+   // Per ora si utilizza la sequenza usata per Z175, poi si vedrà
+   /*
+            SW1(a)   SW2(b)
+    *   25    1        0
+    *   26    0        1
+    *   44    0        0
+    * 
+    */
+   bool sw1;
+   bool sw2;
+   if(dkv < 260){
+       sw1 = true;
+       sw2 = false;
+   }else if(dkv < 440){
+       sw1 = false;
+       sw2 = true;
+   }else{
+       sw1 = false;
+       sw2 = false;
+   }
+   
    _EXPOSURE_PULSE_TYPE_t pulse = (_EXPOSURE_PULSE_TYPE_t) d0;
    if(pulse == EXPOSURE_PRE_PULSE){
        // Dati pre impulso
        EXPOSURE_Data.expdata.pre_pulse.generator.validated = true;       
        EXPOSURE_Data.expdata.pre_pulse.generator.dkv = dkv;
-       EXPOSURE_Data.expdata.pre_pulse.generator.sw1 = d3 & 0x1;
-       EXPOSURE_Data.expdata.pre_pulse.generator.sw2 = d3 & 0x2;
+       EXPOSURE_Data.expdata.pre_pulse.generator.sw1 = sw1;
+       EXPOSURE_Data.expdata.pre_pulse.generator.sw2 = sw2;
    }else if(pulse == EXPOSURE_MAIN_PULSE){
        // Dati impulso 2D
        EXPOSURE_Data.expdata.main_pulse.generator.validated = true;       
        EXPOSURE_Data.expdata.main_pulse.generator.dkv = dkv;
-       EXPOSURE_Data.expdata.main_pulse.generator.sw1 = d3 & 0x1;
-       EXPOSURE_Data.expdata.main_pulse.generator.sw2 = d3 & 0x2;
+       EXPOSURE_Data.expdata.main_pulse.generator.sw1 = sw1;
+       EXPOSURE_Data.expdata.main_pulse.generator.sw2 = sw2;
    }else if(pulse == EXPOSURE_TOMO_PULSE){
        // Dati impulso Tomo
        EXPOSURE_Data.expdata.tomo_pulse.generator.validated = true;       
        EXPOSURE_Data.expdata.tomo_pulse.generator.dkv = dkv;
-       EXPOSURE_Data.expdata.tomo_pulse.generator.sw1 = d3 & 0x1;
-       EXPOSURE_Data.expdata.tomo_pulse.generator.sw2 = d3 & 0x2;
+       EXPOSURE_Data.expdata.tomo_pulse.generator.sw1 = sw1;
+       EXPOSURE_Data.expdata.tomo_pulse.generator.sw2 = sw2;
    }
    
    
