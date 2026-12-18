@@ -70,7 +70,8 @@ typedef enum{
         unsigned char mas_vref_activated:1;                 //!< This is the internal vref activation mode
         unsigned char mas_auto_calibration_activated:1;     //!< This is the auto calibration activation status flag
         unsigned char mas_manual_calibration_activated:1;   //!< This is the manual calibration activation status flag
-        unsigned char do_spare:4;
+        unsigned char mas_integrator_activated:1;           //!< This is the external integrator activity flag
+        unsigned char do_spare:3;
         
         unsigned char starter_status:3;                      //!< This is the current status of the Starter module (see \ref _STARTER_STATUS)
         unsigned char starter_fault_input:1;                 //!< This is the status of the starter hardware fault input
